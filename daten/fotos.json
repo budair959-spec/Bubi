@@ -1,0 +1,29 @@
+{
+ "zotten": {
+  "text": "Zotten aus dem letzten Abschnitt des Dünndarms, quer geschnitten, im Lichtmikroskop (HE).",
+  "autor": "Mikael Häggström",
+  "liz": "CC0",
+  "lurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Cross-section_histology_of_small_intestinal_villi_of_the_terminal_ileum.jpg",
+  "w": 1400,
+  "h": 1047
+ },
+ "mikrovilli": {
+  "text": "Mikrovilli einer Dünndarmzelle des Menschen im Elektronenmikroskop. Jeder ist etwa 1 µm lang und 0,1 µm dick.",
+  "autor": "Louisa Howard, Katherine Connolly",
+  "liz": "gemeinfrei",
+  "lurl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Human_jejunum_microvilli_1_-_TEM.jpg",
+  "w": 640,
+  "h": 480
+ },
+ "alveole": {
+  "text": "Fresszelle (Makrophage) in einem Lungenbläschen eines Säugetiers im Elektronenmikroskop. In der Mitte liegt der große Zellkern.",
+  "autor": "Louisa Howard",
+  "liz": "gemeinfrei",
+  "lurl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Macrophage_in_the_alveolus_Lung_-_TEM.jpg",
+  "w": 640,
+  "h": 480
+ }
+}
