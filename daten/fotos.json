@@ -1,12 +1,12 @@
 {
- "zotten": {
-  "text": "Zotten aus dem letzten Abschnitt des Dünndarms, quer geschnitten, im Lichtmikroskop (HE).",
-  "autor": "Mikael Häggström",
-  "liz": "CC0",
-  "lurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "page": "https://commons.wikimedia.org/wiki/File:Cross-section_histology_of_small_intestinal_villi_of_the_terminal_ileum.jpg",
-  "w": 1400,
-  "h": 1047
+ "ery": {
+  "text": "Rotes Blutkörperchen, Blutplättchen und weißes Blutkörperchen (von links) im Rasterelektronenmikroskop, nachträglich gefärbt.",
+  "autor": "National Cancer Institute, Frederick",
+  "liz": "gemeinfrei",
+  "lurl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Red_White_Blood_cells.jpg",
+  "w": 500,
+  "h": 326
  },
  "mikrovilli": {
   "text": "Mikrovilli einer Dünndarmzelle des Menschen im Elektronenmikroskop. Jeder ist etwa 1 µm lang und 0,1 µm dick.",
@@ -14,6 +14,24 @@
   "liz": "gemeinfrei",
   "lurl": "",
   "page": "https://commons.wikimedia.org/wiki/File:Human_jejunum_microvilli_1_-_TEM.jpg",
+  "w": 640,
+  "h": 480
+ },
+ "mito": {
+  "text": "Zwei Mitochondrien in der Lunge eines Säugetiers im Elektronenmikroskop.",
+  "autor": "Louisa Howard",
+  "liz": "gemeinfrei",
+  "lurl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Mitochondria,_mammalian_lung_-_TEM.jpg",
+  "w": 640,
+  "h": 480
+ },
+ "kollagen": {
+  "text": "Kollagenfasern vom Typ I in der Lunge eines Säugetiers im Elektronenmikroskop.",
+  "autor": "Louisa Howard",
+  "liz": "gemeinfrei",
+  "lurl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Fibers_of_Collagen_Type_I_-_TEM.jpg",
   "w": 640,
   "h": 480
  },
@@ -25,5 +43,190 @@
   "page": "https://commons.wikimedia.org/wiki/File:Macrophage_in_the_alveolus_Lung_-_TEM.jpg",
   "w": 640,
   "h": 480
+ },
+ "zotten": {
+  "text": "Zotten aus dem letzten Abschnitt des Dünndarms, quer geschnitten, im Lichtmikroskop (HE).",
+  "autor": "Mikael Häggström",
+  "liz": "CC0",
+  "lurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Cross-section_histology_of_small_intestinal_villi_of_the_terminal_ileum.jpg",
+  "w": 1400,
+  "h": 1047
+ },
+ "sinusoid": {
+  "text": "Leber eines Patienten im Elektronenmikroskop, Bereich mit normalen Zellen. Die hellen Gänge sind Sinusoide mit Blutzellen darin, rundherum liegen Leberzellen mit runden Kernen. Balken: 10 µm.",
+  "autor": "Wisse et al. 2021",
+  "liz": "CC BY 4.0",
+  "lurl": "https://creativecommons.org/licenses/by/4.0/",
+  "page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8755686/",
+  "quelle": "PubMed Central",
+  "art": "",
+  "w": 644,
+  "h": 645
+ },
+ "cortex": {
+  "text": "Hirnrinde des Menschen. Mit der Golgi-Färbung werden nur einzelne Nervenzellen schwarz, so sieht man ihre Fortsätze.",
+  "autor": "Petanjek et al. 2019",
+  "liz": "CC BY 4.0",
+  "lurl": "https://creativecommons.org/licenses/by/4.0/",
+  "page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6426783/",
+  "quelle": "PubMed Central",
+  "art": "Ausschnitt",
+  "w": 284,
+  "h": 270
+ },
+ "neuron": {
+  "text": "Pyramidenzelle aus der Hirnrinde eines Kindes (7 Monate), mit Golgi-Färbung geschwärzt. In der Mitte liegt der Zellkörper, rundherum die Dendriten.",
+  "autor": "Petanjek et al. 2019",
+  "liz": "CC BY 4.0",
+  "lurl": "https://creativecommons.org/licenses/by/4.0/",
+  "page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6426783/",
+  "quelle": "PubMed Central",
+  "art": "Ausschnitt",
+  "w": 305,
+  "h": 305
+ },
+ "synapse": {
+  "text": "Synapsen in der Hirnrinde des Menschen im Elektronenmikroskop. Die vielen kleinen Kreise sind Bläschen mit Botenstoff.",
+  "autor": "Burette et al. 2018",
+  "liz": "CC BY 4.0",
+  "lurl": "https://creativecommons.org/licenses/by/4.0/",
+  "page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6194692/",
+  "quelle": "PubMed Central",
+  "art": "Ausschnitt",
+  "w": 399,
+  "h": 341
+ },
+ "kern": {
+  "text": "Zellkern einer Gefäßzelle aus der Leber des Menschen im Elektronenmikroskop. Dunkle Stellen sind dicht gepacktes Chromatin. Balken: 2 µm.",
+  "autor": "Wisse et al. 2021",
+  "liz": "CC BY 4.0",
+  "lurl": "https://creativecommons.org/licenses/by/4.0/",
+  "page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8755686/",
+  "quelle": "PubMed Central",
+  "art": "Ausschnitt",
+  "w": 591,
+  "h": 590
+ },
+ "sarkomer": {
+  "text": "Ein einzelnes Sarkomer aus einem Wirbeltier-Muskel im Elektronenmikroskop. Es reicht von Z-Linie zu Z-Linie, hier etwa 2,3 µm. Die farbigen Linien wurden dazugezeichnet.",
+  "autor": "Squire 2019",
+  "liz": "CC BY 4.0",
+  "lurl": "https://creativecommons.org/licenses/by/4.0/",
+  "page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6887992/",
+  "quelle": "PubMed Central",
+  "art": "Ausschnitt",
+  "w": 699,
+  "h": 366
+ },
+ "bronchiole": {
+  "text": "Lunge des Menschen im Lichtmikroskop, blau gefärbt. Die hellen Räume sind Lungenbläschen, die blauen Linien ihre dünnen Wände.",
+  "autor": "Mühlfeld 2021",
+  "liz": "CC BY 4.0",
+  "lurl": "https://creativecommons.org/licenses/by/4.0/",
+  "page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8397636/",
+  "quelle": "PubMed Central",
+  "art": "Ausschnitt",
+  "w": 334,
+  "h": 274
+ },
+ "schranke": {
+  "text": "Wand zwischen zwei Lungenbläschen des Menschen im Elektronenmikroskop. Links eine Kapillare voller roter Blutkörperchen, rechts vergrößert die dünne Schranke zwischen Luft und Blut.",
+  "autor": "Mühlfeld 2021",
+  "liz": "CC BY 4.0",
+  "lurl": "https://creativecommons.org/licenses/by/4.0/",
+  "page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8397636/",
+  "quelle": "PubMed Central",
+  "art": "Ausschnitt",
+  "w": 450,
+  "h": 218
+ },
+ "osteon": {
+  "text": "Osteon aus dem Oberschenkelknochen eines Menschen aus dem Mittelalter, in polarisiertem Licht. Die dunklen Punkte sind die Hohlräume der Knochenzellen.",
+  "autor": "Miszkiewicz et al. 2026",
+  "liz": "CC BY 4.0",
+  "lurl": "https://creativecommons.org/licenses/by/4.0/",
+  "page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12754215/",
+  "quelle": "PubMed Central",
+  "art": "Ausschnitt",
+  "w": 333,
+  "h": 268
+ },
+ "osteozyt": {
+  "text": "Knochenzelle (Osteozyt) des Menschen aus einer Zellkultur im Rasterelektronenmikroskop, nachträglich orange gefärbt.",
+  "autor": "Wei et al. 2022",
+  "liz": "CC BY 4.0",
+  "lurl": "https://creativecommons.org/licenses/by/4.0/",
+  "page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9678891/",
+  "quelle": "PubMed Central",
+  "art": "Ausschnitt",
+  "w": 750,
+  "h": 508
+ },
+ "retina": {
+  "text": "Netzhaut eines Menschen im Lichtmikroskop, blau gefärbt. ONL ist die Schicht mit den Kernen der Sehzellen, OS sind ihre Außensegmente. Balken: 5 µm.",
+  "autor": "Köller et al. 2025",
+  "liz": "CC BY 4.0",
+  "lurl": "https://creativecommons.org/licenses/by/4.0/",
+  "page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12517378/",
+  "quelle": "PubMed Central",
+  "art": "Ausschnitt",
+  "w": 262,
+  "h": 768
+ },
+ "aussensegment": {
+  "text": "Stäbchen aus der Netzhaut eines Menschen im Elektronenmikroskop. Im Außensegment (ROS) liegen die Membranscheiben dicht gestapelt.",
+  "autor": "Köller et al. 2025",
+  "liz": "CC BY 4.0",
+  "lurl": "https://creativecommons.org/licenses/by/4.0/",
+  "page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12517378/",
+  "quelle": "PubMed Central",
+  "art": "Ausschnitt",
+  "w": 224,
+  "h": 298
+ },
+ "podozyt": {
+  "text": "Nierenkörperchen einer Maus im Rasterelektronenmikroskop. Rechts vergrößert ein Podozyt (cb) mit seinen Fortsätzen (mp, fp).",
+  "autor": "Loreth et al. 2025",
+  "liz": "CC BY 4.0",
+  "lurl": "https://creativecommons.org/licenses/by/4.0/",
+  "page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12284917/",
+  "quelle": "PubMed Central",
+  "art": "Ausschnitt",
+  "w": 417,
+  "h": 170
+ },
+ "filter": {
+  "text": "Filterschranke der Niere im Elektronenmikroskop. Rechts von oben nach unten: Füßchen der Podozyten (fp), Basalmembran (gbm) und das gefensterte Endothel (ecf).",
+  "autor": "Loreth et al. 2025",
+  "liz": "CC BY 4.0",
+  "lurl": "https://creativecommons.org/licenses/by/4.0/",
+  "page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12284917/",
+  "quelle": "PubMed Central",
+  "art": "Ausschnitt",
+  "w": 417,
+  "h": 164
+ },
+ "haut": {
+  "text": "Gesunde Haut des Menschen im Lichtmikroskop (HE). Oben die dünne Oberhaut, darunter die Lederhaut mit ihren Kollagenfasern.",
+  "autor": "Cho et al. 2024",
+  "liz": "CC BY 4.0",
+  "lurl": "https://creativecommons.org/licenses/by/4.0/",
+  "page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11492288/",
+  "quelle": "PubMed Central",
+  "art": "Ausschnitt",
+  "w": 171,
+  "h": 170
+ },
+ "epidermis": {
+  "text": "Oberhaut eines gesunden Menschen im Lichtmikroskop. Blau gefärbt ist Keratin 14, das vor allem in den unteren Zellschichten vorkommt.",
+  "autor": "Cho et al. 2024",
+  "liz": "CC BY 4.0",
+  "lurl": "https://creativecommons.org/licenses/by/4.0/",
+  "page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11492288/",
+  "quelle": "PubMed Central",
+  "art": "Ausschnitt",
+  "w": 171,
+  "h": 170
  }
 }

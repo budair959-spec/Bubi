@@ -1,0 +1,189 @@
+{
+ "sinusoid": {
+  "pmc": "PMC8755686",
+  "bild": "418_2021_2030_Fig1_HTML",
+  "box": null,
+  "autor": "Wisse et al. 2021",
+  "text": "Leber eines Patienten im Elektronenmikroskop, Bereich mit normalen Zellen. Die hellen Gänge sind Sinusoide mit Blutzellen darin, rundherum liegen Leberzellen mit runden Kernen. Balken: 10 µm."
+ },
+ "cortex": {
+  "pmc": "PMC6426783",
+  "bild": "fpsyt-10-00122-g0002",
+  "box": [
+   126,
+   250,
+   410,
+   520
+  ],
+  "autor": "Petanjek et al. 2019",
+  "text": "Hirnrinde des Menschen. Mit der Golgi-Färbung werden nur einzelne Nervenzellen schwarz, so sieht man ihre Fortsätze."
+ },
+ "neuron": {
+  "pmc": "PMC6426783",
+  "bild": "fpsyt-10-00122-g0005",
+  "box": [
+   346,
+   3,
+   651,
+   308
+  ],
+  "autor": "Petanjek et al. 2019",
+  "text": "Pyramidenzelle aus der Hirnrinde eines Kindes (7 Monate), mit Golgi-Färbung geschwärzt. In der Mitte liegt der Zellkörper, rundherum die Dendriten."
+ },
+ "synapse": {
+  "pmc": "PMC6194692",
+  "bild": "13229_2018_238_Fig1_HTML",
+  "box": [
+   388,
+   528,
+   787,
+   869
+  ],
+  "autor": "Burette et al. 2018",
+  "text": "Synapsen in der Hirnrinde des Menschen im Elektronenmikroskop. Die vielen kleinen Kreise sind Bläschen mit Botenstoff."
+ },
+ "kern": {
+  "pmc": "PMC8755686",
+  "bild": "418_2021_2030_Fig6_HTML",
+  "box": [
+   0,
+   0,
+   591,
+   590
+  ],
+  "autor": "Wisse et al. 2021",
+  "text": "Zellkern einer Gefäßzelle aus der Leber des Menschen im Elektronenmikroskop. Dunkle Stellen sind dicht gepacktes Chromatin. Balken: 2 µm."
+ },
+ "sarkomer": {
+  "pmc": "PMC6887992",
+  "bild": "ijms-20-05715-g002",
+  "box": [
+   66,
+   30,
+   765,
+   396
+  ],
+  "autor": "Squire 2019",
+  "text": "Ein einzelnes Sarkomer aus einem Wirbeltier-Muskel im Elektronenmikroskop. Es reicht von Z-Linie zu Z-Linie, hier etwa 2,3 µm. Die farbigen Linien wurden dazugezeichnet."
+ },
+ "bronchiole": {
+  "pmc": "PMC8397636",
+  "bild": "418_2021_2013_Fig1_HTML",
+  "box": [
+   0,
+   0,
+   334,
+   274
+  ],
+  "autor": "Mühlfeld 2021",
+  "text": "Lunge des Menschen im Lichtmikroskop, blau gefärbt. Die hellen Räume sind Lungenbläschen, die blauen Linien ihre dünnen Wände."
+ },
+ "schranke": {
+  "pmc": "PMC8397636",
+  "bild": "418_2021_2013_Fig1_HTML",
+  "box": [
+   0,
+   284,
+   450,
+   502
+  ],
+  "autor": "Mühlfeld 2021",
+  "text": "Wand zwischen zwei Lungenbläschen des Menschen im Elektronenmikroskop. Links eine Kapillare voller roter Blutkörperchen, rechts vergrößert die dünne Schranke zwischen Luft und Blut."
+ },
+ "osteon": {
+  "pmc": "PMC12754215",
+  "bild": "gr1",
+  "box": [
+   0,
+   0,
+   333,
+   268
+  ],
+  "autor": "Miszkiewicz et al. 2026",
+  "text": "Osteon aus dem Oberschenkelknochen eines Menschen aus dem Mittelalter, in polarisiertem Licht. Die dunklen Punkte sind die Hohlräume der Knochenzellen."
+ },
+ "osteozyt": {
+  "pmc": "PMC9678891",
+  "bild": "41413_2022_234_Fig2_HTML",
+  "box": [
+   0,
+   0,
+   750,
+   508
+  ],
+  "autor": "Wei et al. 2022",
+  "text": "Knochenzelle (Osteozyt) des Menschen aus einer Zellkultur im Rasterelektronenmikroskop, nachträglich orange gefärbt."
+ },
+ "retina": {
+  "pmc": "PMC12517378",
+  "bild": "iovs-66-13-14-f001",
+  "box": [
+   404,
+   0,
+   666,
+   768
+  ],
+  "autor": "Köller et al. 2025",
+  "text": "Netzhaut eines Menschen im Lichtmikroskop, blau gefärbt. ONL ist die Schicht mit den Kernen der Sehzellen, OS sind ihre Außensegmente. Balken: 5 µm."
+ },
+ "aussensegment": {
+  "pmc": "PMC12517378",
+  "bild": "iovs-66-13-14-f005",
+  "box": [
+   0,
+   0,
+   224,
+   298
+  ],
+  "autor": "Köller et al. 2025",
+  "text": "Stäbchen aus der Netzhaut eines Menschen im Elektronenmikroskop. Im Außensegment (ROS) liegen die Membranscheiben dicht gestapelt."
+ },
+ "podozyt": {
+  "pmc": "PMC12284917",
+  "bild": "APHA-241-e70081-g013",
+  "box": [
+   0,
+   0,
+   417,
+   170
+  ],
+  "autor": "Loreth et al. 2025",
+  "text": "Nierenkörperchen einer Maus im Rasterelektronenmikroskop. Rechts vergrößert ein Podozyt (cb) mit seinen Fortsätzen (mp, fp)."
+ },
+ "filter": {
+  "pmc": "PMC12284917",
+  "bild": "APHA-241-e70081-g013",
+  "box": [
+   0,
+   172,
+   417,
+   336
+  ],
+  "autor": "Loreth et al. 2025",
+  "text": "Filterschranke der Niere im Elektronenmikroskop. Rechts von oben nach unten: Füßchen der Podozyten (fp), Basalmembran (gbm) und das gefensterte Endothel (ecf)."
+ },
+ "haut": {
+  "pmc": "PMC11492288",
+  "bild": "41419_2024_7146_Fig1_HTML",
+  "autor": "Cho et al. 2024",
+  "box": [
+   4,
+   4,
+   175,
+   174
+  ],
+  "text": "Gesunde Haut des Menschen im Lichtmikroskop (HE). Oben die dünne Oberhaut, darunter die Lederhaut mit ihren Kollagenfasern."
+ },
+ "epidermis": {
+  "pmc": "PMC11492288",
+  "bild": "41419_2024_7146_Fig1_HTML",
+  "autor": "Cho et al. 2024",
+  "box": [
+   526,
+   4,
+   697,
+   174
+  ],
+  "text": "Oberhaut eines gesunden Menschen im Lichtmikroskop. Blau gefärbt ist Keratin 14, das vor allem in den unteren Zellschichten vorkommt."
+ }
+}

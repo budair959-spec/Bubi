@@ -1,5 +1,6 @@
-# Verkleinert die Commons-Fotos und schreibt daten/fotos.json.  Aufruf: python3 fotos-bauen.py ORDNER  (meta.json und <szene>.img)
-import json,os,sys
+# Schreibt daten/fotos/ und daten/fotos.json aus Commons-Fotos (ORDNER mit meta.json und <szene>.img)
+# und aus CC-BY-Artikeln (fotos-pmc.json, lädt die Bilder von PubMed Central).  Aufruf: python3 fotos-bauen.py ORDNER
+import io,json,os,sys,urllib.request
 from PIL import Image,ImageOps
 Q=sys.argv[1];Z=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','daten');os.makedirs(Z+'/fotos',exist_ok=True)
 Image.MAX_IMAGE_PIXELS=None
@@ -27,4 +28,9 @@ for k,m in M.items():
     b=ImageOps.exif_transpose(Image.open(p)).convert('RGB');b.thumbnail((1400,1400));b.save(f'{Z}/fotos/{k}.jpg',quality=82)
     liz={'Public domain':'gemeinfrei'}.get(m['liz'],m['liz'])
     D[k]=dict(text=TEXT[k],autor=AUTOR.get(k,m['autor']),liz=liz,lurl=m['lurl'],page=m['page'],w=b.width,h=b.height)
+for k,v in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'fotos-pmc.json'))).items():
+    p=f"{Q}/{v['bild']}.jpg"
+    if not os.path.exists(p):open(p,'wb').write(urllib.request.urlopen(f"https://pmc-oa-opendata.s3.amazonaws.com/{v['pmc']}.1/{v['bild']}.jpg",timeout=60).read())
+    b=Image.open(p).convert('RGB');b=b.crop(v['box']) if v['box'] else b;b.save(f'{Z}/fotos/{k}.jpg',quality=90)
+    D[k]=dict(text=v['text'],autor=v['autor'],liz='CC BY 4.0',lurl='https://creativecommons.org/licenses/by/4.0/',page=f"https://pmc.ncbi.nlm.nih.gov/articles/{v['pmc']}/",quelle='PubMed Central',art='Ausschnitt' if v['box'] else '',w=b.width,h=b.height)
 json.dump(D,open(Z+'/fotos.json','w'),ensure_ascii=False,indent=1);print(len(D),'Fotos')
