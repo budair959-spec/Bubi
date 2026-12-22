@@ -25,7 +25,8 @@ Dann `http://localhost:8000` öffnen.
 | `js/szenen1.js`, `js/szenen2.js` | die gezeichneten Szenen mit Beschriftung |
 | `js/organe.js` | Organe, Kurztexte, Zuordnung zu den Reisen |
 | `daten/inhalt.json` | Texte, Größen und Quellen je Stufe |
-| `daten/*.bin`, `daten/atlas.json` | 3D-Modell und Teilenamen |
+| `daten/atlas.json` | Teilenamen und Aufbau des 3D-Modells |
+| `daten/skin.json`, `organs.json`, … | die 3D-Netze (Uint16, als Base64) |
 | `werkzeuge/` | Skripte und Recherche, aus denen `daten/` entstanden ist |
 
 ## Lizenzen

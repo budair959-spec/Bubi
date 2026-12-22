@@ -3,12 +3,16 @@ import * as T from 'three';
 const AKZ=new T.Color('#ff5c86');
 const FARBE={muscles:'#b5494f',skeleton:'#ead9b4',skin:'#e0a98c'};
 const OF=[[/^(M\.|Musculus)/,'#b5494f'],[/^Iris/,'#3f8a9c'],[/^Lederhaut/,'#f5f0ea'],[/^Linse/,'#2a1f30'],[/^(Tränen|Tarsus)/,'#e6b8a6']];
+// Die Netze liegen als Base64 in JSON, weil die Artifact-Ansicht keine Binärdateien ausliefert.
+const bytes=b=>{if(Uint8Array.fromBase64)return Uint8Array.fromBase64(b).buffer;const r=atob(b),u=new Uint8Array(r.length);for(let i=0;i<r.length;i++)u[i]=r.charCodeAt(i);return u.buffer};
 export class Koerper{
   constructor(cv,cb){this.cb=cb;this.r=new T.WebGLRenderer({canvas:cv,antialias:true,alpha:true,powerPreference:'high-performance'});this.r.outputColorSpace=T.SRGBColorSpace;
     this.sc=new T.Scene();this.cam=new T.PerspectiveCamera(28,1,.01,30);this.sc.add(new T.HemisphereLight('#ffffff','#8a6a8c',1.7));const a=new T.DirectionalLight('#fff4ea',2.3);a.position.set(1.2,2,2.4);this.cam.add(a);const b=new T.DirectionalLight('#c9b8ff',.9);b.position.set(-2,.4,-1);this.cam.add(b);this.sc.add(this.cam);
     this.gr={};this.sys={};this.an={organs:1,lungs:1,skeleton:1,vessels:1,nerves:1,joints:0,muscles:0,skin:0};this.soll={yaw:.35,pitch:.04,d:4.1,t:new T.Vector3(0,.87,-.03)};this.ist={yaw:.9,pitch:.04,d:5.2,t:this.soll.t.clone()};this.ray=new T.Raycaster();this.fokus=null;this.aktiv=true}
   async laden(fort){const A=await(await fetch('daten/atlas.json')).json();this.atlas=A;const ord=['skin','organs','lungs','skeleton','vessels','nerves','joints','muscles'];let ges=0,da=0;for(const s of ord)ges+=A.systems[s].nv*6+A.systems[s].ni*2;
-    for(const s of ord){const res=await fetch('daten/'+s+'.bin');if(!res.ok)throw Error(s);let buf;if(res.body){const rd=res.body.getReader(),teile=[];let n=0;for(;;){const{done,value}=await rd.read();if(done)break;teile.push(value);n+=value.length;da+=value.length;fort(Math.min(1,da/ges),s)}const u=new Uint8Array(n);let o=0;for(const t of teile){u.set(t,o);o+=t.length}buf=u.buffer}else{buf=await res.arrayBuffer();da+=buf.byteLength;fort(da/ges,s)}
+    for(const s of ord){const res=await fetch('daten/'+s+'.json');if(!res.ok)throw Error(s);let txt='';const los=da;
+      if(res.body){const rd=res.body.getReader(),de=new TextDecoder();for(;;){const{done,value}=await rd.read();if(done)break;txt+=de.decode(value,{stream:true});fort(Math.min(1,(los+txt.length*.75)/ges),s)}}else txt=await res.text();
+      const buf=bytes(JSON.parse(txt));da=los+buf.byteLength;fort(Math.min(1,da/ges),s);
       this.bauen(s,A.systems[s],buf);if(s!=='skin')this.cb.bereit(s);this.neu()}}
   bauen(s,S,buf){const V=new Uint16Array(buf,0,S.nv*3),X=new Uint16Array(buf,S.nv*6,S.ni);const B={};let v=0,x=0;for(const p of S.parts){p.v=v;p.x=x;p.s=s;const b=/^(Hornhaut|Vordere Augenkammer)/.test(p.d)?p.g+'~':p.g;(B[b]||(B[b]=[])).push(p);v+=p.n;x+=p.m}
     const gruppe=new T.Group();this.sys[s]=gruppe;this.sc.add(gruppe);
@@ -24,13 +28,12 @@ export class Koerper{
     this.zeigen()}
   stoff(s){this.st||(this.st={});if(this.st[s])return this.st[s];const o={vertexColors:true,roughness:s==='organs'?.42:.6,metalness:0};if(s==='lungs'||s==='klar')Object.assign(o,{transparent:true,opacity:s==='klar'?.2:.42,depthWrite:false,roughness:s==='klar'?.1:.6});if(s==='muscles')o.side=T.DoubleSide;return this.st[s]=new T.MeshStandardMaterial(o)}
   glas(){if(this.gl)return this.gl;this.gl=new T.ShaderMaterial({transparent:true,depthWrite:false,uniforms:{f:{value:new T.Color('#c9506f')},a:{value:.5}},vertexShader:'varying vec3 n,v;void main(){vec4 p=modelViewMatrix*vec4(position,1.);n=normalize(normalMatrix*normal);v=normalize(-p.xyz);gl_Position=projectionMatrix*p;}',fragmentShader:'uniform vec3 f;uniform float a;varying vec3 n,v;void main(){float k=pow(1.-abs(dot(normalize(n),normalize(v))),2.6);gl_FragColor=vec4(f,k*a+.03);\n#include <colorspace_fragment>\n}'});return this.gl}
-  zeigen(){const F=this.fokus;for(const s in this.sys)for(const m of this.sys[s].children){if(s==='skin'){m.visible=!F||F==='skin';m.material=(F==='skin'||(this.an.skin&&!F))?this.stoff('skin'):this.glas();continue}m.visible=F&&F!=='skin'?m.userData.g===F:F==='skin'?false:!!this.an[s]}
+  zeigen(){const F=this.fokus;for(const s in this.sys)for(const m of this.sys[s].children){if(s==='skin'){m.visible=!F||F==='skin';m.material=(F==='skin'||(this.an.skin&&!F))?this.stoff('skin'):this.glas();continue}m.visible=F&&F!=='skin'?m.userData.g===F:F==='skin'||this.an.skin?false:!!this.an[s]}
     this.glas().uniforms.a.value=F?.22:.5;this.neu()}
   faerben(p,an){for(const m of this.gr[p.g]||[]){if(!m.userData.ps.includes(p))continue;const c=m.geometry.attributes.color,k=an?p.col.clone().lerp(AKZ,.72):p.col;for(let i=p.vo;i<p.vo+p.n;i++)c.setXYZ(i,k.r,k.g,k.b);c.needsUpdate=true}this.neu()}
   teil(p){if(this.t)this.faerben(this.t,false);this.t=p;if(p)this.faerben(p,true)}
-  versteckt(p){for(const m of this.gr[p.g]||[]){if(!m.userData.ps.includes(p))continue;const x=m.geometry.index;x.array.fill(0,p.io,p.io+p.m);x.needsUpdate=true}p.weg=true;this.neu()}
-  async alle(){for(const g in this.gr)for(const m of this.gr[g]){const w=m.userData.ps.filter(p=>p.weg);if(!w.length)continue;const S=this.atlas.systems[m.userData.s],r=await(await fetch('daten/'+m.userData.s+'.bin')).arrayBuffer(),X=new Uint16Array(r,S.nv*6,S.ni),x=m.geometry.index;
-    for(const p of w){for(let i=0;i<p.m;i++)x.array[p.io+i]=X[p.x+i]+p.vo;p.weg=false}x.needsUpdate=true;this.neu()}}
+  versteckt(p){for(const m of this.gr[p.g]||[]){if(!m.userData.ps.includes(p))continue;const x=m.geometry.index;if(!p.weg)p.weg=x.array.slice(p.io,p.io+p.m);x.array.fill(0,p.io,p.io+p.m);x.needsUpdate=true}this.neu()}
+  alle(){for(const g in this.gr)for(const m of this.gr[g]){const w=m.userData.ps.filter(p=>p.weg),x=m.geometry.index;if(!w.length)continue;for(const p of w){x.array.set(p.weg,p.io);p.weg=null}x.needsUpdate=true;this.neu()}}
   kugel(g){const b=new T.Box3();for(const m of this.gr[g]||[])b.union(m.geometry.boundingBox);return b.getBoundingSphere(new T.Sphere())}
   passt(r){const f=Math.tan(this.cam.fov*Math.PI/360),a=Math.min(1,this.cam.aspect);return r/f/a*1.12}
   waehle(g,punkt){this.teil(null);this.fokus=g;const S=g==='skin'&&punkt?new T.Sphere(punkt.clone(),.16):this.kugel(g);this.fr=S.radius;this.soll.t.copy(S.center);this.soll.d=this.passt(S.radius);if(['brain','skull','eye_l','eye_r'].includes(g))this.soll.yaw=g==='eye_l'?.7:g==='brain'?1.1:-.5;else if(!/back|glute|hamst|calf|trap/.test(g)&&Math.cos(this.soll.yaw)<.2&&!punkt)this.soll.yaw=.35;this.zeigen()}
