@@ -1,0 +1,332 @@
+{
+  "id": "lunge",
+  "name": "Lunge",
+  "latin": "Pulmo",
+  "levels": [
+    {
+      "n": 1,
+      "title": "Lunge",
+      "latin": "Pulmo",
+      "size": "Totale Lungenkapazität ca. 6,0 l (erwachsener Mann); Gasaustauschfläche 70–140 m² (Quellen widersprechen sich)",
+      "text": "Die beiden Lungen liegen links und rechts vom Herzen im Brustkorb. Über die Bronchien gelangt die Luft zu den Alveolen, wo Sauerstoff ins Blut übergeht. Jede Lunge ist von der Pleura umhüllt.",
+      "labels": [
+        {
+          "name": "Luftröhre",
+          "latin": "Trachea",
+          "info": "Leitet die Luft vom Kehlkopf in die beiden Hauptbronchien."
+        },
+        {
+          "name": "Hauptbronchus",
+          "latin": "Bronchus principalis",
+          "info": "Führt die Luft in die jeweilige Lunge."
+        },
+        {
+          "name": "Lappenbronchus",
+          "latin": "Bronchus lobaris",
+          "info": "Versorgt einen einzelnen Lungenlappen."
+        },
+        {
+          "name": "Bronchiolen",
+          "latin": "Bronchioli",
+          "info": "Feine Verzweigungen ohne Knorpel, die die Luft weiterleiten."
+        },
+        {
+          "name": "Alveolarsäckchen",
+          "latin": "Sacculi alveolares",
+          "info": "Büschel aus Alveolen am Ende der Atemwege."
+        },
+        {
+          "name": "Lungenarterie",
+          "latin": "Arteria pulmonalis",
+          "info": "Bringt sauerstoffarmes Blut aus dem rechten Herzen zur Lunge."
+        },
+        {
+          "name": "Lungenvene",
+          "latin": "Venae pulmonales",
+          "info": "Führt sauerstoffreiches Blut zurück zum linken Vorhof."
+        },
+        {
+          "name": "Pleura",
+          "latin": "Pleura",
+          "info": "Dünne Haut, die die Lunge umhüllt und gleitfähig macht."
+        },
+        {
+          "name": "Lungenlappen",
+          "latin": "Lobi pulmonis",
+          "info": "Abschnitte, in die jede Lunge unterteilt ist."
+        }
+      ],
+      "fact": "Laut OpenStax Biology 2e hat jede menschliche Lunge etwa 300 Millionen Alveolen.",
+      "sources": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
+        "https://www.ncbi.nlm.nih.gov/books/NBK534789",
+        "https://openstax.org/books/biology-2e/pages/39-2-gas-exchange-across-respiratory-surfaces",
+        "https://openstax.org/books/biology-ap-courses-2e/pages/30-2-gas-exchange-across-respiratory-surfaces",
+        "https://basicmedicalkey.com/structure-and-function-of-the-respiratory-system"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Bronchiole mit Alveolarsäckchen",
+      "latin": "Bronchiolus cum sacculis alveolaribus",
+      "size": "Terminale Bronchiolen ca. 0,3–0,6 mm Durchmesser; respiratorische Bronchiolen ca. 0,25–0,5 mm (OpenStax nennt ca. 1 mm für Bronchiolen allgemein)",
+      "text": "Bronchiolen haben keinen Knorpel und sind von glatter Muskulatur umgeben. Am Ende verzweigen sie sich in respiratorische Bronchiolen, deren Wand bereits Alveolen trägt. Dort beginnt der eigentliche Gasaustausch.",
+      "labels": [
+        {
+          "name": "Terminale Bronchiole",
+          "latin": "Bronchiolus terminalis",
+          "info": "Letzter Abschnitt des leitenden Systems ohne Alveolen."
+        },
+        {
+          "name": "Respiratorische Bronchiole",
+          "latin": "Bronchiolus respiratorius",
+          "info": "Übergangszone, deren Wand von Alveolen unterbrochen wird."
+        },
+        {
+          "name": "Alveolargang",
+          "latin": "Ductus alveolaris",
+          "info": "Verbindet die respiratorischen Bronchiolen mit den Alveolarsäckchen."
+        },
+        {
+          "name": "Alveolarsäckchen",
+          "latin": "Sacculus alveolaris",
+          "info": "Gemeinsame Kammer mehrerer Alveolen."
+        },
+        {
+          "name": "Alveolen",
+          "latin": "Alveoli pulmonis",
+          "info": "Blind endende Ausstülpungen, an denen der Gasaustausch stattfindet."
+        },
+        {
+          "name": "Flimmerepithel",
+          "latin": "Epithelium ciliatum",
+          "info": "Einschichtiges Epithel mit Zilien, in distalen Abschnitten teils ohne Zilien."
+        },
+        {
+          "name": "Glatte Muskulatur",
+          "latin": "Tunica muscularis",
+          "info": "Regelt den Durchmesser der Bronchiole und damit den Luftstrom."
+        },
+        {
+          "name": "Clara-Zellen",
+          "latin": "Cellulae clarae",
+          "info": "Sekretorische Zellen der Bronchiolen ohne Becherzellen."
+        }
+      ],
+      "fact": "Jede Lunge hat laut OpenStax Anatomy and Physiology 2e mehr als 1000 terminale Bronchiolen.",
+      "sources": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
+        "https://histology.oit.duke.edu/NormalBody/Respiratory/Respiratory.html",
+        "https://www.ncbi.nlm.nih.gov/books/NBK534789",
+        "https://doctorlib.org/anatomy/histology/8.html"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Alveole",
+      "latin": "Alveolus pulmonis",
+      "size": "ca. 200 µm Durchmesser (Quellen: 200–250 µm; Kenhub-Angabe 0,05–0,25 mm)",
+      "text": "Eine Alveole ist ein dünnwandiges, traubenförmiges Bläschen mit einem Epithel aus flachen Typ-I-Zellen, die den größten Teil der Oberfläche bedecken. Typ-II-Zellen bilden Surfactant. Außen umgibt ein dichtes Kapillarnetz die Alveole.",
+      "labels": [
+        {
+          "name": "Typ-I-Pneumozyt",
+          "latin": "Pneumocytus I",
+          "info": "Flache Zelle, die etwa 96–98 % der Alveolenoberfläche bedeckt."
+        },
+        {
+          "name": "Typ-II-Pneumozyt",
+          "latin": "Pneumocytus II",
+          "info": "Bildet Surfactant und kann das Epithel regenerieren."
+        },
+        {
+          "name": "Surfactant-Film",
+          "latin": "Surfactans pulmonalis",
+          "info": "Senkt die Oberflächenspannung und verhindert das Zusammenfallen der Alveole."
+        },
+        {
+          "name": "Kapillare",
+          "latin": "Capillaris alveolaris",
+          "info": "Dichtes Netz, das die Alveole umgibt."
+        },
+        {
+          "name": "Interalveolarseptum",
+          "latin": "Septum interalveolare",
+          "info": "Gemeinsame Wand zwischen benachbarten Alveolen."
+        },
+        {
+          "name": "Alveolarmakrophage",
+          "latin": "Macrophagus alveolaris",
+          "info": "Immunzelle, die Staubpartikel und Keime abfängt."
+        },
+        {
+          "name": "Alveolenpore",
+          "latin": "Porus alveolaris",
+          "info": "Verbindet benachbarte Alveolen und gleicht den Luftdruck aus."
+        },
+        {
+          "name": "Elastische Fasern",
+          "latin": "Fibrae elasticae",
+          "info": "Erlauben das Dehnen der Alveolenwand beim Einatmen."
+        }
+      ],
+      "fact": "Laut StatPearls hat eine Lunge etwa 300 Millionen Alveolen.",
+      "sources": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
+        "https://www.ncbi.nlm.nih.gov/books/NBK534789",
+        "https://basicmedicalkey.com/structure-and-function-of-the-respiratory-system",
+        "https://assets.ctfassets.net/zlnfaxb2lcqx/2towbQkYHyAhcXRkv4uniQ/c30a77bbd3c2a951a47db0a0b9889e36/9783437423529_Bennighoff_Anatomie_s.pdf",
+        "https://doctorlib.org/anatomy/histology/8.html"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Blut-Luft-Schranke",
+      "latin": "Barriera sanguinis-aeris",
+      "size": "Dicke im arithmetischen Mittel ca. 2 µm, im harmonischen Mittel ca. 0,6 µm (Quellen: 0,1–2,5 µm)",
+      "text": "Die Blut-Luft-Schranke ist die Diffusionsstrecke zwischen Alveolenluft und Blut. Sie besteht aus Surfactant-Film, Alveolarepithel, verschmolzener Basallamina und Kapillarendothel. Die dünnen Abschnitte tragen am stärksten zum Gasaustausch bei.",
+      "labels": [
+        {
+          "name": "Surfactant-Film",
+          "latin": "Surfactans",
+          "info": "Flüssigkeitsfilm auf dem Alveolarepithel, der Surfactant enthält."
+        },
+        {
+          "name": "Typ-I-Zelle",
+          "latin": "Pneumocytus I",
+          "info": "Dünnes Zytoplasma des Alveolarepithels."
+        },
+        {
+          "name": "Verschmolzene Basallamina",
+          "latin": "Lamina basalis",
+          "info": "Gemeinsame Basalmembran von Alveolarepithel und Kapillarendothel."
+        },
+        {
+          "name": "Endothelzelle",
+          "latin": "Endothelium capillare",
+          "info": "Dünnes Kapillarendothel, das in dünnen Abschnitten große Flächen bedeckt."
+        },
+        {
+          "name": "Kapillarlumen",
+          "latin": "Lumen capillare",
+          "info": "Hier fließt das Blut mit den roten Blutkörperchen."
+        },
+        {
+          "name": "Erythrozyt",
+          "latin": "Erythrocytus",
+          "info": "Gibt CO₂ ab und nimmt O₂ aus der Alveolarluft auf."
+        },
+        {
+          "name": "Alveolarluft",
+          "latin": "Aer alveolaris",
+          "info": "Luftraum der Alveole, aus dem O₂ diffundiert."
+        },
+        {
+          "name": "Interstitium",
+          "latin": "Interstitium",
+          "info": "Bindegewebe zwischen Epithel und Kapillare."
+        }
+      ],
+      "fact": "Die Blut-Luft-Schranke ist im arithmetischen Mittel etwa 2 µm, im harmonischen Mittel nur etwa 0,6 µm dick (Benninghoff, Anatomie).",
+      "sources": [
+        "https://assets.ctfassets.net/zlnfaxb2lcqx/2towbQkYHyAhcXRkv4uniQ/c30a77bbd3c2a951a47db0a0b9889e36/9783437423529_Bennighoff_Anatomie_s.pdf",
+        "https://uomus.edu.iq/img/lectures21/MUCLecture_2024_11015617.pdf",
+        "https://histology.leeds.ac.uk/home/respiratory/respiratory",
+        "https://doctorlib.org/anatomy/histology/8.html"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Erythrozyt",
+      "latin": "Erythrocytus",
+      "size": "Durchmesser ca. 7,5 µm; Volumen ca. 88 fL",
+      "text": "Erythrozyten sind kernlose, bikonkave Scheiben, die bei kleinem Volumen eine große Oberfläche bieten. Ihr Inneres ist fast vollständig mit Hämoglobin gefüllt. Dadurch passen sie sich beim Durchströmen enger Kapillaren an.",
+      "labels": [
+        {
+          "name": "Zellmembran",
+          "latin": "Membrana erythrocyti",
+          "info": "Elastische Hülle, die die Verformung beim Durchströmen der Kapillaren erlaubt."
+        },
+        {
+          "name": "Bikonkave Form",
+          "latin": "Forma biconcava",
+          "info": "Vergrößert die Oberfläche relativ zum Volumen."
+        },
+        {
+          "name": "Zentralblässe",
+          "latin": "Area centralis pallida",
+          "info": "Hellerer Bereich in der Mitte, weil das Hämoglobin am Rand liegt."
+        },
+        {
+          "name": "Randwulst",
+          "latin": "Margo erythrocyti",
+          "info": "Äußerer Rand, der dicker ist als die Mitte der Scheibe."
+        },
+        {
+          "name": "Hämoglobin",
+          "latin": "Haemoglobinum",
+          "info": "Füllt den Zellraum und transportiert den Sauerstoff."
+        },
+        {
+          "name": "Kein Zellkern",
+          "latin": "Nucleus absens",
+          "info": "Reife Erythrozyten von Säugetieren besitzen keinen Zellkern."
+        }
+      ],
+      "fact": "Reife menschliche Erythrozyten besitzen keinen Zellkern (Kühnel, Color Atlas of Cytology, Histology and Microscopic Anatomy).",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK263",
+        "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=105116&s=n&v=4",
+        "http://43.230.198.52/lib/book/Dental%20Anatomy%20&%20Oral%20Histology/Color%20Atlas%20of%20Cytology,%20Histology%20and%20Microscopic%20anatomy%20by%20Kuehnel,%20Wolfgang%20%204th%20Ed..pdf"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Hämoglobin",
+      "latin": "Haemoglobinum",
+      "size": "Molekülmasse ca. 64.458 Da (ca. 64,5 kDa); Durchmesser ca. 5 nm",
+      "text": "Hämoglobin ist ein Tetramer aus vier Globinketten, von denen jede ein Häm mit einem Eisenatom trägt. Jedes Eisenatom kann ein O₂-Molekül binden. So transportiert ein einzelnes Molekül bis zu vier Sauerstoffmoleküle.",
+      "labels": [
+        {
+          "name": "Alpha-Globinkette",
+          "latin": "Globinum alfa",
+          "info": "Zwei α-Ketten mit je 141 Aminosäuren im Erwachsenen-Hämoglobin."
+        },
+        {
+          "name": "Beta-Globinkette",
+          "latin": "Globinum beta",
+          "info": "Zwei β-Ketten mit je 146 Aminosäuren im Erwachsenen-Hämoglobin."
+        },
+        {
+          "name": "Häm",
+          "latin": "Haemum",
+          "info": "Eisen-Porphyrin-Gruppe, an der der Sauerstoff gebunden wird."
+        },
+        {
+          "name": "Eisenion Fe²⁺",
+          "latin": "Ferrum (II)",
+          "info": "Zentrales Eisenatom, das ein O₂-Molekül reversibel bindet."
+        },
+        {
+          "name": "Protoporphyrinring",
+          "latin": "Protoporphyrinum",
+          "info": "Aus vier Pyrrolringen aufgebaut, die das Eisen umgeben."
+        },
+        {
+          "name": "αβ-Dimer",
+          "latin": "Dimerum αβ",
+          "info": "Ein α-β-Paar; zwei davon bilden das Tetramer."
+        }
+      ],
+      "fact": "Ein Erythrozyt enthält etwa 270 Millionen Hämoglobinmoleküle (BioNumbers; andere Quellen nennen 200–300 Millionen).",
+      "sources": [
+        "https://academic.oup.com/bjaed/article/12/5/251/289041",
+        "https://www.physioklin.de/physiohaem/haemotherapie/das-molekulargewicht-des-haemoglobins.html",
+        "https://www.ncbi.nlm.nih.gov/books/NBK259",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3055910",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+        "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=102740&s=n&v=8"
+      ]
+    }
+  ]
+}

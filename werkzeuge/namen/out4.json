@@ -1,0 +1,806 @@
+{
+ "Middle cardiac vein": [
+  "Mittlere Herzvene",
+  "Vena cardiaca media"
+ ],
+ "Middle colic artery": [
+  "Mittlere Dickdarmarterie",
+  "Arteria colica media"
+ ],
+ "Middle colic vein": [
+  "Mittlere Dickdarmvene",
+  "Vena colica media"
+ ],
+ "Middle collateral branch of deep brachial artery": [
+  "Mittlerer Kollateralast der tiefen Oberarmarterie",
+  "Ramus collateralis medius arteriae profundae brachii"
+ ],
+ "Middle genicular artery": [
+  "Mittlere Kniegelenkarterie",
+  "Arteria genus media"
+ ],
+ "Middle hepatic vein": [
+  "Mittlere Lebervene",
+  "Vena hepatica media"
+ ],
+ "Middle suprarenal artery": [
+  "Mittlere Nebennierenarterie",
+  "Arteria suprarenalis media"
+ ],
+ "Middle temporal branch of lateral occipital artery": [
+  "Mittlerer Schläfenast der seitlichen Hinterhauptarterie",
+  ""
+ ],
+ "Middle temporal branch of middle cerebral artery": [
+  "Mittlerer Schläfenast der mittleren Hirnarterie",
+  ""
+ ],
+ "Musculophrenic artery": [
+  "Musculophrenische Arterie",
+  "Arteria musculophrenica"
+ ],
+ "Musculophrenic vein": [
+  "Musculophrenische Vene",
+  "Vena musculophrenica"
+ ],
+ "Obturator vein": [
+  "Obturatorvene",
+  "Vena obturatoria"
+ ],
+ "Ophthalmic artery": [
+  "Augenarterie",
+  "Arteria ophthalmica"
+ ],
+ "Palmar metacarpal artery": [
+  "Palmare Mittelhandarterie",
+  "Arteria metacarpea palmaris"
+ ],
+ "Palmar metacarpal vein": [
+  "Palmare Mittelhandvene",
+  "Vena metacarpea palmaris"
+ ],
+ "Pancreaticoduodenal vein": [
+  "Pankreatikoduodenalvene",
+  "Vena pancreaticoduodenalis"
+ ],
+ "Paracentral branch of callosomarginal artery": [
+  "Paracentraler Ast der Balkenrandarterie",
+  ""
+ ],
+ "Pectoral branch of thoraco-acromial artery": [
+  "Brustast der Thoraco-acromialarterie",
+  "Ramus pectoralis trunci thoracoacromialis"
+ ],
+ "Pericallosal artery": [
+  "Balkenrandarterie",
+  "Arteria pericallosa"
+ ],
+ "Plantar arch": [
+  "Fußsohlenbogen",
+  "Arcus plantaris"
+ ],
+ "Plantar metatarsal artery": [
+  "Plantare Mittelfußarterie",
+  "Arteria metatarsea plantaris"
+ ],
+ "Plantar metatarsal vein": [
+  "Plantare Mittelfußvene",
+  "Vena metatarsea plantaris"
+ ],
+ "Plantar venous arch of foot": [
+  "Venöser Fußsohlenbogen",
+  "Arcus venosus plantaris"
+ ],
+ "Polar temporal artery": [
+  "Polare Schläfenarterie",
+  ""
+ ],
+ "Popliteal artery": [
+  "Kniekehlenarterie",
+  "Arteria poplitea"
+ ],
+ "Popliteal vein": [
+  "Kniekehlenvene",
+  "Vena poplitea"
+ ],
+ "Portal vein": [
+  "Pfortader",
+  "Vena portae hepatis"
+ ],
+ "Postcommunicating part of posterior cerebral artery": [
+  "Postkommunikaler Abschnitt der hinteren Hirnarterie",
+  "Pars postcommunicalis arteriae cerebri posterioris"
+ ],
+ "Posterior basal segmental artery": [
+  "Hintere basale Segmentarterie",
+  "Arteria segmentalis basalis posterior"
+ ],
+ "Posterior basal segmental vein": [
+  "Hintere basale Segmentvene",
+  "Vena segmentalis basalis posterior"
+ ],
+ "Posterior branch of anterior segmental artery": [
+  "Hinterer Ast der vorderen Segmentarterie",
+  ""
+ ],
+ "Posterior branch of lateral segmental artery": [
+  "Hinterer Ast der lateralen Segmentarterie",
+  ""
+ ],
+ "Posterior cecal artery": [
+  "Hintere Blinddarmarterie",
+  "Arteria caecalis posterior"
+ ],
+ "Posterior circumflex humeral artery": [
+  "Hintere umkreisende Humerusarterie",
+  "Arteria circumflexa humeri posterior"
+ ],
+ "Posterior communicating artery": [
+  "Hintere Verbindungsarterie",
+  "Arteria communicans posterior"
+ ],
+ "Posterior division of renal artery": [
+  "Hinterer Ast der Nierenarterie",
+  "Ramus posterior arteriae renalis"
+ ],
+ "Posterior inferior cerebellar artery": [
+  "Hintere untere Kleinhirnarterie",
+  "Arteria cerebelli inferior posterior"
+ ],
+ "Posterior inferior pancreaticoduodenal artery": [
+  "Hintere untere Pankreatikoduodenalarterie",
+  "Arteria pancreaticoduodenalis inferior posterior"
+ ],
+ "Posterior inferior segmental branch of portal vein": [
+  "Hinterer unterer Segmentast der Pfortader",
+  ""
+ ],
+ "Posterior inferior segmental hepatic artery": [
+  "Hintere untere Segmentarterie der Leber",
+  ""
+ ],
+ "Posterior inferior segmental tributary of hepatic vein": [
+  "Hinterer unterer Segmentzufluss der Lebervene",
+  ""
+ ],
+ "Posterior intercostal arteries": [
+  "Hintere Zwischenrippenarterien",
+  "Arteriae intercostales posteriores"
+ ],
+ "Posterior interventricular branch of coronary artery": [
+  "Hinterer Interventrikularast der Koronararterie",
+  "Ramus interventricularis posterior arteriae coronariae"
+ ],
+ "Posterior medial choroidal artery": [
+  "Hintere mediale Aderhautarterie",
+  ""
+ ],
+ "Posterior parietal artery": [
+  "Hintere Scheitelarterie",
+  "Arteria parietalis posterior"
+ ],
+ "Posterior part of lateral segmental vein": [
+  "Hinterer Abschnitt der lateralen Segmentvene",
+  ""
+ ],
+ "Posterior part of posterior segmental artery": [
+  "Hinterer Abschnitt der hinteren Segmentarterie",
+  ""
+ ],
+ "Posterior segmental artery": [
+  "Hintere Segmentarterie",
+  "Arteria segmentalis posterior"
+ ],
+ "Posterior segmental branch of renal artery": [
+  "Hinterer Segmentast der Nierenarterie",
+  "Ramus segmentalis posterior arteriae renalis"
+ ],
+ "Posterior segmental vein": [
+  "Hintere Segmentvene",
+  "Vena segmentalis posterior"
+ ],
+ "Posterior superior pancreaticoduodenal artery": [
+  "Hintere obere Pankreatikoduodenalarterie",
+  "Arteria pancreaticoduodenalis superior posterior"
+ ],
+ "Posterior superior segmental branch of portal vein": [
+  "Hinterer oberer Segmentast der Pfortader",
+  ""
+ ],
+ "Posterior superior segmental hepatic artery": [
+  "Hintere obere Segmentarterie der Leber",
+  ""
+ ],
+ "Posterior superior segmental tributary of hepatic vein": [
+  "Hinterer oberer Segmentzufluss der Lebervene",
+  ""
+ ],
+ "Posterior temporal branch of middle cerebral artery": [
+  "Hinterer Schläfenast der mittleren Hirnarterie",
+  "Ramus temporalis posterior arteriae cerebri mediae"
+ ],
+ "Posterior tibial artery": [
+  "Hintere Schienbeinarterie",
+  "Arteria tibialis posterior"
+ ],
+ "Posterior tibial vein": [
+  "Hintere Schienbeinvene",
+  "Vena tibialis posterior"
+ ],
+ "Posterior ulnar recurrent artery": [
+  "Hintere rückläufige Ellenarterie",
+  "Arteria recurrens ulnaris posterior"
+ ],
+ "Posterior vein of ventricle": [
+  "Hintere Ventrikelvene",
+  ""
+ ],
+ "Posteromedial branch of callosomarginal artery": [
+  "Posteromedialer Ast der Balkenrandarterie",
+  ""
+ ],
+ "Posteromedial central branch of posterior cerebral artery": [
+  "Posteromedialer zentraler Ast der hinteren Hirnarterie",
+  ""
+ ],
+ "Pre-hepatic portal vein": [
+  "Vorhepatische Pfortader",
+  ""
+ ],
+ "Precommunicating part of posterior cerebral artery": [
+  "Präkommunikaler Abschnitt der hinteren Hirnarterie",
+  "Pars precommunicalis arteriae cerebri posterioris"
+ ],
+ "Precuneal branch of pericallosal artery": [
+  "Präcuneusast der Balkenrandarterie",
+  ""
+ ],
+ "Prefrontal artery": [
+  "Präfrontalarterie",
+  ""
+ ],
+ "Proper palmar digital vein of index finger": [
+  "Eigene palmare Digitalvene des Zeigefingers",
+  ""
+ ],
+ "Proper palmar digital vein of little finger": [
+  "Eigene palmare Digitalvene des Kleinfingers",
+  ""
+ ],
+ "Proper palmar digital vein of middle finger": [
+  "Eigene palmare Digitalvene des Mittelfingers",
+  ""
+ ],
+ "Proper palmar digital vein of ring finger": [
+  "Eigene palmare Digitalvene des Ringfingers",
+  ""
+ ],
+ "Pulmonary artery": [
+  "Lungenarterie",
+  "Arteria pulmonalis"
+ ],
+ "Pulmonary trunk": [
+  "Lungenstamm",
+  "Truncus pulmonalis"
+ ],
+ "Radial artery": [
+  "Speichenarterie",
+  "Arteria radialis"
+ ],
+ "Radial collateral branch of deep brachial artery": [
+  "Radialer Kollateralast der tiefen Oberarmarterie",
+  "Ramus collateralis radialis arteriae profundae brachii"
+ ],
+ "Radial recurrent artery": [
+  "Rückläufige Speichenarterie",
+  "Arteria recurrens radialis"
+ ],
+ "Radial vein": [
+  "Speichenvene",
+  "Vena radialis"
+ ],
+ "Recurrent interosseous artery": [
+  "Rückläufige Zwischenknochenarterie",
+  "Arteria interossea recurrens"
+ ],
+ "Renal artery": [
+  "Nierenarterie",
+  "Arteria renalis"
+ ],
+ "Renal vein": [
+  "Nierenvene",
+  "Vena renalis"
+ ],
+ "Second anterior branch of anterior interventricular branch of coronary artery": [
+  "Zweiter vorderer Ast des vorderen Interventrikularastes der Koronararterie",
+  ""
+ ],
+ "Second common palmar digital artery": [
+  "Zweite gemeinsame palmare Digitalarterie",
+  ""
+ ],
+ "Second posterior intercostal artery": [
+  "Zweite hintere Zwischenrippenarterie",
+  ""
+ ],
+ "Second septal branch of posterior interventricular artery": [
+  "Zweiter Septalast der hinteren Interventrikulararterie",
+  ""
+ ],
+ "Septal branch of anterior interventricular artery": [
+  "Septalast der vorderen Interventrikulararterie",
+  "Ramus septalis arteriae interventricularis anterioris"
+ ],
+ "Set of anterior intercostal veins": [
+  "Gruppe der vorderen Zwischenrippenvenen",
+  "Venae intercostales anteriores"
+ ],
+ "Set of calcaneal branches of posterior tibial artery": [
+  "Fersenäste der hinteren Schienbeinarterie",
+  "Rami calcanei arteriae tibialis posterioris"
+ ],
+ "Set of common plantar digital arteries": [
+  "Gemeinsame plantare Digitalarterien",
+  "Arteriae digitales plantares communes"
+ ],
+ "Set of dorsal digital arteries": [
+  "Dorsale Digitalarterien",
+  "Arteriae digitales dorsales"
+ ],
+ "Set of dorsal digital veins": [
+  "Dorsale Digitalvenen",
+  "Venae digitales dorsales"
+ ],
+ "Set of dorsal metacarpal arteries": [
+  "Rückenseitige Mittelhandarterien",
+  "Arteriae metacarpeae dorsales"
+ ],
+ "Set of oesophageal branches of thoracic aorta": [
+  "Speiseröhrenäste der Brustaorta",
+  "Rami oesophagei aortae thoracicae"
+ ],
+ "Set of perforating arteries": [
+  "Perforansarterien",
+  "Arteriae perforantes"
+ ],
+ "Set of perforating veins": [
+  "Perforansvenen",
+  "Venae perforantes"
+ ],
+ "Set of plantar digital arteries proper": [
+  "Eigene plantare Digitalarterien",
+  "Arteriae digitales plantares propriae"
+ ],
+ "Set of plantar digital veins": [
+  "Plantare Digitalvenen",
+  "Venae digitales plantares"
+ ],
+ "Set of posterior temporal branches of lateral occipital artery": [
+  "Hintere Schläfenäste der seitlichen Hinterhauptarterie",
+  ""
+ ],
+ "Sigmoid artery": [
+  "Sigmoidarterie",
+  "Arteria sigmoidea"
+ ],
+ "Sigmoid vein": [
+  "Sigmoidvene",
+  "Vena sigmoidea"
+ ],
+ "Small cardiac vein": [
+  "Kleine Herzvene",
+  "Vena cardiaca parva"
+ ],
+ "Small saphenous vein": [
+  "Kleine Hautvene (Vena saphena parva)",
+  "Vena saphena parva"
+ ],
+ "Sphenoid part of middle cerebral artery": [
+  "Keilbeinabschnitt der mittleren Hirnarterie",
+  "Pars sphenoidalis arteriae cerebri mediae"
+ ],
+ "Splenial artery": [
+  "Splenialarterie (Balkenwulstarterie)",
+  "Arteria splenialis"
+ ],
+ "Splenic artery": [
+  "Milzarterie",
+  "Arteria splenica"
+ ],
+ "Splenic vein": [
+  "Milzvene",
+  "Vena splenica"
+ ],
+ "Subclavian artery": [
+  "Unterschlüsselbeinarterie",
+  "Arteria subclavia"
+ ],
+ "Subclavian vein": [
+  "Unterschlüsselbeinvene",
+  "Vena subclavia"
+ ],
+ "Subcostal artery": [
+  "Unterrippenarterie",
+  "Arteria subcostalis"
+ ],
+ "Subcostal vein": [
+  "Unterrippenvene",
+  "Vena subcostalis"
+ ],
+ "Subscapular artery": [
+  "Unterschulterblattarterie",
+  "Arteria subscapularis"
+ ],
+ "Subscapular vein": [
+  "Unterschulterblattvene",
+  "Vena subscapularis"
+ ],
+ "Superficial cervical artery": [
+  "Oberflächliche Halsarterie",
+  "Arteria cervicalis superficialis"
+ ],
+ "Superficial dorsal vein of penis": [
+  "Oberflächliche Rückenvene des Penis",
+  "Vena dorsalis penis superficialis"
+ ],
+ "Superficial epigastric artery": [
+  "Oberflächliche Oberbaucharterie",
+  "Arteria epigastrica superficialis"
+ ],
+ "Superficial epigastric vein": [
+  "Oberflächliche Oberbauchvene",
+  "Vena epigastrica superficialis"
+ ],
+ "Superficial medial plantar artery": [
+  "Oberflächliche mediale Fußsohlenarterie",
+  ""
+ ],
+ "Superficial palmar arterial arch": [
+  "Oberflächlicher Handflächenbogen (Arterie)",
+  "Arcus palmaris superficialis"
+ ],
+ "Superficial palmar venous arch": [
+  "Oberflächlicher venöser Handflächenbogen",
+  "Arcus venosus palmaris superficialis"
+ ],
+ "Superior branch of medial segmental artery": [
+  "Oberer Ast der medialen Segmentarterie",
+  ""
+ ],
+ "Superior branch of superior segmental artery": [
+  "Oberer Ast der oberen Segmentarterie",
+  ""
+ ],
+ "Superior cerebellar artery": [
+  "Obere Kleinhirnarterie",
+  "Arteria cerebelli superior"
+ ],
+ "Superior epigastric artery": [
+  "Obere Oberbaucharterie",
+  "Arteria epigastrica superior"
+ ],
+ "Superior epigastric vein": [
+  "Obere Oberbauchvene",
+  "Vena epigastrica superior"
+ ],
+ "Superior gluteal vein": [
+  "Obere Gesäßvene",
+  "Vena glutea superior"
+ ],
+ "Superior intercostal artery": [
+  "Obere Zwischenrippenarterie",
+  "Arteria intercostalis suprema"
+ ],
+ "Superior intercostal vein": [
+  "Obere Zwischenrippenvene",
+  "Vena intercostalis suprema"
+ ],
+ "Superior lingular artery": [
+  "Obere Lingulararterie (Lungenzungenlappen)",
+  "Arteria lingularis superior"
+ ],
+ "Superior lingular vein": [
+  "Obere Lingulavene (Lungenzungenlappen)",
+  "Vena lingularis superior"
+ ],
+ "Superior mesenteric artery": [
+  "Obere Gekrösarterie",
+  "Arteria mesenterica superior"
+ ],
+ "Superior mesenteric vein": [
+  "Obere Gekrösvene",
+  "Vena mesenterica superior"
+ ],
+ "Superior part of anterior segmental vein": [
+  "Oberer Abschnitt der vorderen Segmentvene",
+  ""
+ ],
+ "Superior part of medial segmental vein": [
+  "Oberer Abschnitt der medialen Segmentvene",
+  ""
+ ],
+ "Superior phrenic vein": [
+  "Obere Zwerchfellvene",
+  "Vena phrenica superior"
+ ],
+ "Superior pulmonary vein": [
+  "Obere Lungenvene",
+  "Vena pulmonalis superior"
+ ],
+ "Superior rectal artery": [
+  "Obere Mastdarmarterie",
+  "Arteria rectalis superior"
+ ],
+ "Superior rectal vein": [
+  "Obere Mastdarmvene",
+  "Vena rectalis superior"
+ ],
+ "Superior segmental artery": [
+  "Obere Segmentarterie",
+  "Arteria segmentalis superior"
+ ],
+ "Superior segmental branch of renal artery": [
+  "Oberer Segmentast der Nierenarterie",
+  "Ramus segmentalis superior arteriae renalis"
+ ],
+ "Superior segmental vein": [
+  "Obere Segmentvene",
+  "Vena segmentalis superior"
+ ],
+ "Superior ulnar collateral artery": [
+  "Obere Ellen-Kollateralarterie",
+  "Arteria collateralis ulnaris superior"
+ ],
+ "Superior vena cava": [
+  "Obere Hohlvene",
+  "Vena cava superior"
+ ],
+ "Superior vermian branch of medial branch of superior cerebellar artery": [
+  "Oberer Wurmast des medialen Astes der oberen Kleinhirnarterie",
+  ""
+ ],
+ "Suprarenal vein": [
+  "Nebennierenvene",
+  "Vena suprarenalis"
+ ],
+ "Suprascapular artery": [
+  "Schulterblattarterie (obere)",
+  "Arteria suprascapularis"
+ ],
+ "Suprascapular vein": [
+  "Schulterblattvene (obere)",
+  "Vena suprascapularis"
+ ],
+ "Temporo-occipital branch of middle cerebral artery": [
+  "Schläfen-Hinterhaupt-Ast der mittleren Hirnarterie",
+  ""
+ ],
+ "Testicular artery": [
+  "Hodenarterie",
+  "Arteria testicularis"
+ ],
+ "Testicular vein": [
+  "Hodenvene",
+  "Vena testicularis"
+ ],
+ "Thalamogeniculate artery": [
+  "Thalamogeniculäre Arterie",
+  "Arteria thalamogeniculata"
+ ],
+ "Thalamoperforating artery": [
+  "Thalamus-Durchtrittsarterie",
+  "Arteria thalamoperforata"
+ ],
+ "Third anterior branch of anterior interventricular branch of coronary artery": [
+  "Dritter vorderer Ast des vorderen Interventrikularastes der Koronararterie",
+  ""
+ ],
+ "Third common palmar digital artery": [
+  "Dritte gemeinsame palmare Digitalarterie",
+  ""
+ ],
+ "Thoracodorsal artery": [
+  "Brust-Rücken-Arterie",
+  "Arteria thoracodorsalis"
+ ],
+ "Thoracodorsal vein": [
+  "Brust-Rücken-Vene",
+  "Vena thoracodorsalis"
+ ],
+ "Thyrocervical trunk": [
+  "Schilddrüsen-Hals-Stamm",
+  "Truncus thyrocervicalis"
+ ],
+ "Transverse cervical artery": [
+  "Quere Halsarterie",
+  "Arteria transversa colli"
+ ],
+ "Tributary of middle hepatic vein": [
+  "Zufluss der mittleren Lebervene",
+  ""
+ ],
+ "Tributary of plantar venous arch": [
+  "Zufluss des plantaren venösen Bogens",
+  ""
+ ],
+ "Trunk of anterior interventricular branch of coronary artery": [
+  "Stamm des vorderen Interventrikularastes der Koronararterie",
+  ""
+ ],
+ "Trunk of apical segmental vein": [
+  "Stamm der apikalen Segmentvene",
+  ""
+ ],
+ "Trunk of coronary artery": [
+  "Stamm der Koronararterie",
+  ""
+ ],
+ "Trunk of gastroduodenal artery": [
+  "Stamm der Gastroduodenalarterie",
+  ""
+ ],
+ "Trunk of hepatic artery": [
+  "Stamm der Leberarterie",
+  ""
+ ],
+ "Trunk of inferior terminal branch of middle cerebral artery": [
+  "Stamm des unteren Endastes der mittleren Hirnarterie",
+  ""
+ ],
+ "Trunk of portal vein": [
+  "Stamm der Pfortader",
+  ""
+ ],
+ "Trunk of renal artery": [
+  "Stamm der Nierenarterie",
+  ""
+ ],
+ "Trunk of superior mesenteric artery": [
+  "Stamm der oberen Gekrösarterie",
+  ""
+ ],
+ "Trunk of thoraco-acromial artery": [
+  "Stamm der Thoraco-acromialarterie",
+  "Truncus thoracoacromialis"
+ ],
+ "Ulnar artery": [
+  "Ellenarterie",
+  "Arteria ulnaris"
+ ],
+ "Ulnar vein": [
+  "Ellenvene",
+  "Vena ulnaris"
+ ],
+ "Upper lobar artery": [
+  "Obere Lappenarterie",
+  "Arteria lobaris superior"
+ ],
+ "Ureteric segment of renal artery": [
+  "Ureterabschnitt der Nierenarterie",
+  ""
+ ],
+ "Vertebral artery": [
+  "Wirbelarterie",
+  "Arteria vertebralis"
+ ],
+ "Anterior ethmoidal nerve": [
+  "Vorderer Siebbeinnerv",
+  "Nervus ethmoidalis anterior"
+ ],
+ "Central canal of spinal cord": [
+  "Zentralkanal des Rückenmarks",
+  "Canalis centralis medullae spinalis"
+ ],
+ "Ciliary ganglion": [
+  "Ziliarganglion",
+  "Ganglion ciliare"
+ ],
+ "Communicating branch of nasociliary nerve with ciliary ganglion": [
+  "Verbindungsast des Nasoziliarnervs zum Ziliarganglion",
+  ""
+ ],
+ "Frontal nerve": [
+  "Stirnnerv",
+  "Nervus frontalis"
+ ],
+ "Inferior branch of oculomotor nerve": [
+  "Unterer Ast des N. oculomotorius",
+  "Ramus inferior nervi oculomotorii"
+ ],
+ "Infratrochlear nerve": [
+  "Infratrochlearnerv",
+  "Nervus infratrochlearis"
+ ],
+ "Lacrimal nerve": [
+  "Tränennerv",
+  "Nervus lacrimalis"
+ ],
+ "Long ciliary nerve": [
+  "Langer Ziliarnerv",
+  "Nervus ciliaris longus"
+ ],
+ "Nasociliary nerve": [
+  "Nasoziliarnerv",
+  "Nervus nasociliaris"
+ ],
+ "Ophthalmic nerve": [
+  "Augennerv (N. ophthalmicus)",
+  "Nervus ophthalmicus"
+ ],
+ "Optic chiasm": [
+  "Sehnervenkreuzung",
+  "Chiasma opticum"
+ ],
+ "Optic nerve": [
+  "Sehnerv",
+  "Nervus opticus"
+ ],
+ "Optic tract": [
+  "Tractus opticus",
+  "Tractus opticus"
+ ],
+ "Posterior ethmoidal nerve": [
+  "Hinterer Siebbeinnerv",
+  "Nervus ethmoidalis posterior"
+ ],
+ "Short ciliary nerve": [
+  "Kurzer Ziliarnerv",
+  "Nervus ciliaris brevis"
+ ],
+ "Superior branch of oculomotor nerve": [
+  "Oberer Ast des N. oculomotorius",
+  "Ramus superior nervi oculomotorii"
+ ],
+ "Supra-orbital nerve": [
+  "Supraorbitalnerv",
+  "Nervus supraorbitalis"
+ ],
+ "Supratrochlear nerve": [
+  "Supratrochlearnerv",
+  "Nervus supratrochlearis"
+ ],
+ "Trochlear nerve": [
+  "Trochlearisnerv",
+  "Nervus trochlearis"
+ ],
+ "Calcaneal tendon": [
+  "Achillessehne",
+  "Tendo calcaneus"
+ ],
+ "Flexor retinaculum of wrist": [
+  "Beugeretinakulum des Handgelenks",
+  "Retinaculum musculorum flexorum"
+ ],
+ "Iliotibial tract": [
+  "Tractus iliotibialis",
+  "Tractus iliotibialis"
+ ],
+ "Intermediate tendon": [
+  "Zwischensehne",
+  "Tendo intermedius"
+ ],
+ "Interosseous membrane of forearm": [
+  "Membrana interossea des Unterarms",
+  "Membrana interossea antebrachii"
+ ],
+ "Interosseous membrane of leg": [
+  "Membrana interossea des Unterschenkels",
+  "Membrana interossea cruris"
+ ],
+ "Linea alba": [
+  "Weiße Linie",
+  "Linea alba"
+ ],
+ "Long plantar ligament": [
+  "Langes Fußsohlenband",
+  "Ligamentum plantare longum"
+ ],
+ "Stylohyoid ligament": [
+  "Griffelfortsatz-Zungenbeinband",
+  "Ligamentum stylohyoideum"
+ ],
+ "Tendinous arch of levator ani": [
+  "Sehnenbogen des M. levator ani",
+  "Arcus tendineus musculi levatoris ani"
+ ]
+}

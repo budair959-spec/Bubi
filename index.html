@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><title>Anatomie bis ins Molekül</title>
+<meta name="claude:search" content="Interaktiver Anatomie-Atlas auf Deutsch. Man tippt am 3D-Körper auf ein Organ, einen Knochen, Muskel oder ein Gefäß und zoomt stufenlos durch Gewebe und Zelle bis zum Molekül. Alles ist deutsch und lateinisch beschriftet, mit Suche und Quiz. Ähnlich wie ein 3D-Atlas mit eingebautem Mikroskop.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Alegreya:ital,wght@1,400;1,500&display=swap">
+<link rel="stylesheet" href="stil.css">
+<script type="importmap">{"imports":{"three":"./lib/three.module.min.js"}}</script></head>
+<body>
+<main id="buehne"><canvas id="drei" aria-label="3D-Körper, drehbar"></canvas><canvas id="mik" aria-label="Mikroskop-Ansicht" hidden></canvas><svg id="linien" aria-hidden="true"></svg><div id="namen"></div>
+ <header><h1>Anatomie</h1><div id="suchfeld"><input id="suche" type="search" placeholder="Suchen, z. B. Synapse" autocomplete="off" aria-label="Struktur suchen"><div id="treffer" hidden></div></div></header>
+ <nav id="lagen" aria-label="Schichten"></nav>
+ <div id="massstab" hidden><i></i><span></span></div>
+ <div id="zoomknoepfe"><button id="plus" aria-label="Hineinzoomen">+</button><button id="minus" aria-label="Herauszoomen">−</button></div>
+ <p id="laden" role="status"><b>Der Körper wird geladen</b><span><i></i></span></p>
+</main>
+<aside id="tafel"><div id="leiter" class="scroll"></div><div id="inhalt"></div></aside>
+<script type="module" src="js/app.js"></script>
+</body></html>

@@ -1,0 +1,138 @@
+{
+  "id": "auge",
+  "name": "Auge",
+  "latin": "Oculus",
+  "levels": [
+    {
+      "n": 1,
+      "title": "Auge (Schnitt)",
+      "latin": "Bulbus oculi",
+      "size": "Augapfel ca. 24 mm Durchmesser (transversal 24,2 mm, sagittal 23,7 mm); Volumen ca. 6,5 cm³; Gewicht ca. 7 g",
+      "text": "Der Augapfel ist eine annähernd kugelige Struktur, deren Außenwand aus Lederhaut und Hornhaut besteht. Im Inneren bündeln Hornhaut und Linse das Licht auf die Netzhaut an der Rückseite.",
+      "labels": [
+        {"name": "Hornhaut", "latin": "Cornea", "info": "Durchsichtige, stark gewölbte Vorderfläche, die den größten Teil der Lichtbrechung leistet."},
+        {"name": "Vordere Augenkammer", "latin": "Camera anterior bulbi", "info": "Mit Kammerwasser gefüllter Raum zwischen Hornhaut und Iris."},
+        {"name": "Iris (Regenbogenhaut)", "latin": "Iris", "info": "Muskuläre Blende, die die Pupillengröße und damit die Lichtmenge regelt."},
+        {"name": "Linse", "latin": "Lens crystallina", "info": "Elastische Linse, die die Brennweite für nahe und ferne Objekte anpasst."},
+        {"name": "Glaskörper", "latin": "Corpus vitreum", "info": "Gelartige Masse, die den hinteren Augenraum ausfüllt und die Netzhaut stützt."},
+        {"name": "Netzhaut", "latin": "Retina", "info": "Lichtempfindliche Schicht an der Rückseite, in der das Licht in Nervensignale umgewandelt wird."},
+        {"name": "Aderhaut", "latin": "Choroidea", "info": "Gut durchblutete Schicht zwischen Lederhaut und Netzhaut, die die äußeren Netzhautschichten versorgt."},
+        {"name": "Lederhaut", "latin": "Sclera", "info": "Feste weiße Außenhülle, die dem Augapfel Form und Stabilität gibt."},
+        {"name": "Sehnerv", "latin": "Nervus opticus", "info": "Bündel der Ganglienzellaxone, das die Signale zum Gehirn leitet."},
+        {"name": "Gelber Fleck (Makula)", "latin": "Macula lutea", "info": "Zentraler Netzhautbereich mit der höchsten Sehschärfe."}
+      ],
+      "fact": "Der Augapfel wiegt nur ca. 7 g und hat einen Durchmesser von etwa 24 mm, der transversale Durchmesser variiert bei gesunden Erwachsenen zwischen 21 und 27 mm (Bekerman et al., 2014).",
+      "sources": [
+        "https://onlinelibrary.wiley.com/doi/10.1155/2014/503645",
+        "http://www.ncbi.nlm.nih.gov/books/NBK11534?report=reader",
+        "https://www.eophtha.com/students-gallery/normal-values-in-ophthalmology",
+        "https://books.rsc.org/books/edited-volume/2302/chapter/8495932/Anatomy-and-Physiology-of-the-Eye",
+        "https://usaarl.health.mil/assets/docs/hmds/Section-13-Chapter-6-Anatomy-and-Structure-of-the-Eye.pdf"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Netzhaut (Schichten)",
+      "latin": "Retina",
+      "size": "Gesamtdicke ca. 0,25 mm (250 µm); über der Fovea ca. 0,10–0,20 mm dünn",
+      "text": "Die Netzhaut besteht aus zehn Schichten, die von innen nach außen Ganglienzellen, Bipolarzellen und Photorezeptoren enthalten. Licht muss alle inneren Schichten durchqueren, bevor es die Photorezeptoren erreicht.",
+      "labels": [
+        {"name": "Innere Grenzmembran", "latin": "Membrana limitans interna", "info": "Innerste Schicht zum Glaskörper, gebildet aus Müller-Zellen-Endfüßchen."},
+        {"name": "Nervenfaserschicht", "latin": "Stratum fibrarum nervosarum", "info": "Axone der Ganglienzellen, die zum Sehnerv ziehen."},
+        {"name": "Ganglienzellschicht", "latin": "Stratum ganglionare", "info": "Zellkörper der Ganglienzellen, die die Signale an das Gehirn weiterleiten."},
+        {"name": "Innere plexiforme Schicht", "latin": "Stratum plexiforme internum", "info": "Synapsen zwischen Bipolar-, Amakrin- und Ganglienzellen."},
+        {"name": "Innere Körnerschicht", "latin": "Stratum nucleare internum", "info": "Zellkörper der Bipolar-, Horizontal- und Amakrinzellen."},
+        {"name": "Äußere plexiforme Schicht", "latin": "Stratum plexiforme externum", "info": "Synapsen zwischen Photorezeptoren, Bipolar- und Horizontalzellen."},
+        {"name": "Äußere Körnerschicht", "latin": "Stratum nucleare externum", "info": "Zellkörper der Stäbchen und Zapfen."},
+        {"name": "Äußere Grenzmembran", "latin": "Membrana limitans externa", "info": "Haftverbindungen zwischen Müller-Zellen und den Photorezeptoren."},
+        {"name": "Photorezeptorschicht", "latin": "Stratum segmentorum externorum et internorum", "info": "Außen- und Innensegmente der Stäbchen und Zapfen."},
+        {"name": "Retinales Pigmentepithel", "latin": "Epithelium pigmentosum retinae", "info": "Pigmentierte Zellschicht, die Photorezeptoren versorgt und ihre Außensegmente abbaut."}
+      ],
+      "fact": "Die Netzhaut ist im Zentrum der Fovea am dünnsten (ca. 0,10–0,20 mm) und am Fovearand mit ca. 0,32 mm am dicksten.",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK545310",
+        "https://www.ncbi.nlm.nih.gov/books/NBK11556",
+        "https://usaarl.health.mil/assets/docs/hmds/Section-13-Chapter-6-Anatomy-and-Structure-of-the-Eye.pdf",
+        "https://books.rsc.org/books/edited-volume/2302/chapter/8495932/Anatomy-and-Physiology-of-the-Eye",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7017623",
+        "https://www.webvision.pitt.edu/book/part-i-foundations/simple-anatomy-of-the-retina"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Stäbchen und Zapfen",
+      "latin": "Bacilli retinae und Coni retinae",
+      "size": "Stäbchen: Innensegment ca. 2 µm Durchmesser; Zapfen: 1,5–8 µm Durchmesser (am kleinsten in der Fovea)",
+      "text": "Stäbchen und Zapfen sind die Photorezeptoren der Netzhaut. Stäbchen arbeiten bei wenig Licht und liefern Hell-Dunkel-Sehen, Zapfen arbeiten bei hellem Licht und ermöglichen Farb- und Schärfesehen.",
+      "labels": [
+        {"name": "Außensegment", "latin": "Segmentum externum", "info": "Lichtsensitiver Teil mit gestapelten Membranscheibchen, in dem die Lichtwandlung stattfindet."},
+        {"name": "Verbindungscilium", "latin": "Cilium connectivum", "info": "Dünne Verbindung zwischen Innen- und Außensegment, über die neue Bausteine transportiert werden."},
+        {"name": "Innensegment", "latin": "Segmentum internum", "info": "Enthält Mitochondrien und Ribosomen und baut die Sehpigmente zusammen."},
+        {"name": "Zellkörper", "latin": "Soma", "info": "Enthält den Zellkern des Photorezeptors in der äußeren Körnerschicht."},
+        {"name": "Axon und Synapsenendigung", "latin": "Axon, Terminale", "info": "Leitet das Signal an Bipolar- und Horizontalzellen weiter."},
+        {"name": "Stäbchen", "latin": "Bacillus", "info": "Lang und schmal, ca. 2 µm dick, mit hoher Lichtempfindlichkeit."},
+        {"name": "Zapfen", "latin": "Conus", "info": "Kürzer und dicker, mit Farbsehpigmenten, für helles Licht."},
+        {"name": "Membranscheibchen", "latin": "Disci membranacei", "info": "Gestapelte Scheiben im Außensegment, die die Sehpigmente tragen."}
+      ],
+      "fact": "Nach Curcio et al. (1990) hat die menschliche Netzhaut im Mittel ca. 92 Mio. Stäbchen und 4,6 Mio. Zapfen; andere Quellen nennen 90–125 Mio. Stäbchen und 5–7 Mio. Zapfen.",
+      "sources": [
+        "https://www.frontiersin.org/journals/cell-and-developmental-biology/articles/10.3389/fcell.2022.878350/full",
+        "https://onlinelibrary.wiley.com/doi/10.1002/cne.902920402",
+        "https://www.ncbi.nlm.nih.gov/books/NBK554057?report=classic",
+        "https://www.mdpi.com/2073-4409/10/12/3269",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8699497",
+        "https://www.ncbi.nlm.nih.gov/books/NBK11522"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Außensegment mit Membranscheibchen",
+      "latin": "Segmentum externum",
+      "size": "Stäbchen-Außensegment (Maus): ca. 23,6 µm lang, 1,22 µm Durchmesser; Membranscheibchen ca. 1,17 µm Durchmesser (Mensch)",
+      "text": "Das Außensegment ist ein stark modifiziertes Cilium, das aus einem Stapel abgeflachter Membranscheibchen besteht. Die Scheibchen werden am Ansatz neu gebildet und am Ende von den Pigmentepithelzellen abgebaut.",
+      "labels": [
+        {"name": "Plasmamembran", "latin": "Membrana plasmatica", "info": "Umhüllt das Außensegment und enthält einen Teil des Sehpigments."},
+        {"name": "Membranscheibchen (Disks)", "latin": "Disci", "info": "Gestapelte, flache Membranbläschen, in denen das Rhodopsin sitzt."},
+        {"name": "Intradiskaler Raum", "latin": "Spatium intradiscale", "info": "Innenraum der Scheibchen, der bei Stäbchen nicht mit dem äußeren Raum verbunden ist."},
+        {"name": "Verbindungscilium", "latin": "Cilium connectivum", "info": "Stelle, an der neue Scheibchen am Außensegment gebildet werden."},
+        {"name": "Rhodopsin-Moleküle", "latin": "Rhodopsinum", "info": "Sehpigment in der Scheibchenmembran, das Licht absorbiert."},
+        {"name": "Lipiddoppelschicht", "latin": "Stratum bilamellare lipidicum", "info": "Bildet die Grundstruktur der Scheibchenmembran."},
+        {"name": "Einschnürung (Incisur)", "latin": "Incisura", "info": "Rand-Einkerbung der Scheibchen, die bei Stäbchen auftritt."},
+        {"name": "Pigmentepithel-Fortsätze", "latin": "Processus apicales", "info": "Fortsätze der Pigmentepithelzellen, die abgelöste Scheibchenspitzen aufnehmen."}
+      ],
+      "fact": "Mäuse-Stäbchen enthalten im Schnitt 810 Scheibchen; jedes Stäbchen erneuert seine Scheibchen über das Leben hinweg, und die abgestoßenen Spitzen werden vom Pigmentepithel phagozytiert.",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4207101",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4259819",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1560097",
+        "https://www.ncbi.nlm.nih.gov/books/NBK11522",
+        "https://www.ncbi.nlm.nih.gov/books/NBK54392",
+        "https://elifesciences.org/articles/89160"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Rhodopsin in der Membran",
+      "latin": "Rhodopsinum",
+      "size": "ca. 14 nm² Oberflächenfläche je Rhodopsin-Molekül (extrazellulär); ca. 25.000 Moleküle pro µm² Membranfläche",
+      "text": "Rhodopsin ist ein Sehpigment, das in der Scheibchenmembran eingebettet ist und als Dimerreihen in sogenannten Nanodomänen angeordnet ist. Nach Absorption eines Photons ändert es seine Form und startet die Signalkaskade der Phototransduktion.",
+      "labels": [
+        {"name": "Opsinprotein", "latin": "Opsinum", "info": "Proteinteil des Rhodopsins, der die Membran sieben Mal durchspannt (Standardwissen, hier nicht einzeln belegt)."},
+        {"name": "Retinal (Chromophor)", "latin": "Retinalis", "info": "Lichtabsorbierender Farbstoff, der im Protein gebunden ist (Standardwissen, hier nicht einzeln belegt)."},
+        {"name": "Membran-Doppelschicht", "latin": "Stratum bilamellare", "info": "Lipidschicht, in der das Rhodopsin eingebettet ist; ca. 3,7 nm hoch."},
+        {"name": "Nanodomäne", "latin": "Nanodomanium", "info": "Gruppe von Rhodopsin-Molekülen, die in Reihen aus Dimeren angeordnet sind."},
+        {"name": "Extrazellulärer Raum", "latin": "Spatium extracellulare", "info": "Seite des Rhodopsins, die zum Intradiskalraum zeigt."},
+        {"name": "Cytoplasmatische Seite", "latin": "Facies cytoplasmatica", "info": "Seite, an der Rhodopsin nach Lichtreiz das G-Protein Transducin aktiviert (Standardwissen)."},
+        {"name": "Lipide und Cholesterin", "latin": "Lipida", "info": "Füllen den übrigen Membranbereich neben dem Rhodopsin."}
+      ],
+      "fact": "Ein einzelnes Stäbchen kann bereits ein einzelnes Photon detektieren.",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5581674",
+        "https://physoc.onlinelibrary.wiley.com/doi/10.1113/JP282058",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4259819",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1560097",
+        "https://www.sciencedirect.com/science/article/pii/S0005273614003423"
+      ]
+    }
+  ]
+}

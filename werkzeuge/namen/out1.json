@@ -1,0 +1,814 @@
+{
+ "First lumbrical of foot": [
+  "Erster Wurmmuskel des Fußes",
+  "Musculus lumbricalis pedis primus"
+ ],
+ "First plantar interosseous of foot": [
+  "Erster plantarer Zwischenknochenmuskel des Fußes",
+  "Musculus interosseus plantaris primus"
+ ],
+ "Flexor accessorius": [
+  "Viereckiger Muskel der Fußsohle (Caput accessorium)",
+  "Musculus quadratus plantae"
+ ],
+ "Flexor carpi radialis": [
+  "Musculus flexor carpi radialis",
+  "Musculus flexor carpi radialis"
+ ],
+ "Flexor digiti minimi brevis of foot": [
+  "Kurzer Kleinzehenbeuger",
+  "Musculus flexor digiti minimi brevis pedis"
+ ],
+ "Flexor digiti minimi brevis of hand": [
+  "Kurzer Kleinfingerbeuger",
+  "Musculus flexor digiti minimi brevis manus"
+ ],
+ "Flexor digitorum brevis": [
+  "Kurzer Zehenbeuger",
+  "Musculus flexor digitorum brevis"
+ ],
+ "Flexor digitorum longus": [
+  "Langer Zehenbeuger",
+  "Musculus flexor digitorum longus"
+ ],
+ "Flexor digitorum profundus": [
+  "Tiefer Fingerbeuger",
+  "Musculus flexor digitorum profundus"
+ ],
+ "Flexor digitorum superficialis": [
+  "Oberflächlicher Fingerbeuger",
+  "Musculus flexor digitorum superficialis"
+ ],
+ "Flexor hallucis longus": [
+  "Langer Großzehenbeuger",
+  "Musculus flexor hallucis longus"
+ ],
+ "Flexor pollicis brevis": [
+  "Kurzer Daumenbeuger",
+  "Musculus flexor pollicis brevis"
+ ],
+ "Flexor pollicis longus": [
+  "Langer Daumenbeuger",
+  "Musculus flexor pollicis longus"
+ ],
+ "Fourth lumbrical of foot": [
+  "Vierter Wurmmuskel des Fußes",
+  "Musculus lumbricalis pedis quartus"
+ ],
+ "Gemellus inferior": [
+  "Unterer Zwillingsmuskel",
+  "Musculus gemellus inferior"
+ ],
+ "Gemellus superior": [
+  "Oberer Zwillingsmuskel",
+  "Musculus gemellus superior"
+ ],
+ "Geniohyoid": [
+  "Musculus geniohyoideus",
+  "Musculus geniohyoideus"
+ ],
+ "Gluteus maximus": [
+  "Großer Gesäßmuskel",
+  "Musculus gluteus maximus"
+ ],
+ "Gluteus medius": [
+  "Mittlerer Gesäßmuskel",
+  "Musculus gluteus medius"
+ ],
+ "Gluteus minimus": [
+  "Kleiner Gesäßmuskel",
+  "Musculus gluteus minimus"
+ ],
+ "Gracilis": [
+  "Schlanker Muskel",
+  "Musculus gracilis"
+ ],
+ "Humeral head of flexor carpi ulnaris": [
+  "Caput humerale des Musculus flexor carpi ulnaris",
+  "Caput humerale musculi flexoris carpi ulnaris"
+ ],
+ "Humeral head of pronator teres": [
+  "Caput humerale des Musculus pronator teres",
+  "Caput humerale musculi pronatoris teretis"
+ ],
+ "Iliacus": [
+  "Darmbeinmuskel",
+  "Musculus iliacus"
+ ],
+ "Iliococcygeus": [
+  "Darmbein-Steißbein-Muskel",
+  "Musculus iliococcygeus"
+ ],
+ "Iliocostalis cervicis": [
+  "Musculus iliocostalis, Halsteil",
+  "Musculus iliocostalis cervicis"
+ ],
+ "Iliocostalis lumborum": [
+  "Musculus iliocostalis, Lendenteil",
+  "Musculus iliocostalis lumborum"
+ ],
+ "Iliocostalis thoracis": [
+  "Musculus iliocostalis, Brustteil",
+  "Musculus iliocostalis thoracis"
+ ],
+ "Inferior oblique part of longus colli": [
+  "Unterer schräger Anteil des Musculus longus colli",
+  "Pars obliqua inferior musculi longi colli"
+ ],
+ "Infraspinatus muscle": [
+  "Musculus infraspinatus",
+  "Musculus infraspinatus"
+ ],
+ "Innermost intercostal muscle": [
+  "Innerster Zwischenrippenmuskel",
+  "Musculus intercostalis intimus"
+ ],
+ "Internal intercostal muscle": [
+  "Innerer Zwischenrippenmuskel",
+  "Musculus intercostalis internus"
+ ],
+ "Interspinalis thoracis": [
+  "Zwischendornmuskel der Brustwirbelsäule",
+  "Musculus interspinalis thoracis"
+ ],
+ "Lateral head of flexor hallucis brevis": [
+  "Lateraler Kopf des Musculus flexor hallucis brevis",
+  "Caput laterale musculi flexoris hallucis brevis"
+ ],
+ "Lateral head of gastrocnemius": [
+  "Lateraler Kopf des Musculus gastrocnemius",
+  "Caput laterale musculi gastrocnemii"
+ ],
+ "Lateral head of triceps brachii": [
+  "Lateraler Kopf des Musculus triceps brachii",
+  "Caput laterale musculi tricipitis brachii"
+ ],
+ "Lateral lumbar intertransversarius": [
+  "Seitlicher Lendenquerfortsatzmuskel",
+  "Musculus intertransversarius lumbalis lateralis"
+ ],
+ "Levator scapulae": [
+  "Schulterblattheber",
+  "Musculus levator scapulae"
+ ],
+ "Long head of biceps brachii": [
+  "Langer Kopf des Musculus biceps brachii",
+  "Caput longum musculi bicipitis brachii"
+ ],
+ "Long head of biceps femoris": [
+  "Langer Kopf des Musculus biceps femoris",
+  "Caput longum musculi bicipitis femoris"
+ ],
+ "Long head of triceps brachii": [
+  "Langer Kopf des Musculus triceps brachii",
+  "Caput longum musculi tricipitis brachii"
+ ],
+ "Longissimus capitis": [
+  "Musculus longissimus capitis",
+  "Musculus longissimus capitis"
+ ],
+ "Longissimus cervicis": [
+  "Musculus longissimus cervicis",
+  "Musculus longissimus cervicis"
+ ],
+ "Longissimus thoracis": [
+  "Musculus longissimus thoracis",
+  "Musculus longissimus thoracis"
+ ],
+ "Longus capitis": [
+  "Musculus longus capitis",
+  "Musculus longus capitis"
+ ],
+ "Lumbar rotator": [
+  "Lumbaler Rotatormuskel",
+  "Musculus rotator lumbalis"
+ ],
+ "Medial head of flexor hallucis brevis": [
+  "Medialer Kopf des Musculus flexor hallucis brevis",
+  "Caput mediale musculi flexoris hallucis brevis"
+ ],
+ "Medial head of gastrocnemius": [
+  "Medialer Kopf des Musculus gastrocnemius",
+  "Caput mediale musculi gastrocnemii"
+ ],
+ "Medial head of triceps brachii": [
+  "Medialer Kopf des Musculus triceps brachii",
+  "Caput mediale musculi tricipitis brachii"
+ ],
+ "Medial lumbar intertransversarius": [
+  "Medialer Lendenquerfortsatzmuskel",
+  "Musculus intertransversarius lumbalis medialis"
+ ],
+ "Mylohyoid": [
+  "Musculus mylohyoideus",
+  "Musculus mylohyoideus"
+ ],
+ "Oblique head of adductor hallucis": [
+  "Schräger Kopf des Musculus adductor hallucis",
+  "Caput obliquum musculi adductoris hallucis"
+ ],
+ "Oblique head of adductor pollicis": [
+  "Schräger Kopf des Musculus adductor pollicis",
+  "Caput obliquum musculi adductoris pollicis"
+ ],
+ "Obliquus capitis inferior": [
+  "Musculus obliquus capitis inferior",
+  "Musculus obliquus capitis inferior"
+ ],
+ "Obliquus capitis superior": [
+  "Musculus obliquus capitis superior",
+  "Musculus obliquus capitis superior"
+ ],
+ "Obturator externus": [
+  "Musculus obturatorius externus",
+  "Musculus obturatorius externus"
+ ],
+ "Obturator internus": [
+  "Musculus obturatorius internus",
+  "Musculus obturatorius internus"
+ ],
+ "Omohyoid": [
+  "Musculus omohyoideus",
+  "Musculus omohyoideus"
+ ],
+ "Opponens digiti minimi of foot": [
+  "Gegenüberstellmuskel des Kleinzehs",
+  ""
+ ],
+ "Opponens digiti minimi of hand": [
+  "Gegenüberstellmuskel des Kleinfingers",
+  "Musculus opponens digiti minimi manus"
+ ],
+ "Opponens pollicis": [
+  "Gegenüberstellmuskel des Daumens",
+  "Musculus opponens pollicis"
+ ],
+ "Palmaris longus": [
+  "Langer Hohlhandmuskel",
+  "Musculus palmaris longus"
+ ],
+ "Pectineus": [
+  "Kammmuskel",
+  "Musculus pectineus"
+ ],
+ "Pectoralis minor": [
+  "Kleiner Brustmuskel",
+  "Musculus pectoralis minor"
+ ],
+ "Piriformis": [
+  "Birnenförmiger Muskel",
+  "Musculus piriformis"
+ ],
+ "Plantaris": [
+  "Plantarmuskel",
+  "Musculus plantaris"
+ ],
+ "Platysma": [
+  "Platysma (Halshautmuskel)",
+  "Musculus platysma"
+ ],
+ "Popliteus": [
+  "Kniekehlenmuskel",
+  "Musculus popliteus"
+ ],
+ "Pronator quadratus": [
+  "Viereckiger Einwärtsdreher",
+  "Musculus pronator quadratus"
+ ],
+ "Psoas major": [
+  "Großer Lendenmuskel",
+  "Musculus psoas major"
+ ],
+ "Pubococcygeus": [
+  "Schambein-Steißbein-Muskel",
+  "Musculus pubococcygeus"
+ ],
+ "Puborectalis": [
+  "Schambein-Mastdarm-Muskel",
+  "Musculus puborectalis"
+ ],
+ "Quadratus femoris": [
+  "Viereckiger Schenkelmuskel",
+  "Musculus quadratus femoris"
+ ],
+ "Rectus capitis anterior": [
+  "Vorderer gerader Kopfmuskel",
+  "Musculus rectus capitis anterior"
+ ],
+ "Rectus capitis lateralis": [
+  "Seitlicher gerader Kopfmuskel",
+  "Musculus rectus capitis lateralis"
+ ],
+ "Rectus capitis posterior major": [
+  "Großer hinterer gerader Kopfmuskel",
+  "Musculus rectus capitis posterior major"
+ ],
+ "Rectus capitis posterior minor": [
+  "Kleiner hinterer gerader Kopfmuskel",
+  "Musculus rectus capitis posterior minor"
+ ],
+ "Rectus femoris": [
+  "Gerader Schenkelmuskel",
+  "Musculus rectus femoris"
+ ],
+ "Rhomboid major": [
+  "Großer Rautenmuskel",
+  "Musculus rhomboideus major"
+ ],
+ "Rhomboid minor": [
+  "Kleiner Rautenmuskel",
+  "Musculus rhomboideus minor"
+ ],
+ "Sartorius": [
+  "Schneidermuskel",
+  "Musculus sartorius"
+ ],
+ "Scalenus anterior": [
+  "Vorderer Treppenmuskel",
+  "Musculus scalenus anterior"
+ ],
+ "Scalenus medius": [
+  "Mittlerer Treppenmuskel",
+  "Musculus scalenus medius"
+ ],
+ "Scalenus posterior": [
+  "Hinterer Treppenmuskel",
+  "Musculus scalenus posterior"
+ ],
+ "Second lumbrical of foot": [
+  "Zweiter Wurmmuskel des Fußes",
+  "Musculus lumbricalis pedis secundus"
+ ],
+ "Second plantar interosseous of foot": [
+  "Zweiter plantarer Zwischenknochenmuskel des Fußes",
+  "Musculus interosseus plantaris secundus"
+ ],
+ "Semimembranosus": [
+  "Halbhäutiger Muskel",
+  "Musculus semimembranosus"
+ ],
+ "Semispinalis capitis": [
+  "Halbdornmuskel des Kopfes",
+  "Musculus semispinalis capitis"
+ ],
+ "Semispinalis cervicis": [
+  "Halbdornmuskel des Halses",
+  "Musculus semispinalis cervicis"
+ ],
+ "Semispinalis thoracis": [
+  "Halbdornmuskel der Brust",
+  "Musculus semispinalis thoracis"
+ ],
+ "Semitendinosus": [
+  "Halbsehniger Muskel",
+  "Musculus semitendinosus"
+ ],
+ "Serratus anterior": [
+  "Vorderer Sägemuskel",
+  "Musculus serratus anterior"
+ ],
+ "Serratus posterior inferior": [
+  "Unterer hinterer Sägemuskel",
+  "Musculus serratus posterior inferior"
+ ],
+ "Serratus posterior superior": [
+  "Oberer hinterer Sägemuskel",
+  "Musculus serratus posterior superior"
+ ],
+ "Set of anterior cervical intertransversarii": [
+  "Vordere Halsquerfortsatzmuskeln",
+  "Musculi intertransversarii anteriores cervicis"
+ ],
+ "Set of dorsal interossei of hand": [
+  "Dorsale Zwischenknochenmuskeln der Hand",
+  "Musculi interossei dorsales manus"
+ ],
+ "Set of interspinales cervicis": [
+  "Zwischendornmuskeln des Halses",
+  "Musculi interspinales cervicis"
+ ],
+ "Set of interspinales lumborum": [
+  "Zwischendornmuskeln der Lendenwirbelsäule",
+  "Musculi interspinales lumborum"
+ ],
+ "Set of levatores costarum breves": [
+  "Kurze Rippenheber",
+  "Musculi levatores costarum breves"
+ ],
+ "Set of levatores costarum longi": [
+  "Lange Rippenheber",
+  "Musculi levatores costarum longi"
+ ],
+ "Set of lumbricals of hand": [
+  "Wurmmuskeln der Hand",
+  "Musculi lumbricales manus"
+ ],
+ "Set of palmar interossei of hand": [
+  "Volare Zwischenknochenmuskeln der Hand",
+  "Musculi interossei palmares manus"
+ ],
+ "Set of posterior cervical intertransversarii": [
+  "Hintere Halsquerfortsatzmuskeln",
+  "Musculi intertransversarii posteriores cervicis"
+ ],
+ "Short head of biceps brachii": [
+  "Kurzer Kopf des Musculus biceps brachii",
+  "Caput breve musculi bicipitis brachii"
+ ],
+ "Short head of biceps femoris": [
+  "Kurzer Kopf des Musculus biceps femoris",
+  "Caput breve musculi bicipitis femoris"
+ ],
+ "Soleus": [
+  "Schollenmuskel",
+  "Musculus soleus"
+ ],
+ "Spinal part of deltoid": [
+  "Spinaler Anteil des Deltamuskels",
+  "Pars spinalis musculi deltoidei"
+ ],
+ "Spinalis": [
+  "Musculus spinalis",
+  "Musculus spinalis"
+ ],
+ "Spinalis thoracis": [
+  "Musculus spinalis thoracis",
+  "Musculus spinalis thoracis"
+ ],
+ "Splenius capitis": [
+  "Musculus splenius capitis",
+  "Musculus splenius capitis"
+ ],
+ "Splenius cervicis": [
+  "Musculus splenius cervicis",
+  "Musculus splenius cervicis"
+ ],
+ "Sternocleidomastoid": [
+  "Kopfnicker",
+  "Musculus sternocleidomastoideus"
+ ],
+ "Sternocostal part of pectoralis major": [
+  "Sternocostaler Anteil des Musculus pectoralis major",
+  "Pars sternocostalis musculi pectoralis majoris"
+ ],
+ "Sternohyoid": [
+  "Musculus sternohyoideus",
+  "Musculus sternohyoideus"
+ ],
+ "Sternothyroid": [
+  "Musculus sternothyroideus",
+  "Musculus sternothyroideus"
+ ],
+ "Straight part of cricothyroid": [
+  "Gerader Anteil des Musculus cricothyreoideus",
+  "Pars recta musculi cricothyroidei"
+ ],
+ "Stylohyoid": [
+  "Musculus stylohyoideus",
+  "Musculus stylohyoideus"
+ ],
+ "Subclavius": [
+  "Schlüsselbeinmuskel",
+  "Musculus subclavius"
+ ],
+ "Subscapularis": [
+  "Unterschulterblattmuskel",
+  "Musculus subscapularis"
+ ],
+ "Superficial head of flexor pollicis brevis": [
+  "Oberflächlicher Kopf des Musculus flexor pollicis brevis",
+  "Caput superficiale musculi flexoris pollicis brevis"
+ ],
+ "Superficial perineal muscle": [
+  "Oberflächlicher Dammmuskel",
+  "Musculus transversus perinei superficialis"
+ ],
+ "Superior oblique part of longus colli": [
+  "Oberer schräger Anteil des Musculus longus colli",
+  "Pars obliqua superior musculi longi colli"
+ ],
+ "Supinator": [
+  "Supinator (Drehmuskel)",
+  "Musculus supinator"
+ ],
+ "Supraspinatus": [
+  "Musculus supraspinatus",
+  "Musculus supraspinatus"
+ ],
+ "Tensor fasciae latae": [
+  "Spanner der Fascia lata",
+  "Musculus tensor fasciae latae"
+ ],
+ "Teres major": [
+  "Großer runder Muskel",
+  "Musculus teres major"
+ ],
+ "Teres minor": [
+  "Kleiner runder Muskel",
+  "Musculus teres minor"
+ ],
+ "Third lumbrical of foot": [
+  "Dritter Wurmmuskel des Fußes",
+  "Musculus lumbricalis pedis tertius"
+ ],
+ "Third plantar interosseous of foot": [
+  "Dritter plantarer Zwischenknochenmuskel des Fußes",
+  "Musculus interosseus plantaris tertius"
+ ],
+ "Thoracic rotator": [
+  "Thorakaler Rotatormuskel",
+  "Musculus rotator thoracis"
+ ],
+ "Thyrohyoid": [
+  "Musculus thyrohyoideus",
+  "Musculus thyrohyoideus"
+ ],
+ "Tibialis anterior": [
+  "Vorderer Schienbeinmuskel",
+  "Musculus tibialis anterior"
+ ],
+ "Tibialis posterior": [
+  "Hinterer Schienbeinmuskel",
+  "Musculus tibialis posterior"
+ ],
+ "Transverse head of adductor hallucis": [
+  "Querer Kopf des Musculus adductor hallucis",
+  "Caput transversum musculi adductoris hallucis"
+ ],
+ "Transverse head of adductor pollicis": [
+  "Querer Kopf des Musculus adductor pollicis",
+  "Caput transversum musculi adductoris pollicis"
+ ],
+ "Transverse part of trapezius": [
+  "Querer Anteil des Musculus trapezius",
+  "Pars transversa musculi trapezii"
+ ],
+ "Transversus thoracis": [
+  "Querer Brustmuskel",
+  "Musculus transversus thoracis"
+ ],
+ "Ulnar head of flexor carpi ulnaris": [
+  "Ulnarer Kopf des Musculus flexor carpi ulnaris",
+  "Caput ulnare musculi flexoris carpi ulnaris"
+ ],
+ "Ulnar head of pronator teres": [
+  "Ulnarer Kopf des Musculus pronator teres",
+  "Caput ulnare musculi pronatoris teretis"
+ ],
+ "Vastus intermedius": [
+  "Zwischenliegender Schenkelmuskel",
+  "Musculus vastus intermedius"
+ ],
+ "Vastus lateralis": [
+  "Äußerer Schenkelmuskel",
+  "Musculus vastus lateralis"
+ ],
+ "Vastus medialis": [
+  "Innerer Schenkelmuskel",
+  "Musculus vastus medialis"
+ ],
+ "Vertical intermediate part of longus colli": [
+  "Vertikaler mittlerer Anteil des Musculus longus colli",
+  ""
+ ],
+ "Adrenal gland": [
+  "Nebenniere",
+  "Glandula suprarenalis"
+ ],
+ "Amygdala": [
+  "Mandelkern (Corpus amygdaloideum)",
+  "Corpus amygdaloideum"
+ ],
+ "Angular gyrus": [
+  "Gyrus angularis",
+  "Gyrus angularis"
+ ],
+ "Anterior basal segmental bronchial tree": [
+  "Vorderer basaler Segmentbronchialbaum",
+  "Bronchus segmentalis basalis anterior"
+ ],
+ "Anterior chamber of eyeball": [
+  "Vordere Augenkammer",
+  "Camera anterior bulbi"
+ ],
+ "Anterior commissure": [
+  "Vordere Commissur (Commissura anterior)",
+  "Commissura anterior"
+ ],
+ "Anterior cusp of aortic valve": [
+  "Vordere Taschenklappe der Aortenklappe",
+  ""
+ ],
+ "Anterior cusp of pulmonary valve": [
+  "Vordere Taschenklappe der Pulmonalklappe",
+  "Cuspis anterior valvulae trunci pulmonalis"
+ ],
+ "Anterior inferior tributary of hepatic biliary tree": [
+  "Vorderer unterer Gallengangsast der Leber",
+  ""
+ ],
+ "Anterior leaflet of mitral valve": [
+  "Vorderes Segel der Mitralklappe",
+  "Cuspis anterior valvae atrioventricularis sinistrae"
+ ],
+ "Anterior leaflet of tricuspid valve": [
+  "Vorderes Segel der Trikuspidalklappe",
+  "Cuspis anterior valvae atrioventricularis dextrae"
+ ],
+ "Anterior papillary muscle of ventricle": [
+  "Vorderer Papillarmuskel des Ventrikels",
+  "Musculus papillaris anterior ventriculi"
+ ],
+ "Anterior part of superior temporal gyrus": [
+  "Vorderer Anteil des Gyrus temporalis superior",
+  ""
+ ],
+ "Anterior segmental bronchial tree": [
+  "Vorderer Segmentbronchialbaum",
+  ""
+ ],
+ "Anterior superior tributary of hepatic biliary tree": [
+  "Vorderer oberer Gallengangsast der Leber",
+  ""
+ ],
+ "Anterolateral head of lateral papillary muscle of ventricle": [
+  "Vorderlateraler Kopf des lateralen Papillarmuskels",
+  ""
+ ],
+ "Apical segmental bronchial tree": [
+  "Apikaler Segmentbronchialbaum",
+  "Bronchus segmentalis apicalis"
+ ],
+ "Appendix": [
+  "Wurmfortsatz",
+  "Appendix vermiformis"
+ ],
+ "Aryepiglotticus": [
+  "Aryepiglottischer Muskel",
+  "Musculus aryepiglotticus"
+ ],
+ "Arytenoid cartilage": [
+  "Gießbeckenknorpel",
+  "Cartilago arytenoidea"
+ ],
+ "Ascending colon": [
+  "Aufsteigender Dickdarm (Colon ascendens)",
+  "Colon ascendens"
+ ],
+ "Brachium of inferior colliculus": [
+  "Arm des unteren Hügels (Brachium colliculi inferioris)",
+  "Brachium colliculi inferioris"
+ ],
+ "Brachium of superior colliculus": [
+  "Arm des oberen Hügels (Brachium colliculi superioris)",
+  "Brachium colliculi superioris"
+ ],
+ "Caudate lobe of liver": [
+  "Schwanzlappen der Leber (Lobus caudatus)",
+  "Lobus caudatus hepatis"
+ ],
+ "Caudate lobe tributary of hepatic biliary tree": [
+  "Gallengangsast des Lobus caudatus",
+  ""
+ ],
+ "Caudate nucleus": [
+  "Schweifkern (Nucleus caudatus)",
+  "Nucleus caudatus"
+ ],
+ "Cavity of atrium": [
+  "Vorhofhöhle",
+  "Cavitas atrii"
+ ],
+ "Cavity of ventricle": [
+  "Kammerhöhle",
+  "Cavitas ventriculi"
+ ],
+ "Cerebellum": [
+  "Kleinhirn",
+  "Cerebellum"
+ ],
+ "Cerebral aqueduct": [
+  "Aquädukt des Mittelhirns (Aquaeductus cerebri)",
+  "Aqueductus cerebri"
+ ],
+ "Check ligament of lateral rectus": [
+  "Haltebändchen des Musculus rectus lateralis",
+  ""
+ ],
+ "Check ligament of medial rectus": [
+  "Haltebändchen des Musculus rectus medialis",
+  ""
+ ],
+ "Choroid": [
+  "Aderhaut",
+  "Choroidea"
+ ],
+ "Choroid plexus of cerebral hemisphere": [
+  "Plexus choroideus des Seitenventrikels",
+  "Plexus choroideus ventriculi lateralis"
+ ],
+ "Cingulate gyrus": [
+  "Gyrus cinguli",
+  "Gyrus cinguli"
+ ],
+ "Commissure of fornix of forebrain": [
+  "Fornixkommissur (Commissura fornicis)",
+  "Commissura fornicis"
+ ],
+ "Common hepatic duct": [
+  "Ductus hepaticus communis",
+  "Ductus hepaticus communis"
+ ],
+ "Common tendinous ring": [
+  "Sehnenring (Anulus tendineus communis)",
+  "Anulus tendineus communis"
+ ],
+ "Conus elasticus": [
+  "Elastischer Kegel (Conus elasticus)",
+  "Conus elasticus"
+ ],
+ "Cornea": [
+  "Hornhaut",
+  "Cornea"
+ ],
+ "Corniculate cartilage": [
+  "Santorini-Knorpel (Cartilago corniculata)",
+  "Cartilago corniculata"
+ ],
+ "Corona ciliaris": [
+  "Ziliarkranz (Corona ciliaris)",
+  "Corona ciliaris"
+ ],
+ "Corpus callosum": [
+  "Balken (Corpus callosum)",
+  "Corpus callosum"
+ ],
+ "Corpus cavernosum of penis": [
+  "Schwellkörper des Penis (Corpus cavernosum penis)",
+  "Corpus cavernosum penis"
+ ],
+ "Corpus spongiosum of penis": [
+  "Harnröhrenschwellkörper (Corpus spongiosum penis)",
+  "Corpus spongiosum penis"
+ ],
+ "Cricoid cartilage": [
+  "Ringknorpel",
+  "Cartilago cricoidea"
+ ],
+ "Cuneiform cartilage": [
+  "Keilknorpel (Wrisberg-Knorpel)",
+  "Cartilago cuneiformis"
+ ],
+ "Cystic duct": [
+  "Ductus cysticus",
+  "Ductus cysticus"
+ ],
+ "Deferent duct": [
+  "Samenleiter (Ductus deferens)",
+  "Ductus deferens"
+ ],
+ "Descending colon": [
+  "Absteigender Dickdarm (Colon descendens)",
+  "Colon descendens"
+ ],
+ "Distal part of ileum": [
+  "Distaler Teil des Ileums (Krummdarm)",
+  ""
+ ],
+ "Distal part of jejunum": [
+  "Distaler Teil des Jejunums (Leerdarm)",
+  ""
+ ],
+ "Duodenum": [
+  "Zwölffingerdarm",
+  "Duodenum"
+ ],
+ "Epididymis": [
+  "Nebenhoden",
+  "Epididymis"
+ ],
+ "Epiglottis": [
+  "Kehldeckel",
+  "Epiglottis"
+ ],
+ "Esophagus": [
+  "Speiseröhre",
+  "Oesophagus"
+ ],
+ "External ear": [
+  "Äußeres Ohr",
+  "Auris externa"
+ ],
+ "Fornix of forebrain": [
+  "Fornix (Gewölbe des Vorderhirns)",
+  "Fornix"
+ ],
+ "Fourth ventricle": [
+  "Vierter Ventrikel (Ventriculus quartus)",
+  "Ventriculus quartus"
+ ],
+ "Fusiform gyrus": [
+  "Gyrus fusiformis",
+  "Gyrus fusiformis"
+ ]
+}

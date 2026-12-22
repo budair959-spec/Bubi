@@ -1,0 +1,814 @@
+{
+ "Anterior temporal branch of lateral occipital artery": [
+  "Vorderer Temporalast der Arteria occipitalis lateralis",
+  ""
+ ],
+ "Anterior tibial artery": [
+  "Vordere Schienbeinarterie",
+  "Arteria tibialis anterior"
+ ],
+ "Anterior tibial recurrent artery": [
+  "Rücklaufende Arterie der vorderen Schienbeinarterie",
+  "Arteria recurrens tibialis anterior"
+ ],
+ "Anterior tibial vein": [
+  "Vordere Schienbeinvene",
+  "Vena tibialis anterior"
+ ],
+ "Anterior ulnar recurrent artery": [
+  "Rücklaufende vordere Ellenarterie",
+  "Arteria recurrens ulnaris anterior"
+ ],
+ "Anterolateral central branch of middle cerebral artery": [
+  "Vorderlateraler Zentralast der Arteria cerebri media",
+  ""
+ ],
+ "Apical part of apical segmental artery": [
+  "Apikaler Anteil der apikalen Segmentarterie",
+  ""
+ ],
+ "Apical part of apical segmental vein": [
+  "Apikaler Anteil der apikalen Segmentvene",
+  ""
+ ],
+ "Apical part of posterior segmental artery": [
+  "Apikaler Anteil der hinteren Segmentarterie",
+  ""
+ ],
+ "Apical segmental artery": [
+  "Apikale Segmentarterie",
+  "Arteria segmentalis apicalis"
+ ],
+ "Apical segmental vein": [
+  "Apikale Segmentvene",
+  ""
+ ],
+ "Appendicular artery": [
+  "Appendikulararterie",
+  "Arteria appendicularis"
+ ],
+ "Arch of aorta": [
+  "Aortenbogen",
+  "Arcus aortae"
+ ],
+ "Arcuate artery": [
+  "Bogenarterie",
+  "Arteria arcuata"
+ ],
+ "Arteria princeps pollicis": [
+  "Arteria princeps pollicis",
+  "Arteria princeps pollicis"
+ ],
+ "Arteria radialis indicis": [
+  "Arteria radialis indicis",
+  "Arteria radialis indicis"
+ ],
+ "Artery of central sulcus": [
+  "Arterie des Sulcus centralis",
+  ""
+ ],
+ "Artery of postcentral sulcus": [
+  "Arterie des Sulcus postcentralis",
+  ""
+ ],
+ "Artery of precentral sulcus": [
+  "Arterie des Sulcus precentralis",
+  ""
+ ],
+ "Ascending aorta": [
+  "Aorta ascendens",
+  "Aorta ascendens"
+ ],
+ "Ascending branch of colic artery": [
+  "Aufsteigender Ast der Kolonarterie",
+  ""
+ ],
+ "Ascending branch of inferior branch of ileocolic artery": [
+  "Aufsteigender Ast des unteren Astes der Arteria ileocolica",
+  ""
+ ],
+ "Ascending lumbar vein": [
+  "Aufsteigende Lumbalvene",
+  "Vena lumbalis ascendens"
+ ],
+ "Axillary artery": [
+  "Achselarterie",
+  "Arteria axillaris"
+ ],
+ "Axillary vein": [
+  "Achselvene",
+  "Vena axillaris"
+ ],
+ "Azygos vein": [
+  "Vena azygos",
+  "Vena azygos"
+ ],
+ "Basal branch of anterior basal segmental artery": [
+  "Basaler Ast der vorderen basalen Segmentarterie",
+  ""
+ ],
+ "Basilar artery": [
+  "Arteria basilaris",
+  "Arteria basilaris"
+ ],
+ "Basilic vein": [
+  "Vena basilica",
+  "Vena basilica"
+ ],
+ "Brachial artery": [
+  "Oberarmarterie",
+  "Arteria brachialis"
+ ],
+ "Brachiocephalic artery": [
+  "Truncus brachiocephalicus",
+  "Truncus brachiocephalicus"
+ ],
+ "Brachiocephalic vein": [
+  "Vena brachiocephalica",
+  "Vena brachiocephalica"
+ ],
+ "Branch of anterior choroidal artery to posterior limb of internal capsule": [
+  "Ast der Arteria choroidea anterior zum hinteren Schenkel der Capsula interna",
+  ""
+ ],
+ "Branch of middle cerebral artery to angular gyrus": [
+  "Ast der Arteria cerebri media zum Gyrus angularis",
+  ""
+ ],
+ "Bronchial artery": [
+  "Bronchialarterie",
+  "Arteria bronchialis"
+ ],
+ "Bronchial branch of arch of aorta": [
+  "Bronchialast des Aortenbogens",
+  ""
+ ],
+ "Callosomarginal artery": [
+  "Arteria callosomarginalis",
+  ""
+ ],
+ "Caudal pancreatic artery": [
+  "Kaudale Pankreasarterie",
+  ""
+ ],
+ "Caudate lobe branch of hepatic artery": [
+  "Ast der Leberarterie zum Lobus caudatus",
+  ""
+ ],
+ "Caudate lobe branch of portal vein": [
+  "Ast der Pfortader zum Lobus caudatus",
+  ""
+ ],
+ "Celiac artery": [
+  "Truncus coeliacus",
+  "Truncus coeliacus"
+ ],
+ "Celiac trunk": [
+  "Truncus coeliacus",
+  "Truncus coeliacus"
+ ],
+ "Cephalic vein": [
+  "Vena cephalica",
+  "Vena cephalica"
+ ],
+ "Circumflex branch of coronary artery": [
+  "Ramus circumflexus der Koronararterie",
+  "Ramus circumflexus arteriae coronariae"
+ ],
+ "Circumflex scapular artery": [
+  "Arteria circumflexa scapulae",
+  "Arteria circumflexa scapulae"
+ ],
+ "Circumflex scapular vein": [
+  "Vena circumflexa scapulae",
+  "Vena circumflexa scapulae"
+ ],
+ "Colic artery": [
+  "Kolonarterie",
+  "Arteria colica"
+ ],
+ "Colic vein": [
+  "Kolonvene",
+  "Vena colica"
+ ],
+ "Common carotid artery": [
+  "Arteria carotis communis",
+  "Arteria carotis communis"
+ ],
+ "Common hepatic artery": [
+  "Gemeinsame Leberarterie",
+  "Arteria hepatica communis"
+ ],
+ "Common iliac artery": [
+  "Arteria iliaca communis",
+  "Arteria iliaca communis"
+ ],
+ "Common iliac vein": [
+  "Vena iliaca communis",
+  "Vena iliaca communis"
+ ],
+ "Common interosseous artery": [
+  "Arteria interossea communis",
+  "Arteria interossea communis"
+ ],
+ "Common palmar digital vein": [
+  "Gemeinsame palmare Fingervene",
+  "Vena digitalis palmaris communis"
+ ],
+ "Conus artery": [
+  "Konusarterie",
+  "Ramus coni arteriosi"
+ ],
+ "Conus branch of anterior interventricular branch of coronary artery": [
+  "Konusast des vorderen Ramus interventricularis der Koronararterie",
+  ""
+ ],
+ "Coronary sinus": [
+  "Sinus coronarius",
+  "Sinus coronarius"
+ ],
+ "Costocervical trunk": [
+  "Truncus costocervicalis",
+  "Truncus costocervicalis"
+ ],
+ "Deep brachial artery": [
+  "Tiefe Oberarmarterie",
+  "Arteria profunda brachii"
+ ],
+ "Deep cervical artery": [
+  "Tiefe Halsarterie",
+  "Arteria cervicalis profunda"
+ ],
+ "Deep dorsal vein of penis": [
+  "Tiefe Rückenvene des Penis",
+  "Vena dorsalis profunda penis"
+ ],
+ "Deep femoral vein": [
+  "Tiefe Oberschenkelvene",
+  "Vena profunda femoris"
+ ],
+ "Deep palmar arch": [
+  "Tiefer Hohlhandbogen",
+  "Arcus palmaris profundus"
+ ],
+ "Deep palmar venous arch": [
+  "Tiefer venöser Hohlhandbogen",
+  "Arcus venosus palmaris profundus"
+ ],
+ "Deep plantar artery": [
+  "Tiefe Fußsohlenarterie",
+  ""
+ ],
+ "Deltoid branch of thoraco-acromial artery": [
+  "Deltoideusast der Arteria thoracoacromialis",
+  "Ramus deltoideus arteriae thoracoacromialis"
+ ],
+ "Descending aorta": [
+  "Aorta descendens",
+  "Aorta descendens"
+ ],
+ "Descending branch of colic artery": [
+  "Absteigender Ast der Kolonarterie",
+  ""
+ ],
+ "Descending branch of lateral circumflex femoral artery": [
+  "Absteigender Ast der Arteria circumflexa femoris lateralis",
+  "Ramus descendens arteriae circumflexae femoris lateralis"
+ ],
+ "Descending genicular artery": [
+  "Absteigende Kniearterie",
+  "Arteria genus descendens"
+ ],
+ "Descending thoracic aorta": [
+  "Brustaorta (absteigender Teil)",
+  "Aorta thoracica"
+ ],
+ "Diagonal branch of anterior descending branch of coronary artery": [
+  "Diagonalast des vorderen Ramus interventricularis der Koronararterie",
+  ""
+ ],
+ "Distal perforating artery": [
+  "Distale perforierende Arterie",
+  ""
+ ],
+ "Dorsal artery of penis": [
+  "Rückenarterie des Penis",
+  "Arteria dorsalis penis"
+ ],
+ "Dorsal carpal branch of radial artery": [
+  "Dorsaler Karpalast der Arteria radialis",
+  "Ramus carpalis dorsalis arteriae radialis"
+ ],
+ "Dorsal carpal branch of ulnar artery": [
+  "Dorsaler Karpalast der Arteria ulnaris",
+  "Ramus carpalis dorsalis arteriae ulnaris"
+ ],
+ "Dorsal digital artery of foot": [
+  "Dorsale Zehenarterie des Fußes",
+  "Arteria digitalis dorsalis pedis"
+ ],
+ "Dorsal metacarpal vein": [
+  "Dorsale Mittelhandvene",
+  "Vena metacarpea dorsalis"
+ ],
+ "Dorsal pancreatic artery": [
+  "Dorsale Pankreasarterie",
+  "Arteria pancreatica dorsalis"
+ ],
+ "Dorsal scapular artery": [
+  "Dorsale Schulterblattarterie",
+  "Arteria dorsalis scapulae"
+ ],
+ "Dorsal venous arch of foot": [
+  "Dorsaler venöser Fußbogen",
+  "Arcus venosus dorsalis pedis"
+ ],
+ "Dorsal venous network of hand": [
+  "Dorsales Venennetz der Hand",
+  "Rete venosum dorsale manus"
+ ],
+ "Dorsalis pedis artery": [
+  "Fußrückenarterie",
+  "Arteria dorsalis pedis"
+ ],
+ "Esophageal artery": [
+  "Ösophagusarterie",
+  "Arteriae oesophageae"
+ ],
+ "External iliac artery": [
+  "Arteria iliaca externa",
+  "Arteria iliaca externa"
+ ],
+ "External iliac vein": [
+  "Vena iliaca externa",
+  "Vena iliaca externa"
+ ],
+ "Femoral artery": [
+  "Oberschenkelarterie",
+  "Arteria femoralis"
+ ],
+ "Femoral vein": [
+  "Oberschenkelvene",
+  "Vena femoralis"
+ ],
+ "Fibular vein": [
+  "Wadenbeinvene",
+  "Vena fibularis"
+ ],
+ "First anterior branch of anterior interventricular branch of coronary artery": [
+  "Erster vorderer Ast des vorderen Ramus interventricularis der Koronararterie",
+  ""
+ ],
+ "First anterior ventricular branch of coronary artery": [
+  "Erster vorderer Ventrikelast der Koronararterie",
+  ""
+ ],
+ "First common palmar digital artery": [
+  "Erste gemeinsame palmare Fingerarterie",
+  ""
+ ],
+ "First posterior intercostal artery": [
+  "Erste hintere Zwischenrippenarterie",
+  "Arteria intercostalis posterior prima"
+ ],
+ "First posterior ventricular branch of coronary artery": [
+  "Erster hinterer Ventrikelast der Koronararterie",
+  ""
+ ],
+ "First septal branch of posterior interventricular artery": [
+  "Erster Septalast des hinteren Ramus interventricularis",
+  ""
+ ],
+ "Fourth common palmar digital artery": [
+  "Vierte gemeinsame palmare Fingerarterie",
+  ""
+ ],
+ "Gastric artery": [
+  "Magenarterie",
+  ""
+ ],
+ "Gastric vein": [
+  "Magenvene",
+  ""
+ ],
+ "Gastro-epiploic artery": [
+  "Gastroepiploische Arterie",
+  ""
+ ],
+ "Gastroepiploic vein": [
+  "Gastroepiploische Vene",
+  ""
+ ],
+ "Genicular vein": [
+  "Kniegelenkvene",
+  ""
+ ],
+ "Great cardiac vein": [
+  "Große Herzvene",
+  "Vena cordis magna"
+ ],
+ "Great pancreatic artery": [
+  "Große Pankreasarterie",
+  "Arteria pancreatica magna"
+ ],
+ "Great saphenous vein": [
+  "Große Saphenavene",
+  "Vena saphena magna"
+ ],
+ "Hemiazygos vein": [
+  "Vena hemiazygos",
+  "Vena hemiazygos"
+ ],
+ "Hepatic artery proper": [
+  "Eigentliche Leberarterie",
+  "Arteria hepatica propria"
+ ],
+ "Hepatic portal vein": [
+  "Pfortader",
+  "Vena portae hepatis"
+ ],
+ "Hepatic vein": [
+  "Lebervene",
+  "Vena hepatica"
+ ],
+ "Hypothalamic branch of posterior communicating artery": [
+  "Hypothalamusast der Arteria communicans posterior",
+  ""
+ ],
+ "Ileal artery": [
+  "Ileumarterie",
+  ""
+ ],
+ "Ileal branch of inferior branch of ileocolic artery": [
+  "Ileumast des unteren Astes der Arteria ileocolica",
+  ""
+ ],
+ "Ileal vein": [
+  "Ileumvene",
+  ""
+ ],
+ "Ileocolic artery": [
+  "Arteria ileocolica",
+  "Arteria ileocolica"
+ ],
+ "Ileocolic vein": [
+  "Vena ileocolica",
+  "Vena ileocolica"
+ ],
+ "Iliolumbar vein": [
+  "Vena iliolumbalis",
+  "Vena iliolumbalis"
+ ],
+ "Inferior branch of medial segmental artery": [
+  "Unterer Ast der medialen Segmentarterie",
+  ""
+ ],
+ "Inferior epigastric artery": [
+  "Arteria epigastrica inferior",
+  "Arteria epigastrica inferior"
+ ],
+ "Inferior epigastric vein": [
+  "Vena epigastrica inferior",
+  "Vena epigastrica inferior"
+ ],
+ "Inferior gluteal vein": [
+  "Untere Gesäßvene",
+  "Vena glutea inferior"
+ ],
+ "Inferior lateral genicular artery": [
+  "Untere laterale Kniearterie",
+  "Arteria genus inferior lateralis"
+ ],
+ "Inferior lingular artery": [
+  "Untere Lingulaarterie",
+  ""
+ ],
+ "Inferior lingular vein": [
+  "Untere Lingulavene",
+  ""
+ ],
+ "Inferior medial genicular artery": [
+  "Untere mediale Kniearterie",
+  "Arteria genus inferior medialis"
+ ],
+ "Inferior mesenteric artery": [
+  "Arteria mesenterica inferior",
+  "Arteria mesenterica inferior"
+ ],
+ "Inferior mesenteric vein": [
+  "Vena mesenterica inferior",
+  "Vena mesenterica inferior"
+ ],
+ "Inferior pancreatic artery": [
+  "Untere Pankreasarterie",
+  ""
+ ],
+ "Inferior pancreaticoduodenal artery": [
+  "Untere Pankreatikoduodenalarterie",
+  "Arteria pancreaticoduodenalis inferior"
+ ],
+ "Inferior part of anterior segmental vein": [
+  "Unterer Anteil der vorderen Segmentvene",
+  ""
+ ],
+ "Inferior part of medial segmental vein": [
+  "Unterer Anteil der medialen Segmentvene",
+  ""
+ ],
+ "Inferior phrenic artery": [
+  "Arteria phrenica inferior",
+  "Arteria phrenica inferior"
+ ],
+ "Inferior phrenic vein": [
+  "Vena phrenica inferior",
+  "Vena phrenica inferior"
+ ],
+ "Inferior pulmonary vein": [
+  "Untere Lungenvene",
+  "Vena pulmonalis inferior"
+ ],
+ "Inferior segmental branch of renal artery": [
+  "Unterer Segmentast der Nierenarterie",
+  ""
+ ],
+ "Inferior suprarenal artery": [
+  "Arteria suprarenalis inferior",
+  "Arteria suprarenalis inferior"
+ ],
+ "Inferior thyroid artery": [
+  "Arteria thyroidea inferior",
+  "Arteria thyroidea inferior"
+ ],
+ "Inferior ulnar collateral artery": [
+  "Untere ulnare Kollateralarterie",
+  "Arteria collateralis ulnaris inferior"
+ ],
+ "Inferior vena cava": [
+  "Untere Hohlvene",
+  "Vena cava inferior"
+ ],
+ "Insular part of middle cerebral artery": [
+  "Inselanteil der Arteria cerebri media",
+  ""
+ ],
+ "Intermediomedial branch of callosomarginal artery": [
+  "Intermediomedialer Ast der Arteria callosomarginalis",
+  ""
+ ],
+ "Internal carotid artery": [
+  "Arteria carotis interna",
+  "Arteria carotis interna"
+ ],
+ "Internal iliac artery": [
+  "Arteria iliaca interna",
+  "Arteria iliaca interna"
+ ],
+ "Internal iliac vein": [
+  "Vena iliaca interna",
+  "Vena iliaca interna"
+ ],
+ "Internal jugular vein": [
+  "Vena jugularis interna",
+  "Vena jugularis interna"
+ ],
+ "Internal pudendal vein": [
+  "Innere Schamvene",
+  "Vena pudenda interna"
+ ],
+ "Internal thoracic artery": [
+  "Arteria thoracica interna",
+  "Arteria thoracica interna"
+ ],
+ "Internal thoracic vein": [
+  "Vena thoracica interna",
+  "Vena thoracica interna"
+ ],
+ "Lateral basal segmental artery": [
+  "Laterale basale Segmentarterie",
+  ""
+ ],
+ "Lateral basal segmental vein": [
+  "Laterale basale Segmentvene",
+  ""
+ ],
+ "Lateral branch of anterior basal segmental artery": [
+  "Lateraler Ast der vorderen basalen Segmentarterie",
+  ""
+ ],
+ "Lateral branch of lateral basal segmental artery": [
+  "Lateraler Ast der lateralen basalen Segmentarterie",
+  ""
+ ],
+ "Lateral branch of pontine artery": [
+  "Lateraler Ast der Arteria pontis",
+  ""
+ ],
+ "Lateral branch of superior cerebellar artery": [
+  "Lateraler Ast der Arteria cerebelli superior",
+  ""
+ ],
+ "Lateral branch of superior segmental artery": [
+  "Lateraler Ast der oberen Segmentarterie",
+  ""
+ ],
+ "Lateral circumflex femoral artery": [
+  "Arteria circumflexa femoris lateralis",
+  "Arteria circumflexa femoris lateralis"
+ ],
+ "Lateral circumflex femoral vein": [
+  "Vena circumflexa femoris lateralis",
+  "Vena circumflexa femoris lateralis"
+ ],
+ "Lateral frontobasal artery": [
+  "Laterale frontobasale Arterie",
+  ""
+ ],
+ "Lateral inferior segmental branch of portal vein": [
+  "Lateraler unterer Segmentast der Pfortader",
+  ""
+ ],
+ "Lateral inferior segmental hepatic artery": [
+  "Laterale untere Segmentarterie der Leber",
+  ""
+ ],
+ "Lateral inferior segmental tributary of hepatic vein": [
+  "Lateraler unterer Segmentzufluss der Lebervene",
+  ""
+ ],
+ "Lateral occipital artery": [
+  "Arteria occipitalis lateralis",
+  ""
+ ],
+ "Lateral plantar artery": [
+  "Arteria plantaris lateralis",
+  "Arteria plantaris lateralis"
+ ],
+ "Lateral proper palmar digital artery of little finger": [
+  "Eigentliche laterale palmare Fingerarterie des Kleinfingers",
+  "Arteria digitalis palmaris propria lateralis digiti minimi"
+ ],
+ "Lateral proper palmar digital artery of middle finger": [
+  "Eigentliche laterale palmare Fingerarterie des Mittelfingers",
+  "Arteria digitalis palmaris propria lateralis digiti medii"
+ ],
+ "Lateral proper palmar digital artery of ring finger": [
+  "Eigentliche laterale palmare Fingerarterie des Ringfingers",
+  "Arteria digitalis palmaris propria lateralis digiti anularis"
+ ],
+ "Lateral sacral vein": [
+  "Laterale Kreuzbeinvene",
+  "Vena sacralis lateralis"
+ ],
+ "Lateral superior genicular artery": [
+  "Obere laterale Kniearterie",
+  "Arteria genus superior lateralis"
+ ],
+ "Lateral superior segmental branch of portal vein": [
+  "Lateraler oberer Segmentast der Pfortader",
+  ""
+ ],
+ "Lateral superior segmental hepatic artery": [
+  "Laterale obere Segmentarterie der Leber",
+  ""
+ ],
+ "Lateral superior segmental tributary of hepatic vein": [
+  "Lateraler oberer Segmentzufluss der Lebervene",
+  ""
+ ],
+ "Lateral tarsal artery": [
+  "Arteria tarsea lateralis",
+  "Arteria tarsea lateralis"
+ ],
+ "Lateral thoracic artery": [
+  "Arteria thoracica lateralis",
+  "Arteria thoracica lateralis"
+ ],
+ "Lateral thoracic vein": [
+  "Vena thoracica lateralis",
+  "Vena thoracica lateralis"
+ ],
+ "Laterobasal branch of posterior basal segmental artery": [
+  "Lateral-basaler Ast der hinteren basalen Segmentarterie",
+  ""
+ ],
+ "Lobe branch of hepatic artery": [
+  "Lappenast der Leberarterie",
+  ""
+ ],
+ "Lumbar artery": [
+  "Arteria lumbalis",
+  "Arteriae lumbales"
+ ],
+ "Lumbar vein": [
+  "Lumbalvene",
+  "Venae lumbales"
+ ],
+ "Marginal branch of coronary artery": [
+  "Randast der Koronararterie",
+  ""
+ ],
+ "Marginal colic artery": [
+  "Randkolonarterie",
+  "Arteria marginalis coli"
+ ],
+ "Marginal vein": [
+  "Randvene des Herzens",
+  ""
+ ],
+ "Medial basal segmental artery": [
+  "Mediale basale Segmentarterie",
+  ""
+ ],
+ "Medial basal segmental vein": [
+  "Mediale basale Segmentvene",
+  ""
+ ],
+ "Medial brachial vein": [
+  "Mediale Oberarmvene",
+  ""
+ ],
+ "Medial branch of pontine artery": [
+  "Medialer Ast der Arteria pontis",
+  ""
+ ],
+ "Medial branch of superior cerebellar artery": [
+  "Medialer Ast der Arteria cerebelli superior",
+  ""
+ ],
+ "Medial branch of superior segmental artery": [
+  "Medialer Ast der oberen Segmentarterie",
+  ""
+ ],
+ "Medial circumflex femoral vein": [
+  "Vena circumflexa femoris medialis",
+  "Vena circumflexa femoris medialis"
+ ],
+ "Medial frontobasal artery": [
+  "Mediale frontobasale Arterie",
+  ""
+ ],
+ "Medial inferior segmental branch of portal vein": [
+  "Medialer unterer Segmentast der Pfortader",
+  ""
+ ],
+ "Medial inferior segmental hepatic artery": [
+  "Mediale untere Segmentarterie der Leber",
+  ""
+ ],
+ "Medial inferior segmental tributary of middle hepatic vein": [
+  "Medialer unterer Segmentzufluss der mittleren Lebervene",
+  ""
+ ],
+ "Medial occipital artery": [
+  "Arteria occipitalis medialis",
+  ""
+ ],
+ "Medial plantar artery": [
+  "Arteria plantaris medialis",
+  "Arteria plantaris medialis"
+ ],
+ "Medial proper palmar digital artery of index finger": [
+  "Eigentliche mediale palmare Fingerarterie des Zeigefingers",
+  "Arteria digitalis palmaris propria medialis indicis"
+ ],
+ "Medial proper palmar digital artery of middle finger": [
+  "Eigentliche mediale palmare Fingerarterie des Mittelfingers",
+  "Arteria digitalis palmaris propria medialis digiti medii"
+ ],
+ "Medial proper palmar digital artery of ring finger": [
+  "Eigentliche mediale palmare Fingerarterie des Ringfingers",
+  "Arteria digitalis palmaris propria medialis digiti anularis"
+ ],
+ "Medial superior genicular artery": [
+  "Obere mediale Kniearterie",
+  "Arteria genus superior medialis"
+ ],
+ "Medial superior segmental branch of portal vein": [
+  "Medialer oberer Segmentast der Pfortader",
+  ""
+ ],
+ "Medial superior segmental hepatic artery": [
+  "Mediale obere Segmentarterie der Leber",
+  ""
+ ],
+ "Medial superior segmental tributary of hepatic vein": [
+  "Medialer oberer Segmentzufluss der Lebervene",
+  ""
+ ],
+ "Median antebrachial vein": [
+  "Mediane Unterarmvene",
+  "Vena mediana antebrachii"
+ ],
+ "Median cubital vein": [
+  "Mediane Ellenbeugenvene",
+  "Vena mediana cubiti"
+ ],
+ "Median sacral vein": [
+  "Mediane Kreuzbeinvene",
+  "Vena sacralis mediana"
+ ],
+ "Mediobasal branch of posterior basal segmental artery": [
+  "Mediobasaler Ast der hinteren basalen Segmentarterie",
+  ""
+ ]
+}

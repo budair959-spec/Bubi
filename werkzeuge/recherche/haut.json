@@ -1,0 +1,145 @@
+{
+  "id": "haut",
+  "name": "Haut",
+  "latin": "Cutis",
+  "levels": [
+    {
+      "n": 1,
+      "title": "Haut im Querschnitt",
+      "latin": "Cutis",
+      "size": "2–4 mm Gesamtdicke (Epidermis 50–100 µm, Dermis 1–2 mm, Subkutis 1–2 mm)",
+      "text": "Die Haut besteht aus drei Schichten: Epidermis, Dermis und Subkutis. Die Dermis und die Subkutis machen den größten Teil der Dicke aus. In der Dermis liegen Blutgefäße, Nerven und Hautanhangsgebilde.",
+      "labels": [
+        {"name": "Epidermis (Oberhaut)", "latin": "Epidermis", "info": "Verhornendes Plattenepithel, das als Schutzbarriere nach außen dient."},
+        {"name": "Hornschicht", "latin": "Stratum corneum", "info": "Abgestorbene, verhornte Zellen, die den Wasserverlust begrenzen."},
+        {"name": "Dermis (Lederhaut)", "latin": "Dermis", "info": "Bindegewebsschicht mit Gefäßen, Nerven und Drüsen."},
+        {"name": "Subkutis (Unterhaut)", "latin": "Tela subcutanea", "info": "Lockeres Bindegewebe mit Fettgewebe, das als Energiespeicher und Polster dient."},
+        {"name": "Haarfollikel", "latin": "Folliculus pili", "info": "Hülle, in der der Haarschaft verankert ist und wächst."},
+        {"name": "Talgdrüse", "latin": "Glandula sebacea", "info": "Gibt Talg in den Haarfollikel ab und fettet Haut und Haare."},
+        {"name": "Schweißdrüse", "latin": "Glandula sudorifera", "info": "Bildet Schweiß zur Wärmeregulation."},
+        {"name": "Blutgefäße", "latin": "Vasa sanguinea cutis", "info": "Versorgen Epidermis und Dermis und regulieren die Wärmeabgabe."}
+      ],
+      "fact": "Die Haut wiegt bei Erwachsenen 3,5–10 kg und hat eine Fläche von 1,5–2 m². Damit ist sie das größte Organ des Körpers.",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK144027",
+        "https://www.ncbi.nlm.nih.gov/books/NBK279255"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Epidermis mit Schichten",
+      "latin": "Epidermis",
+      "size": "50–100 µm lebende Schichten (ohne Handflächen und Fußsohlen)",
+      "text": "Die Epidermis besteht aus vier bis fünf Zellschichten, die von der Basalschicht bis zur Hornschicht reichen. Die Zellen wandern von unten nach oben und verhornen dabei. Die Epidermis ist gefäßfrei und wird aus der Dermis ernährt.",
+      "labels": [
+        {"name": "Basalschicht", "latin": "Stratum basale", "info": "Einzellage teilungsaktiver Stammzellen, auf der Basalmembran verankert."},
+        {"name": "Stachelzellschicht", "latin": "Stratum spinosum", "info": "Mehrere Zelllagen, die durch Desmosomen miteinander verbunden sind."},
+        {"name": "Körnerschicht", "latin": "Stratum granulosum", "info": "Zellen bilden Keratohyalin-Granula und beginnen zu verhornen."},
+        {"name": "Hornschicht", "latin": "Stratum corneum", "info": "Abgestorbene Korneozyten mit Lipiden als Barriere."},
+        {"name": "Keratinozyten", "latin": "Keratinocyti", "info": "Hauptzelltyp, der etwa 95 % der Epidermiszellen ausmacht."},
+        {"name": "Melanozyten", "latin": "Melanocyti", "info": "Bilden das Pigment Melanin, das vor UV-Strahlung schützt."},
+        {"name": "Langerhans-Zellen", "latin": "Cellulae Langerhans", "info": "Immunzellen, die Antigene erkennen und präsentieren."},
+        {"name": "Merkel-Zellen", "latin": "Cellulae Merkel", "info": "Mechanorezeptoren, die an der Tastwahrnehmung beteiligt sind."},
+        {"name": "Basalmembran", "latin": "Lamina basalis", "info": "Trennt die Epidermis von der Dermis und verankert die Basalzellen."}
+      ],
+      "fact": "Keratinozyten machen etwa 95 % der Epidermiszellen aus. Die Epidermis erneuert sich bei jungen Erwachsenen in 28–30 Tagen vollständig.",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK144027",
+        "https://onlinelibrary.wiley.com/doi/full/10.1002/9781119709268.rook002",
+        "https://elsevier-elibrary.com/contents/fullcontent/71287/epubcontent_v2/OEBPS/B978072953995150029X.htm",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+        "https://training.seer.cancer.gov/melanoma/anatomy/layers.html"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Keratinozyt",
+      "latin": "Keratinocytus",
+      "size": "ca. 10–14 µm Durchmesser (Basalzelle; Stachelzellen bis ca. 15 µm)",
+      "text": "Keratinozyten sind die Hauptzellen der Epidermis und bilden das Protein Keratin. Mit zunehmender Reife wandern sie an die Oberfläche und verhornen. Ihre Zell-Zell-Verbindungen sichern den Zusammenhalt der Epidermis.",
+      "labels": [
+        {"name": "Zellkern", "latin": "Nucleus", "info": "Enthält die DNA der Zelle."},
+        {"name": "Keratinfilamente", "latin": "Filamenta intermedia (Keratin)", "info": "Stabilisieren die Zelle mechanisch und machen die Haut widerstandsfähig."},
+        {"name": "Desmosomen", "latin": "Desmosomata", "info": "Verbinden benachbarte Zellen fest miteinander."},
+        {"name": "Hemidesmosomen", "latin": "Hemidesmosomata", "info": "Verankern die Basalzelle an der Basalmembran."},
+        {"name": "Keratohyalin-Granula", "latin": "Granula keratohyalina", "info": "Speichern Vorläuferproteine für die Verhornung."},
+        {"name": "Mitochondrien", "latin": "Mitochondria", "info": "Liefern die Energie (ATP) für die Zellfunktionen."},
+        {"name": "Golgi-Apparat", "latin": "Apparatus Golgi", "info": "Verpackt und sortiert Proteine und Lipide."},
+        {"name": "Zellmembran", "latin": "Membrana plasmatica", "info": "Begrenzt die Zelle und reguliert den Stoffaustausch."}
+      ],
+      "fact": "In einer Kulturstudie differenzierten Keratinozyten ab 12 µm Durchmesser irreversibel und teilten sich nicht mehr. Kleinere Zellen (11 µm und weniger) bildeten Kolonien.",
+      "sources": [
+        "https://onlinelibrary.wiley.com/doi/full/10.1002/9781119709268.rook002",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC390574"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Zellkern",
+      "latin": "Nucleus",
+      "size": "5–10 µm Durchmesser",
+      "text": "Der Zellkern ist meist das größte Organell der Zelle und kann bis zu 10 % des Zellraums einnehmen. Er ist von einer doppelten Membran umgeben, die durch Kernporen Stoffe austauscht. Im Inneren liegt das Chromatin, also die verpackte DNA.",
+      "labels": [
+        {"name": "Kernhülle", "latin": "Membrana nuclearis", "info": "Doppelte Membran, die den Kern vom Zellplasma trennt."},
+        {"name": "Kernporen", "latin": "Poria nuclearia", "info": "Kanäle in der Kernhülle für den Transport von RNA und Proteinen."},
+        {"name": "Nukleolus (Kernkörperchen)", "latin": "Nucleolus", "info": "Hier entstehen die Ribosomen-Untereinheiten."},
+        {"name": "Heterochromatin", "latin": "Heterochromatinum", "info": "Dicht gepacktes, meist inaktives Chromatin am Kernrand."},
+        {"name": "Euchromatin", "latin": "Euchromatinum", "info": "Locker gepacktes, aktives Chromatin."},
+        {"name": "Kernplasma", "latin": "Nucleoplasma", "info": "Gelartige Grundsubstanz im Zellkern."},
+        {"name": "Raues endoplasmatisches Retikulum", "latin": "Reticulum endoplasmaticum rugosum", "info": "Membransystem, das an die Kernhülle anschließt und Proteine herstellt."},
+        {"name": "Zellplasma", "latin": "Cytoplasma", "info": "Umgibt den Kern und enthält die übrigen Organellen."}
+      ],
+      "fact": "Der Zellkern kann bis zu 10 % des Zellraums einnehmen. Er ist das größte Organell der Zelle.",
+      "sources": [
+        "https://www.kenhub.com/en/library/anatomy/cell-nucleus",
+        "https://nigms.nih.gov/biobeat/2021/03/take-a-tour-of-your-cells-organelles",
+        "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=109953"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Chromatin und Nukleosom",
+      "latin": "Chromatinum, Nucleosoma",
+      "size": "ca. 8–11 nm Durchmesser (je nach Messung; Literaturwert 11 nm)",
+      "text": "Chromatin ist die verpackte DNA im Zellkern. Die Grundeinheit ist das Nukleosom: Etwa 146–147 Basenpaare DNA sind um einen Kern aus acht Histonen gewickelt. Zwischen den Nukleosomen liegt Linker-DNA.",
+      "labels": [
+        {"name": "Histon-Oktamer (Kern)", "latin": "Octamer histonicum", "info": "Acht Histonproteine, um die die DNA gewickelt ist."},
+        {"name": "Histon H2A", "latin": "Histonum H2A", "info": "Kernhiston, Teil des Oktamers."},
+        {"name": "Histon H2B", "latin": "Histonum H2B", "info": "Kernhiston, Teil des Oktamers."},
+        {"name": "Histon H3", "latin": "Histonum H3", "info": "Kernhiston, Teil des Oktamers; trägt Modifikationen zur Genregulation."},
+        {"name": "Histon H4", "latin": "Histonum H4", "info": "Kernhiston, Teil des Oktamers."},
+        {"name": "Histon H1 (Linkerhiston)", "latin": "Histonum H1", "info": "Bindet die Linker-DNA und stabilisiert die höhere Verpackung."},
+        {"name": "Linker-DNA", "latin": "DNA interstitialis", "info": "Verbindungsstück der DNA zwischen zwei Nukleosomen."},
+        {"name": "DNA-Doppelhelix (umwickelt)", "latin": "DNA", "info": "Um das Histon-Oktamer gewickelte DNA mit 146–147 Basenpaaren."}
+      ],
+      "fact": "Um jedes Nukleosom sind 146 bis 147 Basenpaare DNA gewickelt. Ein DNA-Strang hat einen Durchmesser von etwa 1,1 nm.",
+      "sources": [
+        "https://arxiv.org/pdf/1102.0761",
+        "https://rotel.pressbooks.pub/genetics/chapter/geometry-of-the-double-helix/"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "DNA-Doppelhelix",
+      "latin": "Acidum desoxyribonucleicum",
+      "size": "2 nm Durchmesser der Doppelhelix; 0,34 nm Abstand zwischen zwei Basenpaaren",
+      "text": "Die DNA besteht aus zwei Strängen, die sich schraubenförmig umeinander winden. Die beiden Stränge werden durch Basenpaare aus Adenin, Thymin, Guanin und Cytosin zusammengehalten. Das Zucker-Phosphat-Rückgrat bildet die Außenseite der Helix.",
+      "labels": [
+        {"name": "Zucker-Phosphat-Rückgrat", "latin": "Backbone", "info": "Außenseite der Helix aus Desoxyribose und Phosphatgruppen."},
+        {"name": "Phosphatgruppe", "latin": "Phosphas", "info": "Verbindet die Zuckereinheiten zu einem Strang."},
+        {"name": "Desoxyribose", "latin": "Deoxyribosum", "info": "Zuckerbaustein des Rückgrats."},
+        {"name": "Adenin (A)", "latin": "Adeninum", "info": "Purinbase, paart sich mit Thymin."},
+        {"name": "Thymin (T)", "latin": "Thyminum", "info": "Pyrimidinbase, paart sich mit Adenin."},
+        {"name": "Guanin (G)", "latin": "Guaninum", "info": "Purinbase, paart sich mit Cytosin."},
+        {"name": "Cytosin (C)", "latin": "Cytosinum", "info": "Pyrimidinbase, paart sich mit Guanin."},
+        {"name": "Wasserstoffbrücken", "latin": "Pontes hydrogenii", "info": "Halten die Basenpaare zusammen."},
+        {"name": "Große und kleine Furche", "latin": "Sulcus major / minor", "info": "Spalten an der Helixoberfläche, an denen Proteine binden."}
+      ],
+      "fact": "Benachbarte Basenpaare liegen 0,34 nm auseinander. Die Doppelhelix hat einen Durchmesser von 2 nm.",
+      "sources": [
+        "https://rotel.pressbooks.pub/genetics/chapter/geometry-of-the-double-helix/",
+        "https://arxiv.org/pdf/1102.0761"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{"id":"niere","name":"Niere","latin":"Ren","levels":[
+{"n":1,"title":"Niere (Längsschnitt)","latin":"Ren","size":"10–12 cm lang, 5–7 cm breit, 3–5 cm dick; 120–170 g schwer","text":"Die Niere ist ein bohnenförmiges, retroperitoneales Organ auf Höhe von T12 bis L3. Im Schnitt sieht man die helle Rinde (Cortex), das dunklere Mark (Medulla) mit den Pyramiden und das Nierenbecken. Hier entsteht der Urin aus dem Blut.","labels":[
+{"name":"Nierenrinde","latin":"Cortex renalis","info":"Äußere Schicht mit den Nierenkörperchen und den meisten Tubuli."},
+{"name":"Nierenmark","latin":"Medulla renalis","info":"Innere Schicht, in der die Sammelrohre den Urin konzentrieren."},
+{"name":"Nierenpyramide","latin":"Pyramides renales","info":"Keilförmige Markabschnitte, deren Spitzen in die Nierenkelche münden."},
+{"name":"Nierensäule","latin":"Columna renalis","info":"Rindengewebe zwischen den Markpyramiden, leitet Gefäße zur Rinde."},
+{"name":"Nierenbecken","latin":"Pelvis renalis","info":"Sammelraum, in dem der Urin aus den Kelchen zusammenläuft."},
+{"name":"Nierenkelche","latin":"Calices renales","info":"Trichterförmige Auffangräume, die die Pyramidenspitzen umfassen."},
+{"name":"Nierenkapsel","latin":"Capsula fibrosa","info":"Bindegewebige Hülle, die dem Organ Form und Schutz gibt."},
+{"name":"Nierenarterie","latin":"Arteria renalis","info":"Führt etwa ein Fünftel bis ein Viertel des Herzzeitvolumens in die Niere."},
+{"name":"Nierenvene","latin":"Vena renalis","info":"Leitet das gereinigte Blut zur unteren Hohlvene zurück."},
+{"name":"Harnleiter","latin":"Ureter","info":"Transportiert den Urin vom Nierenbecken zur Harnblase."}
+],"fact":"Laut StatPearls ist eine Niere etwa so groß wie eine geschlossene Faust.","sources":["https://www.ncbi.nlm.nih.gov/books/NBK482385/","https://statpearls.com/as/renal/28331/","https://doctorlib.org/nephrology/kidney/3.html","https://openstax.org/books/anatomy-and-physiology/pages/25-3-gross-anatomy-of-the-kidney"]},
+{"n":2,"title":"Nephron","latin":"Nephron","size":"Gesamtlänge 30–55 mm (Britannica); 45–65 mm inkl. Sammelrohr (Ganong); proximaler Tubulus ca. 15 mm lang, 55 µm Durchmesser (Ganong)","text":"Das Nephron ist die funktionelle Einheit der Niere und besteht aus Nierenkörperchen und Tubulussystem. Im Glomerulus wird Blut gefiltert, das Filtrat durchläuft dann Tubulus, Henle-Schleife und Sammelrohr. Dabei werden Wasser und Stoffe zurückgewonnen, Abfallstoffe bleiben im Urin.","labels":[
+{"name":"Glomerulus","latin":"Glomerulus","info":"Kapillarknäuel, in dem das Blut unter Druck gefiltert wird."},
+{"name":"Bowman-Kapsel","latin":"Capsula glomeruli","info":"Doppelwandige Kapsel, die den Glomerulus umschließt und das Filtrat aufnimmt."},
+{"name":"Proximaler Tubulus","latin":"Tubulus contortus proximalis","info":"Resorbiert den größten Teil von Wasser, Glukose und Salzen zurück ins Blut."},
+{"name":"Henle-Schleife","latin":"Ansa nephroni","info":"U-förmige Schleife, die den Gradienten für die Urinkonzentration aufbaut."},
+{"name":"Distaler Tubulus","latin":"Tubulus contortus distalis","info":"Feinregulation von Salz- und Säure-Basen-Haushalt."},
+{"name":"Sammelrohr","latin":"Ductus colligens","info":"Sammelt die Filtrate mehrerer Nephrone und gibt den Urin ins Nierenbecken ab."},
+{"name":"Zuführende Arteriole","latin":"Arteriola afferens","info":"Bringt das Blut zum Glomerulus."},
+{"name":"Abführende Arteriole","latin":"Arteriola efferens","info":"Führt das Blut vom Glomerulus weg zu den Tubuli-Kapillaren."},
+{"name":"Macula densa","latin":"Macula densa","info":"Sensorzellen im distalen Tubulus, die den Salzgehalt messen und den Gefäßtonus steuern."}
+],"fact":"Die Gesamtlänge eines Nephrons einschließlich Sammelrohr liegt nach Ganong bei 45–65 mm.","sources":["https://doctorlib.org/physiology/ganong-review-medical-physiology/44.html","https://www.britannica.com/science/nephron","http://www.britannica.com/science/How-long-is-a-typical-human-nephron"]},
+{"n":3,"title":"Nierenkörperchen (Glomerulus)","latin":"Corpusculum renale","size":"ca. 200 µm Durchmesser","text":"Im Nierenkörperchen bildet ein Kapillarknäuel eine Schlinge in der doppelwandigen Bowman-Kapsel. Der Blutdruck presst Wasser und kleine Moleküle durch die Gefäßwand in den Kapselraum. Größere Moleküle wie Albumin werden weitgehend zurückgehalten.","labels":[
+{"name":"Glomeruläre Kapillaren","latin":"Capillares glomerulares","info":"Kapillarknäuel, durch dessen Wand das Filtrat austritt."},
+{"name":"Bowman-Kapsel","latin":"Capsula glomeruli","info":"Doppelwandige Kapsel, die das Knäuel umgibt."},
+{"name":"Bowman-Raum","latin":"Spatium capsulare","info":"Kapselraum, in dem sich das Primärfiltrat sammelt."},
+{"name":"Podozyten","latin":"Podocyti","info":"Epithelzellen des inneren Kapselblatts, die die Filtration abdichten."},
+{"name":"Mesangialzellen","latin":"Cellulae mesangiales","info":"Stützzellen zwischen den Kapillaren, die das Knäuel formen."},
+{"name":"Fenestriertes Endothel","latin":"Endothelium fenestratum","info":"Kapillarinnenschicht mit Poren, die den Durchtritt des Filtrats erlauben."},
+{"name":"Glomeruläre Basalmembran","latin":"Membrana basalis glomeruli","info":"Dicke Basalmembran zwischen Endothel und Podozyten, wichtigster Filterbestandteil."},
+{"name":"Zuführende Arteriole","latin":"Arteriola afferens","info":"Bringt das Blut mit hohem Druck in das Knäuel."},
+{"name":"Abführende Arteriole","latin":"Arteriola efferens","info":"Führt das Blut aus dem Knäuel ab und erzeugt Gegendruck."}
+],"fact":"Pro Glomerulustuft gibt es laut AJKD etwa 500–600 Podozyten.","sources":["https://clinicalpub.com/glomerular-cell-biology","https://doctorlib.org/physiology/ganong-review-medical-physiology/44.html","https://www.ajkd.org/article/S0272-6386(11)01071-7/fulltext"]},
+{"n":4,"title":"Podozyt auf Kapillare","latin":"Podocytus","size":"Filtrationsschlitze ca. 30–40 nm breit (Ganong gibt 25 nm an)","text":"Podozyten sind sternförmige Epithelzellen, die die Kapillare von außen umschlingen. Ihre Fußfortsätze (Pedizellen) verzahnen sich und lassen schmale Spalte frei. Diese Spalte werden von einer dünnen Schlitzmembran überbrückt.","labels":[
+{"name":"Podozytenkörper","latin":"Corpus podocyti","info":"Zellkörper, der in den Harnraum ragt und die Fortsätze trägt."},
+{"name":"Fußfortsätze","latin":"Pedicelli","info":"Verzahnte Zellausläufer, die die Kapillare umschlingen."},
+{"name":"Filtrationsschlitz","latin":"Fissura filtrationis","info":"Schmaler Spalt zwischen zwei Fußfortsätzen, durch den das Filtrat fließt."},
+{"name":"Schlitzmembran","latin":"Diaphragma fissurae","info":"Dünne Proteinmembran, die den Filtrationsschlitz überbrückt."},
+{"name":"Nephrin","latin":"Nephrinum","info":"Hauptbestandteil der Schlitzmembran, für die Barriere essenziell."},
+{"name":"Podocin","latin":"Podocinum","info":"Membranprotein der Schlitzmembran, das Nephrin verankert."},
+{"name":"Aktinzytoskelett","latin":"Cytoskeleton actinicum","info":"Stützgerüst im Fußfortsatz, das die Form der Zelle bestimmt."},
+{"name":"Kapillar-Endothel","latin":"Endothelium capillare","info":"Innere Kapillarschicht mit Poren, auf der die Podozyten liegen."},
+{"name":"Basalmembran","latin":"Membrana basalis glomeruli","info":"Schicht, an der die Fußfortsätze über Integrine haften."},
+{"name":"Integrine","latin":"Integrinum","info":"Verankerungsproteine, die die Fußfortsätze an der Basalmembran befestigen."}
+],"fact":"Podozyten haben laut StatPearls nur eine begrenzte Fähigkeit zur Reparatur und Regeneration.","sources":["https://www.jci.org/articles/view/22562","https://www.ajkd.org/article/S0272-6386(11)01071-7/fulltext","https://pmc.ncbi.nlm.nih.gov/articles/PMC3185190","https://ncbi.nlm.nih.gov/books/NBK554544","https://journals.physiology.org/doi/full/10.1152/physrev.00020.2002","https://doctorlib.org/physiology/ganong-review-medical-physiology/44.html"]},
+{"n":5,"title":"Filtrationsbarriere","latin":"Barrier filtrationis glomerularis","size":"Schlitzmembran 30–40 nm breit; Poren ca. 5–15 nm; glomeruläre Basalmembran 200–400 nm dick","text":"Drei Schichten bilden die glomeruläre Filtrationsbarriere: das fenestrierte Endothel, die Basalmembran und die Schlitzmembran der Podozyten. Wasser und kleine Moleküle passieren, Albumin wird durch die kleinen Poren der Schlitzmembran weitgehend zurückgehalten. Eine Störung dieser Barriere führt zu Proteinurie.","labels":[
+{"name":"Fenestriertes Endothel","latin":"Endothelium fenestratum","info":"Erste Schicht mit Poren von etwa 30 nm, die den Durchtritt erlauben."},
+{"name":"Endothel-Glykokalyx","latin":"Glycocalyx","info":"Zuckerreiche Schicht auf dem Endothel, die als Vorfilter wirkt."},
+{"name":"Glomeruläre Basalmembran","latin":"Membrana basalis glomeruli","info":"Mittlere Schicht aus Kollagen und Proteoglykanen, 200–400 nm dick."},
+{"name":"Schlitzmembran","latin":"Diaphragma fissurae","info":"Äußerste Barriere mit Poren von etwa 5–15 nm Größe."},
+{"name":"Nephrin","latin":"Nephrinum","info":"Hauptprotein der Schlitzmembran, bildet das Porennetz."},
+{"name":"CD2AP","latin":"CD2-assoziiertes Protein","info":"Verbindet die Schlitzmembran mit dem Aktinzytoskelett."},
+{"name":"Podozyt-Fußfortsatz","latin":"Pedicellus","info":"Zellausläufer, der die Schlitzmembran trägt."},
+{"name":"Filtrationsschlitz","latin":"Fissura filtrationis","info":"Spalt, durch den das Filtrat den Harnraum erreicht."},
+{"name":"Fensterpore","latin":"Fenestra","info":"Endothelpore mit minimal etwa 30 nm Durchmesser."}
+],"fact":"Die Poren der Schlitzmembran sind laut StatPearls etwa so groß wie ein Albuminmolekül.","sources":["https://www.ajkd.org/article/S0272-6386(11)01071-7/fulltext","https://pmc.ncbi.nlm.nih.gov/articles/PMC525751","https://pmc.ncbi.nlm.nih.gov/articles/PMC3185190","https://ncbi.nlm.nih.gov/books/NBK554544","https://www.jci.org/articles/view/22562"]}
+]}
