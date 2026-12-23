@@ -93,7 +93,7 @@ export class Stoffe{
             float hell=smoothstep(.10,.32,dot(c,vec3(.33)));float ad=adern(vP,95.)*(k==10?.3:1.)*(1.-w);c=mix(c,mix(c*.45,vec3(.42,.06,.055),.55),ad*mix(.22,.55,hell));
             #endif
             if(w>.01){ // Fett in den Furchen des Herzens
-              float kl=rauschen(vP*230.).w,ra=smoothstep(.34,.70,w+(g2-.5)*.30+(kl-.5)*.22)*.94;vec3 fe=mix(vec3(.72,.50,.25),vec3(.82,.66,.42),kl)*mix(.86,1.05,g);
+              float kl=rauschen(vP*230.).w,ra=smoothstep(.42,.98,w+(g2-.5)*.16+(kl-.5)*.14)*.88;vec3 fe=mix(vec3(.72,.50,.25),vec3(.82,.66,.42),kl)*mix(.86,1.05,g);
               #ifdef FEIN
               fe*=.86+.24*lage(vP,330.,.0011*ra);fe=mix(fe,vec3(.55,.10,.07),adern(vP+.3,160.)*.35);
               #endif
