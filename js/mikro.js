@@ -1,6 +1,6 @@
 // Stufenloser Zoom durch verschachtelte Szenen. Jede Szene enthält an "ziel" die nächste.
-import {setCtx} from './zeichnen.js';import {S1} from './szenen1.js';import {S2} from './szenen2.js';
-export const SZENEN={...S1,...S2};
+import {setCtx} from './zeichnen.js';import {S1} from './szenen1.js';import {S2} from './szenen2.js';import {S3} from './szenen3.js';import {S4} from './szenen4.js';
+export const SZENEN={...S1,...S2,...S3,...S4};
 const ruhig=matchMedia('(prefers-reduced-motion: reduce)');
 export class Mikro{
   constructor(cv,cb){this.cv=cv;this.g=cv.getContext('2d');this.cb=cb;this.cache={};this.on=false;this.i=0;this.x=this.y=500;this.k=1;this.fahrt=null;this.zuletzt=0}

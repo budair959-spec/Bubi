@@ -122,7 +122,7 @@ knorpel:{um:420,ziel:[520,640],draw(){bg('#d4c8e4');const r=rnd(20);for(let i=0;
   Z(494,628,24,32,.1);Z(548,640,24,32,-.1);
  },L:[['Knorpelhaut (Perichondrium)',330,40],['Junge Knorpelzellen',620,240],['Knorpelzelle (Chondrozyt)',548,640],['Isogene Gruppe',520,585],['Knorpelhof',430,670],['Knorpelgrundsubstanz',700,470]]},
 
-chondrozyt:{um:26,ziel:null,draw(){bg('#dcd2ea');const r=rnd(21);for(let i=0;i<620;i++){const x=im(r),y=im(r);if(Math.hypot(x-500,y-500)<400)continue;const a=r()*3.14,l=60+r()*90;linie([[x,y],[x+Math.cos(a)*l*.5+6,y+Math.sin(a)*l*.5],[x+Math.cos(a)*l,y+Math.sin(a)*l]],'rgba(120,90,160,.32)',4)}
+chondrozyt:{um:26,ziel:[560,470],draw(){bg('#dcd2ea');const r=rnd(21);for(let i=0;i<620;i++){const x=im(r),y=im(r);if(Math.hypot(x-500,y-500)<400)continue;const a=r()*3.14,l=60+r()*90;linie([[x,y],[x+Math.cos(a)*l*.5+6,y+Math.sin(a)*l*.5],[x+Math.cos(a)*l,y+Math.sin(a)*l]],'rgba(120,90,160,.32)',4)}
   for(let i=0;i<46;i++){const x=im(r),y=im(r);if(Math.hypot(x-500,y-500)<470)continue;c.save();c.translate(x,y);c.rotate(r()*3.1);linie([[-70,0],[70,0]],'#3f8f78',4);for(let k=-6;k<=6;k++)linie([[k*10,-20],[k*10,20]],'#7ac0a8',2.4);c.restore()}
   kreis(500,500,430,'rgba(176,150,212,.5)');for(let i=0;i<150;i++){const t=r()*6.28,R=360+r()*62;c.beginPath();c.arc(500,500,R,t,t+.35);c.strokeStyle='rgba(110,80,160,.4)';c.lineWidth=3;c.stroke()}
   const P=blobP(500,500,340,315,.05,4,22);P.forEach((p,i)=>{if(i%2)P[i]=[500+(p[0]-500)*1.08,500+(p[1]-500)*1.08]});kurve(P,'#f6d6e4','#8a4a7c',8);kern(560,470,124,112,{n:14});er(230,560,230,7,{d:23});er(330,320,170,4,{d:21});golgi(420,430,110,5,15,.4);
