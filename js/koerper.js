@@ -70,7 +70,7 @@ export class Koerper{
   // Feine Netze nachladen: für die gewählte Gruppe, in Stufe „Hoch“ nach und nach für alles Sichtbare
   async feinHolen(){const S=this.stufe,lauf=this.feinLauf=(this.feinLauf||0)+1;if(S.netz==='grund')return;const F=this.fokus;
     if(F){this.zuletzt=[F,...this.zuletzt.filter(g=>g!==F)];if(S.netz==='fokus')while(this.zuletzt.length>5)this.grob(this.zuletzt.pop());await this.fein(F,S.runden)}
-    if(S.netz!=='alles')return;const L=Object.keys(this.gr).filter(g=>this.gr[g].some(m=>m.visible)&&g!=='insertions');for(let i=0;i<L.length;i+=3){if(lauf!==this.feinLauf)return;await Promise.all(L.slice(i,i+3).map(g=>this.fein(g,false)))}}
+    if(S.netz!=='alles')return;const L=Object.keys(this.gr).filter(g=>this.gr[g].some(m=>m.visible)&&g!=='insertions'&&!(g===F&&S.runden));for(let i=0;i<L.length;i+=3){if(lauf!==this.feinLauf)return;await Promise.all(L.slice(i,i+3).map(g=>this.fein(g,false)))}}
 
   // ---------- Zustand der Teile ----------
   setze(p,k,w){const i=p.nr*4+k;if(this.zs[i]!==w){this.zs[i]=w;this.zt.needsUpdate=true;this.neu()}}
