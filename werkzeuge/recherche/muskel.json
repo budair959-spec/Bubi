@@ -1,0 +1,147 @@
+{
+  "id": "muskel",
+  "name": "Muskel",
+  "latin": "Musculus",
+  "levels": [
+    {
+      "n": 1,
+      "title": "Bizeps (Musculus biceps brachii)",
+      "latin": "Musculus biceps brachii",
+      "size": "Länge ca. 30 cm von Ursprung bis Ansatz (schwache Quelle); Bauchbreite ca. 31–32 mm (Mittelwert, 50 Arme)",
+      "text": "Der Bizeps liegt an der Vorderseite des Oberarms und hat zwei Köpfe. Er beugt den Ellenbogen und dreht den Unterarm nach außen. Sein Ansatz am Radius ist die Grundlage seiner starken Supinationskraft.",
+      "labels": [
+        {"name": "Caput longum (langer Kopf)", "latin": "Caput longum", "info": "Entspringt am Tuberculum supraglenoidale und zieht durch das Schultergelenk."},
+        {"name": "Caput breve (kurzer Kopf)", "latin": "Caput breve", "info": "Entspringt am Processus coracoideus."},
+        {"name": "Muskelbauch", "latin": "Venter musculi", "info": "Spindelförmiger Teil, der die Kraft erzeugt."},
+        {"name": "Bizepssehne", "latin": "Tendo musculi bicipitis brachii", "info": "Vereinigt beide Köpfe und setzt am Radius an."},
+        {"name": "Tuberositas radii", "latin": "Tuberositas radii", "info": "Knochenhöcker am Radius, an dem die Sehne ansetzt."},
+        {"name": "Bicipitale Aponeurose", "latin": "Aponeurosis bicipitalis", "info": "Sehnenplatte, die auf die Unterarmfaszie übergeht."},
+        {"name": "Processus coracoideus", "latin": "Processus coracoideus", "info": "Knochenfortsatz des Schulterblatts, Ursprung des kurzen Kopfes."},
+        {"name": "Tuberculum supraglenoidale", "latin": "Tuberculum supraglenoidale", "info": "Knochenhöcker am Schulterblatt, Ursprung des langen Kopfes."}
+      ],
+      "fact": "Der Bizeps ist einer der variabelsten Muskeln des Körpers. Berichte nennen 3 bis 7 Köpfe, wobei die Variante mit drei Köpfen am häufigsten ist.",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK482410",
+        "https://www.ncbi.nlm.nih.gov/books/NBK519538",
+        "https://asiindia.in/Previous-Issues/2014%20june%20issue/Some-details-of-morphology-of-biceps-brachii-_2014_Journal-of-the-Anatomical.pdf",
+        "https://bodyatlas.github.io/parts/biceps-brachii"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Muskelfaserbündel (Faszikel)",
+      "latin": "Fasciculus musculi",
+      "size": "Durchmesser nicht verlässlich belegt; ca. 20–80 Muskelfasern je Faszikel (andere Quelle: 10–100)",
+      "text": "Muskelfasern sind zu Faszikeln gebündelt, die von Bindegewebe umhüllt sind. Ein Faszikel ist eine funktionelle Einheit, die gemeinsam angesteuert wird. Mehrere Faszikel bilden zusammen den Muskel.",
+      "labels": [
+        {"name": "Faszikel (Muskelfaserbündel)", "latin": "Fasciculus musculi", "info": "Bündel aus parallel liegenden Muskelfasern."},
+        {"name": "Perimysium", "latin": "Perimysium", "info": "Bindegewebshülle um jeden Faszikel."},
+        {"name": "Muskelfasern (Myofasern)", "latin": "Fibrae musculares", "info": "Einzelne Muskelzellen im Faszikel."},
+        {"name": "Endomysium", "latin": "Endomysium", "info": "Feine Bindegewebsschicht um jede einzelne Muskelfaser."},
+        {"name": "Blutgefäße im Perimysium", "latin": "Vasa perimysii", "info": "Versorgen die Muskelfasern des Faszikels."},
+        {"name": "Nerven im Perimysium", "latin": "Nervi perimysii", "info": "Leiten die Nervenimpulse zu den Muskelfasern."},
+        {"name": "Epimysium", "latin": "Epimysium", "info": "Äußerste Bindegewebshülle des gesamten Muskels."}
+      ],
+      "fact": "Die Angaben zur Faserzahl je Faszikel schwanken. Die Quellen nennen 10 bis 100 oder 20 bis 80 Muskelfasern pro Faszikel.",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK57140",
+        "https://www.ncbi.nlm.nih.gov/books/NBK537139",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13037424"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Muskelfaser",
+      "latin": "Fibra musculosa",
+      "size": "10–100 µm Durchmesser; bis 30 cm lang (typisch ca. 50 µm Durchmesser)",
+      "text": "Die Muskelfaser ist eine lange, vielkernige Zelle. Sie ist mit Myofibrillen gefüllt, die die Kontraktion erzeugen. Die Zellmembran heißt Sarkolemm und leitet Aktionspotenziale weiter.",
+      "labels": [
+        {"name": "Sarkolemm", "latin": "Sarcolemma", "info": "Zellmembran der Muskelfaser, auf der Aktionspotenziale laufen."},
+        {"name": "Zellkerne", "latin": "Nuclei", "info": "Viele Kerne, die randständig an der Zellmembran liegen."},
+        {"name": "Myofibrillen", "latin": "Myofibrillae", "info": "Kontraktile Bündel, die die ganze Zelllänge durchziehen."},
+        {"name": "Sarkoplasma", "latin": "Sarcoplasma", "info": "Zytoplasma der Muskelfaser, das die Myofibrillen umgibt."},
+        {"name": "Sarkoplasmatisches Retikulum", "latin": "Reticulum sarcoplasmaticum", "info": "Speichert Calcium für die Kontraktion."},
+        {"name": "Mitochondrien", "latin": "Mitochondria", "info": "Liefern die Energie für die Kontraktion."},
+        {"name": "T-Tubuli", "latin": "Tubuli transversi", "info": "Einstülpungen des Sarkolemms, die Signale ins Innere der Faser leiten."},
+        {"name": "Satellitenzellen", "latin": "Cellulae satellitus", "info": "Muskelstammzellen zwischen Sarkolemm und Basalmembran, wichtig für die Regeneration."}
+      ],
+      "fact": "Eine Muskelfaser ist eine vielkernige Zelle. Sie kann mehrere Zentimeter, im Einzelfall bis zu 30 cm lang werden.",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK537139",
+        "https://www.ncbi.nlm.nih.gov/books/NBK28375",
+        "https://openstax.org/books/biology-ap-courses-2e/pages/29-4-muscle-contraction-and-locomotion",
+        "https://histology.siu.edu/ssb/muscle.htm"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Myofibrille mit Triade",
+      "latin": "Myofibrilla cum triade",
+      "size": "ca. 1–2 µm Durchmesser",
+      "text": "Eine Myofibrille besteht aus hintereinander gereihten Sarkomeren. Die Triade aus einem T-Tubulus und zwei Zisternen des Sarkoplasmatischen Retikulums liegt an der Grenze zwischen A-Band und I-Band. Sie koppelt das elektrische Signal an die Calciumfreisetzung.",
+      "labels": [
+        {"name": "Sarkomer", "latin": "Sarcomerum", "info": "Kleinste kontraktile Einheit, die zwischen zwei Z-Scheiben liegt."},
+        {"name": "Z-Scheibe", "latin": "Discus Z", "info": "Grenze zwischen zwei Sarkomeren, an der die dünnen Filamente verankert sind."},
+        {"name": "I-Band", "latin": "Banda I", "info": "Heller Bereich, der nur dünne Aktinfilamente enthält."},
+        {"name": "A-Band", "latin": "Banda A", "info": "Dunkler Bereich, der die dicken Myosinfilamente umfasst."},
+        {"name": "H-Zone", "latin": "Zona H", "info": "Mittlerer Bereich des A-Bandes, der nur Myosin enthält."},
+        {"name": "M-Linie", "latin": "Linea M", "info": "Mitte des Sarkomers, die die Myosinfilamente verbindet."},
+        {"name": "Triade", "latin": "Trias", "info": "Ein T-Tubulus mit zwei angrenzenden Zisternen des Sarkoplasmatischen Retikulums."},
+        {"name": "Sarkoplasmatisches Retikulum", "latin": "Reticulum sarcoplasmaticum", "info": "Calciumspeicher, der die Kontraktion auslöst."}
+      ],
+      "fact": "Ein Sarkomer ist in Ruhe etwa 2,2 µm lang. Hunderte bis Tausende Myofibrillen ziehen sich durch eine einzelne Muskelfaser.",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK28375",
+        "https://histology.siu.edu/ssb/muscle.htm",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Sarkomer",
+      "latin": "Sarcomerum",
+      "size": "ca. 2,2 µm Ruhelänge (Bereich 2,0–3,0 µm)",
+      "text": "Das Sarkomer ist die funktionelle Einheit des Muskels. Dicke Myosinfilamente liegen in der Mitte und dünne Aktinfilamente ragen von den Z-Scheiben her hinein. Bei Kontraktion gleiten die Filamente aneinander vorbei und das Sarkomer verkürzt sich.",
+      "labels": [
+        {"name": "Z-Scheibe", "latin": "Discus Z", "info": "Begrenzt das Sarkomer und verankert die Aktinfilamente."},
+        {"name": "I-Band", "latin": "Banda I", "info": "Enthält nur Aktinfilamente."},
+        {"name": "A-Band", "latin": "Banda A", "info": "Enthält die gesamte Länge der Myosinfilamente."},
+        {"name": "H-Zone", "latin": "Zona H", "info": "Bereich ohne Überlappung von Aktin und Myosin."},
+        {"name": "M-Linie", "latin": "Linea M", "info": "Verbindet die Myosinfilamente in der Mitte."},
+        {"name": "Titin", "latin": "Titinum", "info": "Elastisches Riesenprotein, das vom Z-Streifen bis zur M-Linie reicht."},
+        {"name": "Myosinfilament (dick)", "latin": "Filamentum myosini", "info": "Dickes Filament aus Myosinmolekülen mit Querbrücken."},
+        {"name": "Aktinfilament (dünn)", "latin": "Filamentum actini", "info": "Dünnes Filament aus Aktin, Tropomyosin und Troponin."}
+      ],
+      "fact": "Dicke Myosinfilamente sind etwa 1,6 µm lang und 12 bis 15 nm dick. Dünne Aktinfilamente sind etwa 1 µm lang.",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2783642",
+        "https://link.springer.com/chapter/10.1007/978-3-642-82551-4_3",
+        "https://www.ncbi.nlm.nih.gov/books/NBK28375",
+        "https://histology.siu.edu/ssb/muscle.htm"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Aktin und Myosin",
+      "latin": "Actinum, Myosinum",
+      "size": "Myosinmolekül ca. 160 nm lang, 2 nm dick; Aktinfilament ca. 8 nm dick (5–9 nm je nach Quelle)",
+      "text": "Myosin und Aktin sind die beiden Hauptproteine der Kontraktion. Myosinköpfe bilden Querbrücken zu den Aktinfilamenten und ziehen sie unter ATP-Verbrauch ein Stück weiter. Tropomyosin und Troponin steuern, wann diese Bindung möglich ist.",
+      "labels": [
+        {"name": "Myosinkopf (S1)", "latin": "Caput myosini", "info": "Bindet an Aktin und hydrolysiert ATP, um die Querbrücke zu bewegen."},
+        {"name": "Myosinstab (Schwanz)", "latin": "Cauda myosini", "info": "Doppelhelix, die die Myosinmoleküle im Filament verbindet."},
+        {"name": "Querbrücke", "latin": "Pons transversus", "info": "Kontaktstelle zwischen Myosinkopf und Aktinfilament."},
+        {"name": "Aktinfilament (F-Aktin)", "latin": "F-Actinum", "info": "Doppelhelix aus Aktinmonomeren, das dünne Filament."},
+        {"name": "Aktinmonomer (G-Aktin)", "latin": "G-Actinum", "info": "Kugelförmiger Baustein des Aktinfilaments."},
+        {"name": "Tropomyosin", "latin": "Tropomyosinum", "info": "Liegt in der Furche des Aktinfilaments und blockiert die Myosinbindungsstellen in Ruhe."},
+        {"name": "Troponin", "latin": "Troponinum", "info": "Bindet Calcium und verschiebt das Tropomyosin."},
+        {"name": "Myosinfilament (dick)", "latin": "Filamentum myosini", "info": "Bündel aus Myosinmolekülen mit Querbrücken."}
+      ],
+      "fact": "Alle 14,3 nm sitzt eine Krone aus sechs Myosinköpfen am dicken Filament. Ein Aktinfilament besteht aus etwa 360 Aktinmonomeren.",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2783642",
+        "http://diglib.globalcollege.edu.et:8080/xmlui/bitstream/handle/123456789/2285/28036.pdf?isAllowed=y&sequence=1",
+        "https://www.mbi.nus.edu.sg/mbinfo/what-are-actin-filaments"
+      ]
+    }
+  ]
+}

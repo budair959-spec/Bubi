@@ -1,0 +1,2464 @@
+[
+ {
+  "art": "Maß",
+  "name": "Oberschenkelknochen, Länge rechts",
+  "ist": "456.3 mm",
+  "ok": true,
+  "soll": "392 bis 490 mm",
+  "q": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8811676",
+  "ids": [
+   "skeletal.femur_r"
+  ]
+ },
+ {
+  "art": "Maß",
+  "name": "Oberarmknochen, Länge rechts",
+  "ist": "320.2 mm",
+  "ok": true,
+  "soll": "269 bis 365 mm",
+  "q": "https://onlinelibrary.wiley.com/doi/full/10.1111/joa.12041",
+  "ids": [
+   "skeletal.humerus_r"
+  ]
+ },
+ {
+  "art": "Maß",
+  "name": "Speiche, Länge rechts",
+  "ist": "246.7 mm",
+  "ok": true,
+  "soll": "182 bis 277 mm",
+  "q": "https://onlinelibrary.wiley.com/doi/full/10.1111/joa.12041",
+  "ids": [
+   "skeletal.radius_r"
+  ]
+ },
+ {
+  "art": "Maß",
+  "name": "Elle, Länge rechts",
+  "ist": "264.1 mm",
+  "ok": true,
+  "soll": "201 bis 291 mm",
+  "q": "https://onlinelibrary.wiley.com/doi/full/10.1111/joa.12041",
+  "ids": [
+   "skeletal.ulna_r"
+  ]
+ },
+ {
+  "art": "Maß",
+  "name": "Schienbein, Länge rechts",
+  "ist": "360.2 mm",
+  "ok": true,
+  "soll": "296 bis 414 mm",
+  "q": "https://onlinelibrary.wiley.com/doi/full/10.1111/joa.12041",
+  "ids": [
+   "skeletal.tibia_r"
+  ]
+ },
+ {
+  "art": "Maß",
+  "name": "Wadenbein, Länge rechts",
+  "ist": "362.7 mm",
+  "ok": true,
+  "soll": "296 bis 411 mm",
+  "q": "https://onlinelibrary.wiley.com/doi/full/10.1111/joa.12041",
+  "ids": [
+   "skeletal.fibula_r"
+  ]
+ },
+ {
+  "art": "Maß",
+  "name": "Niere, Länge rechts",
+  "ist": "100.9 mm",
+  "ok": true,
+  "soll": "100 bis 120 mm",
+  "q": "https://www.ncbi.nlm.nih.gov/books/NBK482385",
+  "ids": [
+   "visceral.renal_cortex_r"
+  ]
+ },
+ {
+  "art": "Maß",
+  "name": "Harnleiter, Länge rechts",
+  "ist": "219.5 mm",
+  "ok": false,
+  "soll": "220 bis 300 mm",
+  "q": "https://www.ncbi.nlm.nih.gov/books/NBK532980",
+  "ids": [
+   "visceral.ureter_r"
+  ]
+ },
+ {
+  "art": "Maß",
+  "name": "Augapfel, Querdurchmesser rechts",
+  "ist": "26.18 mm",
+  "ok": true,
+  "soll": "21 bis 27 mm",
+  "q": "https://onlinelibrary.wiley.com/doi/10.1155/2014/503645",
+  "ids": [
+   "nervous.sclera_r"
+  ]
+ },
+ {
+  "art": "Maß",
+  "name": "Arteria iliaca communis, Durchmesser rechts",
+  "ist": "14.15 mm",
+  "ok": false,
+  "soll": "8.9 bis 11.8 mm",
+  "q": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0197559",
+  "ids": [
+   "cardiovascular.common_iliac_artery_r"
+  ]
+ },
+ {
+  "art": "Maß",
+  "name": "Arteria iliaca externa, Durchmesser rechts",
+  "ist": "11.08 mm",
+  "ok": false,
+  "soll": "7.2 bis 10.3 mm",
+  "q": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0197559",
+  "ids": [
+   "cardiovascular.external_iliac_artery_r"
+  ]
+ },
+ {
+  "art": "Maß",
+  "name": "Arteria femoralis, Durchmesser rechts",
+  "ist": "9.243 mm",
+  "ok": true,
+  "soll": "5.2 bis 10.2 mm",
+  "q": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0197559",
+  "ids": [
+   "cardiovascular.femoral_artery_r"
+  ]
+ },
+ {
+  "art": "Maß",
+  "name": "Arteria poplitea, Durchmesser rechts",
+  "ist": "5.99 mm",
+  "ok": true,
+  "soll": "4.9 bis 6.9 mm",
+  "q": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0197559",
+  "ids": [
+   "cardiovascular.popliteal_artery_r"
+  ]
+ },
+ {
+  "art": "Maß",
+  "name": "Arteria tibialis anterior, Durchmesser rechts",
+  "ist": "2.928 mm",
+  "ok": false,
+  "soll": "3.1 bis 4.2 mm",
+  "q": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0197559",
+  "ids": [
+   "cardiovascular.anterior_tibial_artery_r"
+  ]
+ },
+ {
+  "art": "Maß",
+  "name": "Arteria tibialis posterior, Durchmesser rechts",
+  "ist": "3.799 mm",
+  "ok": true,
+  "soll": "3 bis 3.8 mm",
+  "q": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0197559",
+  "ids": [
+   "cardiovascular.posterior_tibial_artery_r"
+  ]
+ },
+ {
+  "art": "Maß",
+  "name": "Nervus ischiadicus, Querschnitt rechts",
+  "ist": "43.06 mm²",
+  "ok": true,
+  "soll": "27 bis 96 mm²",
+  "q": "https://journals.lww.com/md-journal/fulltext/2022/07010/cross_sectional_area_reference_values_for.22.aspx",
+  "ids": [
+   "nervous.sciatic_nerve_r"
+  ]
+ },
+ {
+  "art": "Maß",
+  "name": "Nervus medianus, Querschnitt rechts",
+  "ist": "8.008 mm²",
+  "ok": true,
+  "soll": "4 bis 10.5 mm²",
+  "q": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8596614",
+  "ids": [
+   "nervous.median_nerve_r"
+  ]
+ },
+ {
+  "art": "Maß",
+  "name": "Nervus ulnaris, Querschnitt rechts",
+  "ist": "5.976 mm²",
+  "ok": true,
+  "soll": "2 bis 9 mm²",
+  "q": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8596614",
+  "ids": [
+   "nervous.ulnar_nerve_r"
+  ]
+ },
+ {
+  "art": "Maß",
+  "name": "Oberschenkelknochen, Länge links",
+  "ist": "456.3 mm",
+  "ok": true,
+  "soll": "392 bis 490 mm",
+  "q": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8811676",
+  "ids": [
+   "skeletal.femur_l"
+  ]
+ },
+ {
+  "art": "Maß",
+  "name": "Oberarmknochen, Länge links",
+  "ist": "320.2 mm",
+  "ok": true,
+  "soll": "269 bis 365 mm",
+  "q": "https://onlinelibrary.wiley.com/doi/full/10.1111/joa.12041",
+  "ids": [
+   "skeletal.humerus_l"
+  ]
+ },
+ {
+  "art": "Maß",
+  "name": "Speiche, Länge links",
+  "ist": "246.7 mm",
+  "ok": true,
+  "soll": "182 bis 277 mm",
+  "q": "https://onlinelibrary.wiley.com/doi/full/10.1111/joa.12041",
+  "ids": [
+   "skeletal.radius_l"
+  ]
+ },
+ {
+  "art": "Maß",
+  "name": "Elle, Länge links",
+  "ist": "264.1 mm",
+  "ok": true,
+  "soll": "201 bis 291 mm",
+  "q": "https://onlinelibrary.wiley.com/doi/full/10.1111/joa.12041",
+  "ids": [
+   "skeletal.ulna_l"
+  ]
+ },
+ {
+  "art": "Maß",
+  "name": "Schienbein, Länge links",
+  "ist": "360.2 mm",
+  "ok": true,
+  "soll": "296 bis 414 mm",
+  "q": "https://onlinelibrary.wiley.com/doi/full/10.1111/joa.12041",
+  "ids": [
+   "skeletal.tibia_l"
+  ]
+ },
+ {
+  "art": "Maß",
+  "name": "Wadenbein, Länge links",
+  "ist": "362.7 mm",
+  "ok": true,
+  "soll": "296 bis 411 mm",
+  "q": "https://onlinelibrary.wiley.com/doi/full/10.1111/joa.12041",
+  "ids": [
+   "skeletal.fibula_l"
+  ]
+ },
+ {
+  "art": "Maß",
+  "name": "Niere, Länge links",
+  "ist": "100.1 mm",
+  "ok": true,
+  "soll": "100 bis 120 mm",
+  "q": "https://www.ncbi.nlm.nih.gov/books/NBK482385",
+  "ids": [
+   "visceral.renal_cortex_l"
+  ]
+ },
+ {
+  "art": "Maß",
+  "name": "Harnleiter, Länge links",
+  "ist": "237.9 mm",
+  "ok": true,
+  "soll": "220 bis 300 mm",
+  "q": "https://www.ncbi.nlm.nih.gov/books/NBK532980",
+  "ids": [
+   "visceral.ureter_l"
+  ]
+ },
+ {
+  "art": "Maß",
+  "name": "Augapfel, Querdurchmesser links",
+  "ist": "26.24 mm",
+  "ok": true,
+  "soll": "21 bis 27 mm",
+  "q": "https://onlinelibrary.wiley.com/doi/10.1155/2014/503645",
+  "ids": [
+   "nervous.sclera_l"
+  ]
+ },
+ {
+  "art": "Maß",
+  "name": "Arteria iliaca communis, Durchmesser links",
+  "ist": "15.02 mm",
+  "ok": false,
+  "soll": "8.9 bis 11.8 mm",
+  "q": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0197559",
+  "ids": [
+   "cardiovascular.common_iliac_artery_l"
+  ]
+ },
+ {
+  "art": "Maß",
+  "name": "Arteria iliaca externa, Durchmesser links",
+  "ist": "11.12 mm",
+  "ok": false,
+  "soll": "7.2 bis 10.3 mm",
+  "q": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0197559",
+  "ids": [
+   "cardiovascular.external_iliac_artery_l"
+  ]
+ },
+ {
+  "art": "Maß",
+  "name": "Arteria femoralis, Durchmesser links",
+  "ist": "9.24 mm",
+  "ok": true,
+  "soll": "5.2 bis 10.2 mm",
+  "q": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0197559",
+  "ids": [
+   "cardiovascular.femoral_artery_l"
+  ]
+ },
+ {
+  "art": "Maß",
+  "name": "Arteria poplitea, Durchmesser links",
+  "ist": "6.012 mm",
+  "ok": true,
+  "soll": "4.9 bis 6.9 mm",
+  "q": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0197559",
+  "ids": [
+   "cardiovascular.popliteal_artery_l"
+  ]
+ },
+ {
+  "art": "Maß",
+  "name": "Arteria tibialis anterior, Durchmesser links",
+  "ist": "2.932 mm",
+  "ok": false,
+  "soll": "3.1 bis 4.2 mm",
+  "q": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0197559",
+  "ids": [
+   "cardiovascular.anterior_tibial_artery_l"
+  ]
+ },
+ {
+  "art": "Maß",
+  "name": "Arteria tibialis posterior, Durchmesser links",
+  "ist": "3.826 mm",
+  "ok": false,
+  "soll": "3 bis 3.8 mm",
+  "q": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0197559",
+  "ids": [
+   "cardiovascular.posterior_tibial_artery_l"
+  ]
+ },
+ {
+  "art": "Maß",
+  "name": "Nervus ischiadicus, Querschnitt links",
+  "ist": "43.71 mm²",
+  "ok": true,
+  "soll": "27 bis 96 mm²",
+  "q": "https://journals.lww.com/md-journal/fulltext/2022/07010/cross_sectional_area_reference_values_for.22.aspx",
+  "ids": [
+   "nervous.sciatic_nerve_l"
+  ]
+ },
+ {
+  "art": "Maß",
+  "name": "Nervus medianus, Querschnitt links",
+  "ist": "7.955 mm²",
+  "ok": true,
+  "soll": "4 bis 10.5 mm²",
+  "q": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8596614",
+  "ids": [
+   "nervous.median_nerve_l"
+  ]
+ },
+ {
+  "art": "Maß",
+  "name": "Nervus ulnaris, Querschnitt links",
+  "ist": "5.995 mm²",
+  "ok": true,
+  "soll": "2 bis 9 mm²",
+  "q": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8596614",
+  "ids": [
+   "nervous.ulnar_nerve_l"
+  ]
+ },
+ {
+  "art": "Maß",
+  "name": "Leber, Volumen",
+  "ist": "1533 cm³",
+  "ok": true,
+  "soll": "824.5 bis 1700 cm³",
+  "q": "https://pubs.rsna.org/doi/full/10.1148/radiol.2021204183",
+  "ids": [
+   "visceral.liver"
+  ]
+ },
+ {
+  "art": "Maß",
+  "name": "Milz, Volumen",
+  "ist": "112.7 cm³",
+  "ok": true,
+  "soll": "81.1 bis 322 cm³",
+  "q": "https://pubs.rsna.org/doi/full/10.1148/radiol.2021204183",
+  "ids": [
+   "lymphoid.spleen"
+  ]
+ },
+ {
+  "art": "Maß",
+  "name": "Gallenblase, Länge",
+  "ist": "63.03 mm",
+  "ok": false,
+  "soll": "70 bis 100 mm",
+  "q": "https://www.ncbi.nlm.nih.gov/books/NBK459288",
+  "ids": [
+   "visceral.gallbladder"
+  ]
+ },
+ {
+  "art": "Maß",
+  "name": "Luftröhre, Länge",
+  "ist": "108.4 mm",
+  "ok": true,
+  "soll": "100 bis 130 mm",
+  "q": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5900092",
+  "ids": [
+   "visceral.trachea"
+  ]
+ },
+ {
+  "art": "Maß",
+  "name": "Speiseröhre, Länge",
+  "ist": "282.8 mm",
+  "ok": true,
+  "soll": "230 bis 300 mm",
+  "q": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_4/chapter_21.html",
+  "ids": [
+   "visceral.oesophagus"
+  ]
+ },
+ {
+  "art": "Maß",
+  "name": "Aufsteigende Aorta, Durchmesser",
+  "ist": "29.23 mm (Mittel ± 20 %)",
+  "ok": true,
+  "soll": "27.3 bis 40.9 mm (Mittel ± 20 %)",
+  "q": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3644324",
+  "ids": [
+   "cardiovascular.ascending_aorta"
+  ]
+ },
+ {
+  "art": "Maß",
+  "name": "Absteigende Brustaorta, Durchmesser",
+  "ist": "20.91 mm (Mittel ± 20 %)",
+  "ok": true,
+  "soll": "20.6 bis 31 mm (Mittel ± 20 %)",
+  "q": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3644324",
+  "ids": [
+   "cardiovascular.thoracic_aorta"
+  ]
+ },
+ {
+  "art": "Maß",
+  "name": "Bauchaorta, Durchmesser",
+  "ist": "17.97 mm (Mittel ± 20 %)",
+  "ok": true,
+  "soll": "15.4 bis 23.2 mm (Mittel ± 20 %)",
+  "q": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3644324",
+  "ids": [
+   "cardiovascular.abdominal_aorta"
+  ]
+ },
+ {
+  "art": "Anzahl",
+  "name": "Halswirbel",
+  "ist": 7,
+  "ok": true,
+  "soll": 7,
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Anzahl",
+  "name": "Brustwirbel",
+  "ist": 12,
+  "ok": true,
+  "soll": 12,
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Anzahl",
+  "name": "Lendenwirbel",
+  "ist": 5,
+  "ok": true,
+  "soll": 5,
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Anzahl",
+  "name": "Rippen",
+  "ist": 24,
+  "ok": true,
+  "soll": 24,
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Anzahl",
+  "name": "Handwurzelknochen je Hand",
+  "ist": 8,
+  "ok": true,
+  "soll": 8,
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Anzahl",
+  "name": "Mittelhandknochen je Hand",
+  "ist": 5,
+  "ok": true,
+  "soll": 5,
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Anzahl",
+  "name": "Fingerglieder je Hand",
+  "ist": 14,
+  "ok": true,
+  "soll": 14,
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Anzahl",
+  "name": "Fußwurzelknochen je Fuß",
+  "ist": 7,
+  "ok": true,
+  "soll": 7,
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Anzahl",
+  "name": "Zehenglieder je Fuß",
+  "ist": 14,
+  "ok": true,
+  "soll": 14,
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Anzahl",
+  "name": "Zähne",
+  "ist": 28,
+  "ok": false,
+  "soll": 32,
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Lage",
+  "name": "Alle Teile mit Seitenangabe liegen auf ihrer Seite",
+  "ist": "3432 richtig, 4 falsch",
+  "ok": false,
+  "soll": "0 falsch",
+  "q": "",
+  "ids": [
+   "nervous.vagus_nerve_x_r",
+   "insertions.procerus_muscle_insertion_l",
+   "insertions.rectus_posterior_minor_capitis_muscle_insertion_l",
+   "insertions.rectus_posterior_minor_capitis_muscle_insertion_r"
+  ]
+ },
+ {
+  "art": "Lage",
+  "name": "Leber liegt überwiegend rechts",
+  "ist": "ja",
+  "ok": true,
+  "soll": "ja",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Lage",
+  "name": "Milz liegt links",
+  "ist": "ja",
+  "ok": true,
+  "soll": "ja",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Lage",
+  "name": "Rechte Niere steht tiefer als die linke",
+  "ist": "ja",
+  "ok": true,
+  "soll": "ja",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Lage",
+  "name": "Herz liegt mehrheitlich links der Mitte",
+  "ist": "ja",
+  "ok": true,
+  "soll": "ja",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Lage",
+  "name": "Rechte Herzkammer liegt vor der linken",
+  "ist": "ja",
+  "ok": true,
+  "soll": "ja",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Lage",
+  "name": "Bauchaorta liegt links der unteren Hohlvene",
+  "ist": "ja",
+  "ok": true,
+  "soll": "ja",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Lage",
+  "name": "Speiseröhre liegt hinter der Luftröhre",
+  "ist": "ja",
+  "ok": true,
+  "soll": "ja",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Lage",
+  "name": "Wurmfortsatz liegt rechts",
+  "ist": "ja",
+  "ok": true,
+  "soll": "ja",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Lage",
+  "name": "Linke Vena brachiocephalica ist länger als die rechte",
+  "ist": "ja",
+  "ok": true,
+  "soll": "ja",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Lage",
+  "name": "Linke Nierenvene ist länger als die rechte",
+  "ist": "ja",
+  "ok": true,
+  "soll": "ja",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Lage",
+  "name": "Wirbel C1 bis L5 in richtiger Reihenfolge",
+  "ist": "ja",
+  "ok": true,
+  "soll": "ja",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Lage",
+  "name": "Rippe 1 bis 12 in richtiger Reihenfolge",
+  "ist": "ja",
+  "ok": true,
+  "soll": "ja",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Lage",
+  "name": "Nervus ulnaris zieht hinter dem Epicondylus medialis vorbei, rechts",
+  "ist": "ja",
+  "ok": true,
+  "soll": "ja",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Lage",
+  "name": "Nervus radialis läuft hinter dem Humerusschaft, rechts",
+  "ist": "ja",
+  "ok": true,
+  "soll": "ja",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Lage",
+  "name": "Nervus medianus liegt im Karpaltunnel zwischen Handwurzel und Retinaculum flexorum, rechts",
+  "ist": "ja",
+  "ok": true,
+  "soll": "ja",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Lage",
+  "name": "Nervus ischiadicus tritt unterhalb des Musculus piriformis aus, rechts",
+  "ist": "ja",
+  "ok": true,
+  "soll": "ja",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Lage",
+  "name": "Nervus fibularis communis liegt am Hals des Wadenbeins, rechts",
+  "ist": "ja",
+  "ok": true,
+  "soll": "ja",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Lage",
+  "name": "Leiste von außen nach innen: Nerv, Arterie, Vene, rechts",
+  "ist": "ja",
+  "ok": true,
+  "soll": "ja",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Lage",
+  "name": "Nervus ulnaris zieht hinter dem Epicondylus medialis vorbei, links",
+  "ist": "ja",
+  "ok": true,
+  "soll": "ja",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Lage",
+  "name": "Nervus radialis läuft hinter dem Humerusschaft, links",
+  "ist": "ja",
+  "ok": true,
+  "soll": "ja",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Lage",
+  "name": "Nervus medianus liegt im Karpaltunnel zwischen Handwurzel und Retinaculum flexorum, links",
+  "ist": "ja",
+  "ok": true,
+  "soll": "ja",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Lage",
+  "name": "Nervus ischiadicus tritt unterhalb des Musculus piriformis aus, links",
+  "ist": "ja",
+  "ok": true,
+  "soll": "ja",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Lage",
+  "name": "Nervus fibularis communis liegt am Hals des Wadenbeins, links",
+  "ist": "ja",
+  "ok": true,
+  "soll": "ja",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Lage",
+  "name": "Leiste von außen nach innen: Nerv, Arterie, Vene, links",
+  "ist": "ja",
+  "ok": true,
+  "soll": "ja",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Gelenk",
+  "name": "Hüftgelenk rechts, kleinster Knochenabstand",
+  "ist": "1.7 mm",
+  "ok": true,
+  "soll": "unter 8 mm (eigene Schwelle)",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Gelenk",
+  "name": "Kniegelenk rechts, kleinster Knochenabstand",
+  "ist": "1.8 mm",
+  "ok": true,
+  "soll": "unter 8 mm (eigene Schwelle)",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Gelenk",
+  "name": "Femoropatellargelenk rechts, kleinster Knochenabstand",
+  "ist": "3.6 mm",
+  "ok": true,
+  "soll": "unter 8 mm (eigene Schwelle)",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Gelenk",
+  "name": "Oberes Sprunggelenk rechts, kleinster Knochenabstand",
+  "ist": "1.7 mm",
+  "ok": true,
+  "soll": "unter 8 mm (eigene Schwelle)",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Gelenk",
+  "name": "Schultergelenk rechts, kleinster Knochenabstand",
+  "ist": "1.3 mm",
+  "ok": true,
+  "soll": "unter 8 mm (eigene Schwelle)",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Gelenk",
+  "name": "Ellenbogengelenk rechts, kleinster Knochenabstand",
+  "ist": "0.7 mm",
+  "ok": true,
+  "soll": "unter 8 mm (eigene Schwelle)",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Gelenk",
+  "name": "Handgelenk rechts, kleinster Knochenabstand",
+  "ist": "1.2 mm",
+  "ok": true,
+  "soll": "unter 8 mm (eigene Schwelle)",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Gelenk",
+  "name": "Sternoklavikulargelenk rechts, kleinster Knochenabstand",
+  "ist": "0.2 mm",
+  "ok": true,
+  "soll": "unter 8 mm (eigene Schwelle)",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Gelenk",
+  "name": "Kiefergelenk rechts, kleinster Knochenabstand",
+  "ist": "0.6 mm",
+  "ok": true,
+  "soll": "unter 8 mm (eigene Schwelle)",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Gelenk",
+  "name": "Hüftgelenk links, kleinster Knochenabstand",
+  "ist": "1.7 mm",
+  "ok": true,
+  "soll": "unter 8 mm (eigene Schwelle)",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Gelenk",
+  "name": "Kniegelenk links, kleinster Knochenabstand",
+  "ist": "1.8 mm",
+  "ok": true,
+  "soll": "unter 8 mm (eigene Schwelle)",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Gelenk",
+  "name": "Femoropatellargelenk links, kleinster Knochenabstand",
+  "ist": "3.6 mm",
+  "ok": true,
+  "soll": "unter 8 mm (eigene Schwelle)",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Gelenk",
+  "name": "Oberes Sprunggelenk links, kleinster Knochenabstand",
+  "ist": "1.7 mm",
+  "ok": true,
+  "soll": "unter 8 mm (eigene Schwelle)",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Gelenk",
+  "name": "Schultergelenk links, kleinster Knochenabstand",
+  "ist": "1.3 mm",
+  "ok": true,
+  "soll": "unter 8 mm (eigene Schwelle)",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Gelenk",
+  "name": "Ellenbogengelenk links, kleinster Knochenabstand",
+  "ist": "0.7 mm",
+  "ok": true,
+  "soll": "unter 8 mm (eigene Schwelle)",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Gelenk",
+  "name": "Handgelenk links, kleinster Knochenabstand",
+  "ist": "1.2 mm",
+  "ok": true,
+  "soll": "unter 8 mm (eigene Schwelle)",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Gelenk",
+  "name": "Sternoklavikulargelenk links, kleinster Knochenabstand",
+  "ist": "0.1 mm",
+  "ok": true,
+  "soll": "unter 8 mm (eigene Schwelle)",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Gelenk",
+  "name": "Kiefergelenk links, kleinster Knochenabstand",
+  "ist": "0.6 mm",
+  "ok": true,
+  "soll": "unter 8 mm (eigene Schwelle)",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Gefäß",
+  "name": "ascending_aorta → aortic_arch",
+  "ist": "1.4 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.ascending_aorta",
+   "cardiovascular.aortic_arch"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "aortic_arch → thoracic_aorta",
+  "ist": "0.0 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.aortic_arch",
+   "cardiovascular.thoracic_aorta"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "thoracic_aorta → abdominal_aorta",
+  "ist": "0.4 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.thoracic_aorta",
+   "cardiovascular.abdominal_aorta"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "aortic_arch → brachiocephalic_trunk",
+  "ist": "1.4 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.aortic_arch",
+   "cardiovascular.brachiocephalic_trunk"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "brachiocephalic_trunk → right_common_carotid_artery",
+  "ist": "0.4 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.brachiocephalic_trunk",
+   "cardiovascular.right_common_carotid_artery"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "brachiocephalic_trunk → right_subclavian_artery",
+  "ist": "0.5 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.brachiocephalic_trunk",
+   "cardiovascular.right_subclavian_artery"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "aortic_arch → left_common_carotid_artery",
+  "ist": "1.2 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.aortic_arch",
+   "cardiovascular.left_common_carotid_artery"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "aortic_arch → left_subclavian_artery",
+  "ist": "1.7 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.aortic_arch",
+   "cardiovascular.left_subclavian_artery"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "abdominal_aorta → coeliac_trunk",
+  "ist": "1.5 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.abdominal_aorta",
+   "cardiovascular.coeliac_trunk"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "coeliac_trunk → splenic_artery",
+  "ist": "0.3 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.coeliac_trunk",
+   "cardiovascular.splenic_artery"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "coeliac_trunk → common_hepatic_artery",
+  "ist": "0.1 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.coeliac_trunk",
+   "cardiovascular.common_hepatic_artery"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "abdominal_aorta → superior_mesenteric_artery",
+  "ist": "3.8 mm",
+  "ok": false,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.abdominal_aorta",
+   "cardiovascular.superior_mesenteric_artery"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "abdominal_aorta → inferior_mesenteric_artery",
+  "ist": "0.9 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.abdominal_aorta",
+   "cardiovascular.inferior_mesenteric_artery"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "abdominal_aorta → left_renal_artery",
+  "ist": "1.1 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.abdominal_aorta",
+   "cardiovascular.left_renal_artery"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "abdominal_aorta → right_renal_artery",
+  "ist": "0.2 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.abdominal_aorta",
+   "cardiovascular.right_renal_artery"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "hepatic_portal_vein_2 → splenic_vein",
+  "ist": "0.2 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.hepatic_portal_vein_2",
+   "cardiovascular.splenic_vein"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "hepatic_portal_vein_2 → superior_mesenteric_vein",
+  "ist": "0.0 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.hepatic_portal_vein_2",
+   "cardiovascular.superior_mesenteric_vein"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "superior_vena_cava → left_brachiocephalic_vein",
+  "ist": "2.0 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.superior_vena_cava",
+   "cardiovascular.left_brachiocephalic_vein"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "superior_vena_cava → right_brachiocephalic_vein",
+  "ist": "0.1 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.superior_vena_cava",
+   "cardiovascular.right_brachiocephalic_vein"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "inferior_vena_cava_abdominal_part → left_renal_vein",
+  "ist": "1.2 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.inferior_vena_cava_abdominal_part",
+   "cardiovascular.left_renal_vein"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "inferior_vena_cava_abdominal_part → right_renal_vein",
+  "ist": "1.7 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.inferior_vena_cava_abdominal_part",
+   "cardiovascular.right_renal_vein"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "right_common_carotid_artery → internal_carotid_artery_r",
+  "ist": "0.1 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.right_common_carotid_artery",
+   "cardiovascular.internal_carotid_artery_r"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "right_common_carotid_artery → external_carotid_artery_r",
+  "ist": "0.5 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.right_common_carotid_artery",
+   "cardiovascular.external_carotid_artery_r"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "right_subclavian_artery → axillary_artery_r",
+  "ist": "0.6 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.right_subclavian_artery",
+   "cardiovascular.axillary_artery_r"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "right_subclavian_artery → vertebral_artery_r",
+  "ist": "1.2 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.right_subclavian_artery",
+   "cardiovascular.vertebral_artery_r"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "abdominal_aorta → common_iliac_artery_r",
+  "ist": "1.0 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.abdominal_aorta",
+   "cardiovascular.common_iliac_artery_r"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "vertebral_artery_r → basilar_artery",
+  "ist": "0.1 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.vertebral_artery_r",
+   "cardiovascular.basilar_artery"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "axillary_artery_r → brachial_artery_r",
+  "ist": "0.1 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.axillary_artery_r",
+   "cardiovascular.brachial_artery_r"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "brachial_artery_r → radial_artery_r",
+  "ist": "0.1 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.brachial_artery_r",
+   "cardiovascular.radial_artery_r"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "brachial_artery_r → ulnar_artery_r",
+  "ist": "0.1 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.brachial_artery_r",
+   "cardiovascular.ulnar_artery_r"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "common_iliac_artery_r → external_iliac_artery_r",
+  "ist": "0.4 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.common_iliac_artery_r",
+   "cardiovascular.external_iliac_artery_r"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "common_iliac_artery_r → internal_iliac_artery_r",
+  "ist": "0.4 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.common_iliac_artery_r",
+   "cardiovascular.internal_iliac_artery_r"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "external_iliac_artery_r → femoral_artery_r",
+  "ist": "0.0 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.external_iliac_artery_r",
+   "cardiovascular.femoral_artery_r"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "femoral_artery_r → deep_femoral_artery_r",
+  "ist": "1.2 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.femoral_artery_r",
+   "cardiovascular.deep_femoral_artery_r"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "femoral_artery_r → popliteal_artery_r",
+  "ist": "0.5 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.femoral_artery_r",
+   "cardiovascular.popliteal_artery_r"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "popliteal_artery_r → anterior_tibial_artery_r",
+  "ist": "0.6 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.popliteal_artery_r",
+   "cardiovascular.anterior_tibial_artery_r"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "popliteal_artery_r → posterior_tibial_artery_r",
+  "ist": "0.5 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.popliteal_artery_r",
+   "cardiovascular.posterior_tibial_artery_r"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "left_common_carotid_artery → internal_carotid_artery_l",
+  "ist": "1.0 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.left_common_carotid_artery",
+   "cardiovascular.internal_carotid_artery_l"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "left_common_carotid_artery → external_carotid_artery_l",
+  "ist": "1.0 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.left_common_carotid_artery",
+   "cardiovascular.external_carotid_artery_l"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "left_subclavian_artery → axillary_artery_l",
+  "ist": "0.4 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.left_subclavian_artery",
+   "cardiovascular.axillary_artery_l"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "left_subclavian_artery → vertebral_artery_l",
+  "ist": "0.6 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.left_subclavian_artery",
+   "cardiovascular.vertebral_artery_l"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "abdominal_aorta → common_iliac_artery_l",
+  "ist": "1.0 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.abdominal_aorta",
+   "cardiovascular.common_iliac_artery_l"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "vertebral_artery_l → basilar_artery",
+  "ist": "0.1 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.vertebral_artery_l",
+   "cardiovascular.basilar_artery"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "axillary_artery_l → brachial_artery_l",
+  "ist": "0.1 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.axillary_artery_l",
+   "cardiovascular.brachial_artery_l"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "brachial_artery_l → radial_artery_l",
+  "ist": "0.1 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.brachial_artery_l",
+   "cardiovascular.radial_artery_l"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "brachial_artery_l → ulnar_artery_l",
+  "ist": "0.1 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.brachial_artery_l",
+   "cardiovascular.ulnar_artery_l"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "common_iliac_artery_l → external_iliac_artery_l",
+  "ist": "1.0 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.common_iliac_artery_l",
+   "cardiovascular.external_iliac_artery_l"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "common_iliac_artery_l → internal_iliac_artery_l",
+  "ist": "1.0 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.common_iliac_artery_l",
+   "cardiovascular.internal_iliac_artery_l"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "external_iliac_artery_l → femoral_artery_l",
+  "ist": "0.0 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.external_iliac_artery_l",
+   "cardiovascular.femoral_artery_l"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "femoral_artery_l → deep_femoral_artery_l",
+  "ist": "1.9 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.femoral_artery_l",
+   "cardiovascular.deep_femoral_artery_l"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "femoral_artery_l → popliteal_artery_l",
+  "ist": "0.5 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.femoral_artery_l",
+   "cardiovascular.popliteal_artery_l"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "popliteal_artery_l → anterior_tibial_artery_l",
+  "ist": "0.6 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.popliteal_artery_l",
+   "cardiovascular.anterior_tibial_artery_l"
+  ]
+ },
+ {
+  "art": "Gefäß",
+  "name": "popliteal_artery_l → posterior_tibial_artery_l",
+  "ist": "0.5 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "cardiovascular.popliteal_artery_l",
+   "cardiovascular.posterior_tibial_artery_l"
+  ]
+ },
+ {
+  "art": "Nerv",
+  "name": "sciatic_nerve_r → tibial_nerve_r",
+  "ist": "1.9 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "nervous.sciatic_nerve_r",
+   "nervous.tibial_nerve_r"
+  ]
+ },
+ {
+  "art": "Nerv",
+  "name": "sciatic_nerve_r → common_fibular_nerve_r",
+  "ist": "0.4 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "nervous.sciatic_nerve_r",
+   "nervous.common_fibular_nerve_r"
+  ]
+ },
+ {
+  "art": "Nerv",
+  "name": "common_fibular_nerve_r → deep_fibular_nerve_r",
+  "ist": "1.2 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "nervous.common_fibular_nerve_r",
+   "nervous.deep_fibular_nerve_r"
+  ]
+ },
+ {
+  "art": "Nerv",
+  "name": "common_fibular_nerve_r → superficial_fibular_nerve_r",
+  "ist": "1.1 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "nervous.common_fibular_nerve_r",
+   "nervous.superficial_fibular_nerve_r"
+  ]
+ },
+ {
+  "art": "Nerv",
+  "name": "radial_nerve_r → deep_branch_of_radial_nerve_r",
+  "ist": "0.2 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "nervous.radial_nerve_r",
+   "nervous.deep_branch_of_radial_nerve_r"
+  ]
+ },
+ {
+  "art": "Nerv",
+  "name": "radial_nerve_r → superficial_branch_of_radial_nerve_r",
+  "ist": "0.2 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "nervous.radial_nerve_r",
+   "nervous.superficial_branch_of_radial_nerve_r"
+  ]
+ },
+ {
+  "art": "Nerv",
+  "name": "median_nerve_r → common_palmar_digital_branches_of_median_nerve_r",
+  "ist": "0.5 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "nervous.median_nerve_r",
+   "nervous.common_palmar_digital_branches_of_median_nerve_r"
+  ]
+ },
+ {
+  "art": "Nerv",
+  "name": "ulnar_nerve_r → superficial_branch_of_ulnar_nerve_r",
+  "ist": "0.2 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "nervous.ulnar_nerve_r",
+   "nervous.superficial_branch_of_ulnar_nerve_r"
+  ]
+ },
+ {
+  "art": "Nerv",
+  "name": "superficial_branch_of_ulnar_nerve_r → deep_branch_of_ulnar_nerve_r",
+  "ist": "0.6 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "nervous.superficial_branch_of_ulnar_nerve_r",
+   "nervous.deep_branch_of_ulnar_nerve_r"
+  ]
+ },
+ {
+  "art": "Nerv",
+  "name": "sciatic_nerve_l → tibial_nerve_l",
+  "ist": "1.9 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "nervous.sciatic_nerve_l",
+   "nervous.tibial_nerve_l"
+  ]
+ },
+ {
+  "art": "Nerv",
+  "name": "sciatic_nerve_l → common_fibular_nerve_l",
+  "ist": "0.4 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "nervous.sciatic_nerve_l",
+   "nervous.common_fibular_nerve_l"
+  ]
+ },
+ {
+  "art": "Nerv",
+  "name": "common_fibular_nerve_l → deep_fibular_nerve_l",
+  "ist": "1.1 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "nervous.common_fibular_nerve_l",
+   "nervous.deep_fibular_nerve_l"
+  ]
+ },
+ {
+  "art": "Nerv",
+  "name": "common_fibular_nerve_l → superficial_fibular_nerve_l",
+  "ist": "1.1 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "nervous.common_fibular_nerve_l",
+   "nervous.superficial_fibular_nerve_l"
+  ]
+ },
+ {
+  "art": "Nerv",
+  "name": "radial_nerve_l → deep_branch_of_radial_nerve_l",
+  "ist": "0.2 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "nervous.radial_nerve_l",
+   "nervous.deep_branch_of_radial_nerve_l"
+  ]
+ },
+ {
+  "art": "Nerv",
+  "name": "radial_nerve_l → superficial_branch_of_radial_nerve_l",
+  "ist": "0.3 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "nervous.radial_nerve_l",
+   "nervous.superficial_branch_of_radial_nerve_l"
+  ]
+ },
+ {
+  "art": "Nerv",
+  "name": "median_nerve_l → common_palmar_digital_branches_of_median_nerve_l",
+  "ist": "0.5 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "nervous.median_nerve_l",
+   "nervous.common_palmar_digital_branches_of_median_nerve_l"
+  ]
+ },
+ {
+  "art": "Nerv",
+  "name": "ulnar_nerve_l → superficial_branch_of_ulnar_nerve_l",
+  "ist": "0.2 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "nervous.ulnar_nerve_l",
+   "nervous.superficial_branch_of_ulnar_nerve_l"
+  ]
+ },
+ {
+  "art": "Nerv",
+  "name": "superficial_branch_of_ulnar_nerve_l → deep_branch_of_ulnar_nerve_l",
+  "ist": "1.4 mm",
+  "ok": true,
+  "soll": "Lücke unter 3 mm (eigene Schwelle)",
+  "q": "",
+  "ids": [
+   "nervous.superficial_branch_of_ulnar_nerve_l",
+   "nervous.deep_branch_of_ulnar_nerve_l"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "biceps_brachii",
+  "ist": "scapula → radius",
+  "ok": true,
+  "soll": "scapula → radius",
+  "q": "",
+  "ids": [
+   "insertions.biceps_brachii_muscle_insertion_r",
+   "insertions.long_head_of_biceps_brachii_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "brachialis",
+  "ist": "humerus → ulna",
+  "ok": true,
+  "soll": "humerus → ulna",
+  "q": "",
+  "ids": [
+   "insertions.brachialis_muscle_insertion_r",
+   "insertions.brachialis_muscle_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "brachioradialis",
+  "ist": "humerus → radius",
+  "ok": true,
+  "soll": "humerus → radius",
+  "q": "",
+  "ids": [
+   "insertions.brachioradialis_muscle_insertion_r",
+   "insertions.brachioradialis_muscle_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "triceps_brachii",
+  "ist": "humerus, scapula → ulna",
+  "ok": true,
+  "soll": "scapula humerus → ulna",
+  "q": "",
+  "ids": [
+   "insertions.lateral_head_of_triceps_brachii_origin_r",
+   "insertions.long_head_of_triceps_brachii_origin_r",
+   "insertions.medial_head_of_triceps_brachii_origin_r",
+   "insertions.triceps_brachii_muscle_insertion_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "coracobrachialis",
+  "ist": "scapula → –",
+  "ok": true,
+  "soll": "scapula → humerus",
+  "q": "",
+  "ids": [
+   "insertions.coracobrachialis_muscle_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "supraspinatus",
+  "ist": "scapula → humerus",
+  "ok": true,
+  "soll": "scapula → humerus",
+  "q": "",
+  "ids": [
+   "insertions.supraspinatus_muscle_insertion_r",
+   "insertions.supraspinatus_muscle_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "infraspinatus",
+  "ist": "scapula → humerus",
+  "ok": true,
+  "soll": "scapula → humerus",
+  "q": "",
+  "ids": [
+   "insertions.infraspinatus_muscle_insertion_r",
+   "insertions.infraspinatus_muscle_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "teres_minor",
+  "ist": "scapula → humerus",
+  "ok": true,
+  "soll": "scapula → humerus",
+  "q": "",
+  "ids": [
+   "insertions.teres_minor_muscle_insertion_r",
+   "insertions.teres_minor_muscle_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "teres_major",
+  "ist": "scapula → –",
+  "ok": true,
+  "soll": "scapula → humerus",
+  "q": "",
+  "ids": [
+   "insertions.teres_major_muscle_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "subscapularis",
+  "ist": "scapula → humerus",
+  "ok": true,
+  "soll": "scapula → humerus",
+  "q": "",
+  "ids": [
+   "insertions.subscapularis_muscle_insertion_r",
+   "insertions.subscapularis_muscle_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "pronator_teres",
+  "ist": "humerus → radius",
+  "ok": true,
+  "soll": "humerus ulna → radius",
+  "q": "",
+  "ids": [
+   "insertions.pronator_teres_insertion_r",
+   "insertions.pronator_teres_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "pronator_quadratus",
+  "ist": "keine Ansatzflächen im Modell",
+  "ok": null,
+  "soll": "ulna → radius",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Ansatz",
+  "name": "supinator",
+  "ist": "ulna → radius",
+  "ok": true,
+  "soll": "humerus ulna → radius",
+  "q": "",
+  "ids": [
+   "insertions.supinator_insertion_r",
+   "insertions.supinator_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "flexor_carpi_radialis",
+  "ist": "keine Ansatzflächen im Modell",
+  "ok": null,
+  "soll": "humerus → metacarpal",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Ansatz",
+  "name": "flexor_carpi_ulnaris",
+  "ist": "radius, ulna → pisiform_bone",
+  "ok": false,
+  "soll": "humerus ulna → pisiform hamate metacarpal",
+  "q": "",
+  "ids": [
+   "insertions.flexor_carpi_ulnaris_insertion_r",
+   "insertions.ulnar_head_of_flexor_carpi_ulnaris_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "extensor_carpi_ulnaris",
+  "ist": "ulna → triquetrum_bone",
+  "ok": false,
+  "soll": "humerus ulna → metacarpal",
+  "q": "",
+  "ids": [
+   "insertions.extensor_carpi_ulnaris_insertion_r",
+   "insertions.extensor_carpi_ulnaris_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "extensor_carpi_radialis_longus",
+  "ist": "humerus → second_metacarpal_bone",
+  "ok": true,
+  "soll": "humerus → metacarpal",
+  "q": "",
+  "ids": [
+   "insertions.extensor_carpi_radialis_longus_insertion_r",
+   "insertions.extensor_carpi_radialis_longus_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "sartorius",
+  "ist": "hip_bone → tibia",
+  "ok": true,
+  "soll": "hip_bone → tibia",
+  "q": "",
+  "ids": [
+   "insertions.sartorius_muscle_insertion_r",
+   "insertions.sartorius_muscle_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "gracilis",
+  "ist": "hip_bone → tibia",
+  "ok": true,
+  "soll": "hip_bone → tibia",
+  "q": "",
+  "ids": [
+   "insertions.gracilis_muscle_insertion_r",
+   "insertions.gracilis_muscle_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "rectus_femoris",
+  "ist": "hip_bone → –",
+  "ok": true,
+  "soll": "hip_bone → patella tibia",
+  "q": "",
+  "ids": [
+   "insertions.rectus_femoris_muscle_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "vastus_lateralis",
+  "ist": "femur → –",
+  "ok": true,
+  "soll": "femur → patella tibia",
+  "q": "",
+  "ids": [
+   "insertions.vastus_lateralis_muscle_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "vastus_medialis",
+  "ist": "femur → –",
+  "ok": true,
+  "soll": "femur → patella tibia",
+  "q": "",
+  "ids": [
+   "insertions.vastus_medialis_muscle_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "semitendinosus",
+  "ist": "hip_bone → tibia",
+  "ok": true,
+  "soll": "hip_bone → tibia",
+  "q": "",
+  "ids": [
+   "insertions.semitendinosus_muscle_insertion_r",
+   "insertions.semitendinosus_muscle_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "semimembranosus",
+  "ist": "hip_bone → tibia",
+  "ok": true,
+  "soll": "hip_bone → tibia",
+  "q": "",
+  "ids": [
+   "insertions.semimembranosus_muscle_insertion_r",
+   "insertions.semimembranosus_muscle_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "biceps_femoris",
+  "ist": "hip_bone → fibula",
+  "ok": true,
+  "soll": "hip_bone femur → fibula tibia",
+  "q": "",
+  "ids": [
+   "insertions.biceps_femoris_muscle_insertion_r",
+   "insertions.long_head_of_biceps_femoris_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "gluteus_maximus",
+  "ist": "hip_bone → femur",
+  "ok": true,
+  "soll": "hip_bone sacrum coccyx → femur",
+  "q": "",
+  "ids": [
+   "insertions.gluteus_maximus_muscle_insertion_r",
+   "insertions.gluteus_maximus_muscle_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "gluteus_medius",
+  "ist": "hip_bone → femur",
+  "ok": true,
+  "soll": "hip_bone → femur",
+  "q": "",
+  "ids": [
+   "insertions.gluteus_medius_muscle_insertion_r",
+   "insertions.gluteus_medius_muscle_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "gluteus_minimus",
+  "ist": "hip_bone → –",
+  "ok": true,
+  "soll": "hip_bone → femur",
+  "q": "",
+  "ids": [
+   "insertions.gluteus_minimus_muscle_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "piriformis",
+  "ist": "sacrum → –",
+  "ok": true,
+  "soll": "sacrum hip_bone → femur",
+  "q": "",
+  "ids": [
+   "insertions.piriformis_muscle_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "adductor_longus",
+  "ist": "hip_bone → femur",
+  "ok": true,
+  "soll": "hip_bone → femur",
+  "q": "",
+  "ids": [
+   "insertions.adductor_longus_insertion_r",
+   "insertions.adductor_longus_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "adductor_brevis",
+  "ist": "keine Ansatzflächen im Modell",
+  "ok": null,
+  "soll": "hip_bone → femur",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Ansatz",
+  "name": "adductor_magnus",
+  "ist": "hip_bone → femur",
+  "ok": true,
+  "soll": "hip_bone → femur",
+  "q": "",
+  "ids": [
+   "insertions.adductor_magnus_insertion_r",
+   "insertions.adductor_magnus_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "pectineus",
+  "ist": "hip_bone → –",
+  "ok": true,
+  "soll": "hip_bone → femur",
+  "q": "",
+  "ids": [
+   "insertions.pectineus_muscle_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "psoas_major",
+  "ist": "keine Ansatzflächen im Modell",
+  "ok": null,
+  "soll": "vertebra → femur",
+  "q": "",
+  "ids": []
+ },
+ {
+  "art": "Ansatz",
+  "name": "iliacus",
+  "ist": "hip_bone → –",
+  "ok": true,
+  "soll": "hip_bone sacrum → femur",
+  "q": "",
+  "ids": [
+   "insertions.iliacus_muscle_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "tibialis_anterior",
+  "ist": "tibia → first_metatarsal_bone, medial_cuneiform_bone",
+  "ok": true,
+  "soll": "tibia → cuneiform metatarsal",
+  "q": "",
+  "ids": [
+   "insertions.tibialis_anterior_muscle_insertion_1_r",
+   "insertions.tibialis_anterior_muscle_insertion_r",
+   "insertions.tibialis_anterior_muscle_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "tibialis_posterior",
+  "ist": "fibula, tibia → –",
+  "ok": true,
+  "soll": "tibia fibula → navicular cuneiform cuboid metatarsal",
+  "q": "",
+  "ids": [
+   "insertions.tibialis_posterior_muscle_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "fibularis_longus",
+  "ist": "fibula → –",
+  "ok": true,
+  "soll": "fibula tibia → cuneiform metatarsal",
+  "q": "",
+  "ids": [
+   "insertions.fibularis_longus_muscle_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "fibularis_brevis",
+  "ist": "fibula → fifth_metatarsal_bone",
+  "ok": true,
+  "soll": "fibula → metatarsal",
+  "q": "",
+  "ids": [
+   "insertions.fibularis_brevis_muscle_insertion_r",
+   "insertions.fibularis_brevis_muscle_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "soleus",
+  "ist": "fibula, tibia → –",
+  "ok": true,
+  "soll": "tibia fibula → calcaneus",
+  "q": "",
+  "ids": [
+   "insertions.soleus_muscle_origin_1_r",
+   "insertions.soleus_muscle_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "gastrocnemius",
+  "ist": "femur → –",
+  "ok": true,
+  "soll": "femur → calcaneus",
+  "q": "",
+  "ids": [
+   "insertions.lateral_head_of_gastrocnemius_origin_r",
+   "insertions.medial_head_of_gastrocnemius_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "plantaris",
+  "ist": "femur → –",
+  "ok": true,
+  "soll": "femur → calcaneus",
+  "q": "",
+  "ids": [
+   "insertions.plantaris_muscle_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "popliteus",
+  "ist": "femur → tibia",
+  "ok": true,
+  "soll": "femur → tibia",
+  "q": "",
+  "ids": [
+   "insertions.popliteus_muscle_insertion_r",
+   "insertions.popliteus_muscle_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "sternocleidomastoid",
+  "ist": "clavicle, manubrium_of_sternum → temporal_bone",
+  "ok": true,
+  "soll": "sternum clavicle → temporal occipital",
+  "q": "",
+  "ids": [
+   "insertions.sternocleidomastoid_muscle_insertion_r",
+   "insertions.sternocleidomastoid_muscle_origin_1_r",
+   "insertions.sternocleidomastoid_muscle_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "pectoralis_minor",
+  "ist": "fifth_rib, fourth_rib, third_rib → scapula",
+  "ok": true,
+  "soll": "rib → scapula",
+  "q": "",
+  "ids": [
+   "insertions.pectoralis_minor_muscle_insertion_1_r",
+   "insertions.pectoralis_minor_muscle_insertion_2_r",
+   "insertions.pectoralis_minor_muscle_insertion_r",
+   "insertions.pectoralis_minor_muscle_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "pectoralis_major",
+  "ist": "body_of_sternum, clavicle, costal_cartilage_of_seventh_rib, costal_cartilage_of_sixth_rib, manubrium_of_sternum → humerus",
+  "ok": true,
+  "soll": "clavicle sternum rib → humerus",
+  "q": "",
+  "ids": [
+   "insertions.abdominal_part_of_pectoralis_major_muscle_origin_r",
+   "insertions.pectoralis_major_muscle_insertion_r",
+   "insertions.pectoralis_major_muscle_origin_r",
+   "insertions.sternocostal_head_of_pectoralis_major_muscle_insertion_1_r",
+   "insertions.sternocostal_head_of_pectoralis_major_muscle_insertion_2_r",
+   "insertions.sternocostal_head_of_pectoralis_major_muscle_insertion_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "subclavius",
+  "ist": "clavicle → –",
+  "ok": false,
+  "soll": "rib → clavicle",
+  "q": "",
+  "ids": [
+   "insertions.subclavius_muscle_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "serratus_anterior",
+  "ist": "eighth_rib, fifth_rib, first_rib, fourth_rib, seventh_rib, sixth_rib, third_rib → scapula",
+  "ok": true,
+  "soll": "rib → scapula",
+  "q": "",
+  "ids": [
+   "insertions.serratus_anterior_muscle_insertion_2_r",
+   "insertions.serratus_anterior_muscle_insertion_3_r",
+   "insertions.serratus_anterior_muscle_insertion_4_r",
+   "insertions.serratus_anterior_muscle_insertion_5_r",
+   "insertions.serratus_anterior_muscle_insertion_6_r",
+   "insertions.serratus_anterior_muscle_insertion_7_r",
+   "insertions.serratus_anterior_muscle_insertion_r",
+   "insertions.serratus_anterior_muscle_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "masseter",
+  "ist": "temporal_bone, zygomatic_bone → mandible",
+  "ok": true,
+  "soll": "zygomatic maxilla temporal → mandible",
+  "q": "",
+  "ids": [
+   "insertions.masseter_insertion_r",
+   "insertions.masseter_origin_1_r",
+   "insertions.masseter_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "temporalis",
+  "ist": "frontal_bone, parietal_bone, sphenoid_bone, temporal_bone → mandible",
+  "ok": true,
+  "soll": "temporal parietal frontal sphenoid → mandible",
+  "q": "",
+  "ids": [
+   "insertions.temporalis_muscle_insertion_r",
+   "insertions.temporalis_muscle_origin_1_r",
+   "insertions.temporalis_muscle_origin_2_r",
+   "insertions.temporalis_muscle_origin_3_r",
+   "insertions.temporalis_muscle_origin_4_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "levator_scapulae",
+  "ist": "atlas_c1, axis_c2, vertebra_c3, vertebra_c4 → scapula",
+  "ok": true,
+  "soll": "atlas axis vertebra → scapula",
+  "q": "",
+  "ids": [
+   "insertions.levator_scapulae_insertion_r",
+   "insertions.levator_scapulae_origin_1_r",
+   "insertions.levator_scapulae_origin_2_r",
+   "insertions.levator_scapulae_origin_3_r",
+   "insertions.levator_scapulae_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "rhomboid_major",
+  "ist": "– → scapula",
+  "ok": true,
+  "soll": "vertebra → scapula",
+  "q": "",
+  "ids": [
+   "insertions.rhomboid_major_muscle_insertion_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "deltoid",
+  "ist": "clavicle, scapula → humerus",
+  "ok": true,
+  "soll": "clavicle scapula → humerus",
+  "q": "",
+  "ids": [
+   "insertions.acromial_part_of_deltoid_muscle_origin_r",
+   "insertions.clavicular_part_of_deltoid_muscle_origin_r",
+   "insertions.deltoid_muscle_insertion_r",
+   "insertions.scapular_spinal_part_of_deltoid_muscle_origin_r"
+  ]
+ },
+ {
+  "art": "Ansatz",
+  "name": "Alle Ansatzflächen: mittlerer Abstand zum Knochen",
+  "ist": "Median 1.62 mm; 600 von 705 unter 3 mm",
+  "ok": null,
+  "soll": "",
+  "q": "",
+  "ids": []
+ }
+]

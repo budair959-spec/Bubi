@@ -1,0 +1,116 @@
+{
+  "id": "knochen",
+  "name": "Knochen",
+  "latin": "Os",
+  "levels": [
+    {
+      "n": 1,
+      "title": "Oberschenkelknochen (Femur)",
+      "latin": "Femur",
+      "size": "Länge ca. 42–44 cm (Mittelwerte; Männer ca. 43,7 cm, Frauen ca. 40,2 cm)",
+      "text": "Der Femur ist der längste und größte Knochen des Körpers. Er verbindet Hüfte und Knie und trägt beim Stehen und Gehen das Körpergewicht. Viele Muskeln des Oberschenkels setzen an ihm an.",
+      "labels": [
+        {"name": "Femurkopf", "latin": "Caput femoris", "info": "Gelenkkopf, der in die Hüftpfanne greift."},
+        {"name": "Schenkelhals", "latin": "Collum femoris", "info": "Verbindet Kopf und Schaft und ist ein häufiger Bruchort im Alter."},
+        {"name": "Großer Rollhügel", "latin": "Trochanter major", "info": "Ansatzstelle mehrerer Hüftmuskeln."},
+        {"name": "Kleiner Rollhügel", "latin": "Trochanter minor", "info": "Ansatz des Hüftbeugers Musculus iliopsoas."},
+        {"name": "Schaft", "latin": "Corpus femoris", "info": "Langer Mittelteil, der die Hauptlast trägt."},
+        {"name": "Linea aspera", "latin": "Linea aspera", "info": "Raue Leiste an der Rückseite des Schafts für Muskelansätze."},
+        {"name": "Innenknorren", "latin": "Condylus medialis", "info": "Medialer Gelenkteil zum Kniegelenk."},
+        {"name": "Außenknorren", "latin": "Condylus lateralis", "info": "Lateraler Gelenkteil zum Kniegelenk."}
+      ],
+      "fact": "Die Femurlänge macht etwa 27 % der Körpergröße aus. Die Quellen zur Länge schwanken: Mittelwerte liegen zwischen 42,1 und 43,9 cm.",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8811676",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9532221",
+        "https://forbestip.org/articles/morphometric-analysis-of-the-femur-a-comprehensive-study-of-the-linea-aspera-popliteal-surface-and-metaphyseal-vessel-foramina/forbes.galenos.2025.82788"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Knochenschnitt: Kompakta und Spongiosa",
+      "latin": "Substantia compacta, Substantia spongiosa",
+      "size": "Kompakta im Schaft 1–10 mm dick; Trabekel ca. 100–200 µm dick",
+      "text": "Ein Knochen besteht außen aus fester Kompakta und innen aus der schwammartigen Spongiosa. Die Spongiosa bildet ein Netz aus feinen Knochenbalken, die Trabekel. Zwischen den Trabekeln liegt das Knochenmark.",
+      "labels": [
+        {"name": "Kompakta (Knochenrinde)", "latin": "Substantia compacta", "info": "Dichte äußere Knochenschicht, die der Biegung und Torsion standhält."},
+        {"name": "Spongiosa", "latin": "Substantia spongiosa", "info": "Schwammartiges Innere, das Gewicht leicht und trotzdem stabil macht."},
+        {"name": "Trabekel", "latin": "Trabeculae ossis", "info": "Feine Knochenbalken der Spongiosa, die entlang der Belastungslinien ausgerichtet sind."},
+        {"name": "Markhöhle", "latin": "Cavitas medullaris", "info": "Hohlraum im Schaft, der das Knochenmark enthält."},
+        {"name": "Periost (Knochenhaut)", "latin": "Periosteum", "info": "Bindegewebshülle außen, die den Knochen ernährt und für Wachstum sorgt."},
+        {"name": "Osteon (Havers-System)", "latin": "Systema osteonale", "info": "Funktionelle Einheit der Kompakta um einen Havers-Kanal."},
+        {"name": "Volkmann-Kanal", "latin": "Canalis perforans", "info": "Quer verlaufender Kanal, der Havers-Kanäle verbindet und Gefäße führt."},
+        {"name": "Endost", "latin": "Endosteum", "info": "Gefäßreiche Zellschicht, die Markhöhle und Spongiosa auskleidet."}
+      ],
+      "fact": "Die Kompakta ist im Schaft mehrere Millimeter dick. Trabekel der Spongiosa sind dagegen nur etwa 100–200 µm dick.",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK279149",
+        "https://musculoskeletalkey.com/skeletal-biology",
+        "https://emedicine.medscape.com/article/1269334-workup"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Osteon",
+      "latin": "Systema osteonale (Havers-System)",
+      "size": "84–300 µm Durchmesser (junge Männer); Havers-Kanal 11–68 µm",
+      "text": "Das Osteon ist die funktionelle Einheit der Kompakta. Um einen zentralen Havers-Kanal liegen konzentrische Lamellen aus Knochenmatrix. In den Lamellen sitzen die Osteozyten in kleinen Hohlräumen.",
+      "labels": [
+        {"name": "Havers-Kanal", "latin": "Canalis osteonalis", "info": "Zentraler Kanal mit Blutgefäßen und Nerven."},
+        {"name": "Konzentrische Lamellen", "latin": "Lamellae concentricae", "info": "Ringförmige Knochenschichten um den Kanal, deren Kollagenfasern wechselnd verlaufen."},
+        {"name": "Osteozyten in Lakunen", "latin": "Osteocyti, Lacunae", "info": "Knochenzellen in kleinen Hohlräumen zwischen den Lamellen."},
+        {"name": "Kanälchen", "latin": "Canaliculi ossei", "info": "Feine Kanäle, über die Osteozyten Nährstoffe und Signale austauschen."},
+        {"name": "Zementlinie", "latin": "Linea cementans", "info": "Grenze, die das Osteon nach außen begrenzt."},
+        {"name": "Interstitielle Lamellen", "latin": "Lamellae interstitiales", "info": "Reste älterer Osteone zwischen den neuen Osteonen."},
+        {"name": "Blutgefäße im Havers-Kanal", "latin": "Vasa centralia", "info": "Versorgen die Osteozyten über die Kanälchen."}
+      ],
+      "fact": "Die Lamellen eines Osteons sind 2 bis 16 µm dick, je nach Quelle bis zu 20 µm. Osteone bei jungen Männern haben einen Durchmesser von 84 bis 300 µm.",
+      "sources": [
+        "https://imrpress.com/imr/journal/FBL/article/494378/1752774032058.pdf",
+        "https://link.springer.com/chapter/10.1007/978-3-642-70420-8_107",
+        "https://aqb.jp/english/file/TheBasicsPart2-1.pdf"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Osteozyt in der Lakune",
+      "latin": "Osteocytus in lacuna",
+      "size": "Lakune ca. 15 µm in größter Ausdehnung; Zellkörper 5–20 µm; Kanälchen ca. 300 nm",
+      "text": "Osteozyten sind die häufigsten Knochenzellen. Jede liegt in einer Lakune und ist über Fortsätze mit den Nachbarzellen verbunden. Diese Fortsätze laufen durch die Kanälchen und halten den Knochen am Leben.",
+      "labels": [
+        {"name": "Osteozyt (Zellkörper)", "latin": "Osteocytus", "info": "Knochenzelle, die in der Lakune eingeschlossen ist."},
+        {"name": "Lakune (Knochenhöhle)", "latin": "Lacuna ossea", "info": "Hohlraum in der Knochenmatrix, der die Zelle umgibt."},
+        {"name": "Kanälchen", "latin": "Canaliculus osseus", "info": "Feiner Kanal, der die Lakunen miteinander verbindet."},
+        {"name": "Zytoplasmafortsätze", "latin": "Processus cytoplasmatici", "info": "Dünne Fortsätze, die zu Nachbarzellen reichen."},
+        {"name": "Zellkern", "latin": "Nucleus", "info": "Enthält die DNA der Osteozyte."},
+        {"name": "Knochenmatrix (Lamelle)", "latin": "Matrix ossea", "info": "Mineralisierte Grundsubstanz, die die Zelle umgibt."},
+        {"name": "Gap Junctions", "latin": "Junctiones communicantes", "info": "Kanalproteine, die den direkten Austausch zwischen Zellen erlauben."}
+      ],
+      "fact": "Osteozyten bilden je Zelle etwa 40 bis 60 Fortsätze. Der Osteozyt selbst ist laut StatPearls etwa 15 µm lang und 7 µm tief.",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK558990?report=reader",
+        "https://www.sciencedirect.com/science/article/pii/S2352187217300116"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Kollagenfibrille mit Hydroxylapatit",
+      "latin": "Fibrilla collagenosa, Hydroxylapatitum",
+      "size": "Kollagenfibrille ca. 100 nm Durchmesser; Hydroxylapatit-Kristalle 20–190 nm lang, 5,7–10 nm breit, 2–4 nm dick",
+      "text": "Kollagenfibrillen sind die Zugfestigkeit des Knochens. In sie werden Hydroxylapatit-Kristalle eingelagert, die dem Knochen Druckfestigkeit verleihen. Die Kristalle liegen in der Fibrille in regelmäßigen Abständen.",
+      "labels": [
+        {"name": "Tropokollagen-Molekül", "latin": "Tropocollagenum", "info": "Dreifachhelix aus Kollagenketten, Baustein der Fibrille."},
+        {"name": "Kollagenfibrille", "latin": "Fibrilla collagenosa", "info": "Bündel aus Tropokollagen-Molekülen mit hoher Zugfestigkeit."},
+        {"name": "Hydroxylapatit-Kristall", "latin": "Hydroxylapatitum", "info": "Mineralkristall, der dem Knochen Druckfestigkeit verleiht."},
+        {"name": "Lochzone (Gap-Zone)", "latin": "Zona foraminosa", "info": "Bereich der Fibrille, in dem sich die Kristalle bevorzugt ablagern."},
+        {"name": "Überlappungszone", "latin": "Zona overlapping", "info": "Bereich, in dem benachbarte Tropokollagen-Moleküle überlappen."},
+        {"name": "Nicht-kollagene Proteine", "latin": "Proteinum non-collagenosum", "info": "Steuern Mineralisierung und Zusammenhalt der Matrix."},
+        {"name": "Wasser", "latin": "Aqua", "info": "Gebunden an Kollagen und Mineral; beeinflusst die Elastizität."}
+      ],
+      "fact": "Hydroxylapatit-Kristalle im Knochen sind nur 2 bis 4 nm dick. Kollagenfibrillen haben vor der Mineralisierung einen Durchmesser von etwa 100 nm.",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3781166"
+      ]
+    }
+  ]
+}

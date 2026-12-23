@@ -1,0 +1,57 @@
+{"id":"leber","name":"Leber","latin":"Hepar","levels":[
+{"n":1,"title":"Leber (Gesamtorgan)","latin":"Hepar","size":"Gewicht 1,2–1,4 kg (Frau) bzw. 1,4–1,5 kg (Mann); kraniokaudale Länge 15–17,5 cm","text":"Die Leber liegt im rechten Oberbauch unter dem Zwerchfell und wird vom Rippenbogen geschützt. Sie besteht aus einem großen rechten und einem kleineren linken Lappen, dazu kommen Lobus caudatus und Lobus quadratus. Sie hat Stoffwechsel-, Entgiftungs- und Gallenfunktionen.","labels":[
+{"name":"Rechter Leberlappen","latin":"Lobus hepatis dexter","info":"Größter Lappen, reicht bis nahe an den rechten Rippenbogen."},
+{"name":"Linker Leberlappen","latin":"Lobus hepatis sinister","info":"Kleinerer Lappen, der im Oberbauch nach links zieht."},
+{"name":"Lobus caudatus","latin":"Lobus caudatus","info":"Lappen zwischen Pfortader und unterer Hohlvene an der Oberseite."},
+{"name":"Lobus quadratus","latin":"Lobus quadratus","info":"Kleiner Lappen an der Unterseite des rechten Lappens."},
+{"name":"Gallenblase","latin":"Vesica biliaris","info":"Speichert und konzentriert die Galle."},
+{"name":"Untere Hohlvene","latin":"Vena cava inferior","info":"Große Körpervene, die das Blut von unten zum Herzen führt."},
+{"name":"Pfortader","latin":"Vena portae hepatis","info":"Führt nährstoffreiches Blut aus Darm und Milz in die Leber."},
+{"name":"Leberarterie","latin":"Arteria hepatica","info":"Versorgt die Leber mit sauerstoffreichem Blut."},
+{"name":"Ligamentum falciforme","latin":"Ligamentum falciforme hepatis","info":"Bauchfellfalte, die die Leber an der Bauchwand aufhängt."}
+],"fact":"Die Leber ist laut OpenStax die größte Drüse des Körpers.","sources":["https://www.ncbi.nlm.nih.gov/books/NBK500014","https://www.ncbi.nlm.nih.gov/books/NBK421","https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder","https://basicmedicalkey.com/surgical-anatomy-of-the-liver"]},
+{"n":2,"title":"Leberläppchen","latin":"Lobulus hepatis","size":"klassisch ca. 0,7 mm Durchmesser, 2 mm lang (Mak 2021; Rex Hepatis)","text":"Das Leberläppchen ist die klassische Grundeinheit des Lebergewebes: ein sechseckiger Zylinder mit Zentralvene in der Mitte und Portalfeldern an den Ecken. Blut fließt von den Portalfeldern über die Sinusoide zur Zentralvene, die Galle läuft in die Gegenrichtung.","labels":[
+{"name":"Zentralvene","latin":"Vena centralis","info":"Sammelt das Blut aus den Sinusoiden und leitet es ab."},
+{"name":"Portalfeld","latin":"Area portalis","info":"Ecke des Läppchens mit Pfortaderast, Leberarterie und Gallengang."},
+{"name":"Periportale Zone (Zone 1)","latin":"Zona periportalis","info":"Zone um das Portalfeld, die als Erstes sauerstoff- und nährstoffreiches Blut erhält."},
+{"name":"Perizentrale Zone (Zone 3)","latin":"Zona centrolobularis","info":"Zone um die Zentralvene mit dem sauerstoffärmsten Blut."},
+{"name":"Leberzellbalken","latin":"Laminae hepaticae","info":"Einschichtige Hepatozytenplatten, die radial vom Zentrum zum Portalfeld verlaufen."},
+{"name":"Sinusoide","latin":"Sinusoides hepatici","info":"Blutkapillaren zwischen den Leberzellbalken."},
+{"name":"Gallenkanälchen","latin":"Canaliculi biliferi","info":"Feinste Gallengänge zwischen den Hepatozyten."},
+{"name":"Bindegewebe des Portalfelds","latin":"Stroma portale","info":"Bindegewebe mit Gefäßen und Gallengängen an den Läppchenecken."}
+],"fact":"Das klassische Läppchen ist ein Idealbild: 3D-Rekonstruktionen zeigen unregelmäßige Module mit 7–9 Flächen (Teutsch 2005).","sources":["https://anatomypubs.onlinelibrary.wiley.com/doi/10.1002/ar.24560","https://rexhepatis.org/anatomy/a11-lobule-acinus-sinusoid/","https://aasldpubs.onlinelibrary.wiley.com/doi/full/10.1002/hep.20764","https://peir.path.uab.edu/wiki/Histologic%3AChapter_12"]},
+{"n":3,"title":"Lebersinusoid mit Leberzellplatten","latin":"Sinusoides hepatici","size":"Sinusoid-Durchmesser 7–9 µm (Wake 2015) bzw. ca. 10 µm (PMC7149729), erweiterbar bis 30 µm","text":"Zwischen den Leberzellplatten verlaufen die Sinusoide, weite, unregelmäßige Kapillaren mit fenestrierten Endothelzellen. Sie besitzen keine klassische Basalmembran. Im Lumen sitzen Kupffer-Zellen, die Bakterien und Zelltrümmer aufnehmen.","labels":[
+{"name":"Sinusoid","latin":"Sinusoides hepatici","info":"Blutkapillare mit langsamem Fluss, die Blut zur Zentralvene führt."},
+{"name":"Kupffer-Zelle","latin":"Macrophagus hepaticus","info":"Ortsansässiger Makrophage im Sinusoid, der Bakterien und Zelltrümmer aufnimmt."},
+{"name":"Endothelzelle","latin":"Cellula endothelialis sinusoidalis","info":"Fenestrierte Innenzelle des Sinusoids."},
+{"name":"Disse-Raum","latin":"Spatium perisinusoidale","info":"Schmaler Raum zwischen Endothel und Hepatozyten, in dem der Stoffaustausch stattfindet."},
+{"name":"Ito-Zelle","latin":"Cellula stellata hepatica","info":"Sternzelle im Disse-Raum, die Vitamin A und Fett speichert."},
+{"name":"Hepatozytenplatte","latin":"Lamina hepatocytaria","info":"Einschichtige Zellplatte, auf deren beiden Seiten Sinusoide liegen."},
+{"name":"Fenestrationen","latin":"Fenestrae sinusoidales","info":"Siebartige Poren im Endothel, etwa 100 nm im Durchmesser."},
+{"name":"Hepatozyt","latin":"Hepatocytus","info":"Leberzelle, die an zwei Seiten Blut aus dem Sinusoid erhält."},
+{"name":"Portalvenen-Zufluss","latin":"Vena interlobularis","info":"Venole am Läppchenrand, aus der das Blut in die Sinusoide fließt."}
+],"fact":"Kupffer-Zellen machen 80–90 % der Gewebsmakrophagen im Körper aus und entfernen laut Rex Hepatis etwa 90 % der Bakterien im Sinusoidblut.","sources":["https://anatomypubs.onlinelibrary.wiley.com/doi/full/10.1002/ar.23263","https://pmc.ncbi.nlm.nih.gov/articles/PMC7149729","https://www.aasld.org/liver-fellow-network/core-series/pathology-pearls/normal-liver-histology-101","https://rexhepatis.org/anatomy/a11-lobule-acinus-sinusoid/","https://peir.path.uab.edu/wiki/Histologic%3AChapter_12"]},
+{"n":4,"title":"Hepatozyt (Leberzelle)","latin":"Hepatocytus","size":"20–30 µm (AASLD); 25–40 µm (Krishna 2013); 30–40 µm (PMC7149729)","text":"Hepatozyten sind polygonale Zellen mit eosinophilem Zytoplasma und meist zentralem, rundem Kern. Sie sind in einschichtigen Platten angeordnet und liegen mit zwei Seiten am Sinusoid. Apikal bilden sie Gallenkanälchen, im Zytoplasma wird Glykogen gespeichert.","labels":[
+{"name":"Zellkern","latin":"Nucleus","info":"Meist rund und zentral gelegen, mit deutlichem Kernkörperchen."},
+{"name":"Nukleolus","latin":"Nucleolus","info":"Kernkörperchen, Ort der Ribosomen-Bildung."},
+{"name":"Raues Endoplasmatisches Retikulum","latin":"Reticulum endoplasmaticum granulare","info":"Membransystem mit Ribosomen für Proteinsynthese, u. a. für Plasmaproteine."},
+{"name":"Glattes Endoplasmatisches Retikulum","latin":"Reticulum endoplasmaticum agranulare","info":"Membransystem für Entgiftung und Lipidstoffwechsel."},
+{"name":"Golgi-Apparat","latin":"Apparatus Golgi","info":"Verpackt und sortiert Proteine und Gallenbestandteile."},
+{"name":"Mitochondrien","latin":"Mitochondria","info":"Liefern Energie (ATP) für die vielen Stoffwechselprozesse der Leberzelle."},
+{"name":"Gallenkanälchen","latin":"Canaliculus biliferus","info":"Apikale Rinne zwischen zwei Hepatozyten, in der die Galle abfließt."},
+{"name":"Lysosomen","latin":"Lysosomata","info":"Abbau von Zellbestandteilen und Fremdstoffen."},
+{"name":"Peroxisomen","latin":"Peroxisomata","info":"Abbau von Fettsäuren und Entgiftung reaktiver Stoffe."},
+{"name":"Glykogenspeicher","latin":"Glycogenum","info":"Ablagerungen von Glykogen im Zytoplasma."}
+],"fact":"Hepatozyten können laut AASLD zweikernig (binukleär) sein, das gilt als normal.","sources":["https://www.aasld.org/liver-fellow-network/core-series/pathology-pearls/normal-liver-histology-101","https://onlinelibrary.wiley.com/doi/full/10.1002/cld.147","https://pmc.ncbi.nlm.nih.gov/articles/PMC7149729"]},
+{"n":5,"title":"Mitochondrium","latin":"Mitochondrium","size":"typisch 1–2 µm lang (bis 7 µm); ca. 0,5 µm Durchmesser","text":"Mitochondrien sind die Kraftwerke der Zelle, in denen die Atmungskette ATP erzeugt. Die innere Membran faltet sich zu Cristae und vergrößert so die Oberfläche. Mitochondrien können sich teilen und verschmelzen.","labels":[
+{"name":"Äußere Membran","latin":"Membrana externa","info":"Glatte äußere Hülle, durchlässig für kleine Moleküle."},
+{"name":"Innere Membran","latin":"Membrana interna","info":"Trägt die Atmungskette und ist für Ionen kaum durchlässig."},
+{"name":"Cristae","latin":"Cristae mitochondriales","info":"Faltungen der inneren Membran, die die Oberfläche vergrößern."},
+{"name":"Matrix","latin":"Matrix mitochondrialis","info":"Innenraum mit Enzymen des Citratzyklus und der Fettsäureoxidation."},
+{"name":"Intermembranraum","latin":"Spatium intermembranale","info":"Schmaler Raum zwischen äußerer und innerer Membran."},
+{"name":"Nukleoid","latin":"Nucleoidum","info":"Bereich mit mitochondrialer DNA."},
+{"name":"Mitochondriale Ribosomen","latin":"Ribosomata mitochondrialia","info":"Bauen einige Proteine der Atmungskette selbst auf."},
+{"name":"ATP-Synthase","latin":"Synthasa ATP","info":"Molekularer Motor, der ATP aus ADP und Phosphat bildet."},
+{"name":"Atmungskettenkomplexe","latin":"Complexus respiratorii I–IV","info":"Proteinkomplexe der inneren Membran, die Elektronen übertragen."}
+],"fact":"Bei Fettlebererkrankung (NAFLD) wurden Riesenmitochondrien bis 13,36 µm Länge gefunden (Sci Rep 2021).","sources":["https://nigms.nih.gov/biobeat/2021/03/take-a-tour-of-your-cells-organelles","https://www.ebsco.com/research-starters/science/mitochondria","https://www.nature.com/articles/s41598-021-82884-z","https://www.ncbi.nlm.nih.gov/books/NBK26894"]}
+]}

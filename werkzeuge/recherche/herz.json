@@ -1,0 +1,345 @@
+{
+  "id": "herz",
+  "name": "Herz",
+  "latin": "Cor",
+  "levels": [
+    {
+      "n": 1,
+      "title": "Herz",
+      "latin": "Cor",
+      "size": "ca. 12 cm lang, 8 cm breit, 6 cm dick; Gewicht ca. 250–350 g (Erwachsene)",
+      "text": "Das Herz liegt im Brustkorb zwischen den Lungen und hat etwa die Größe einer geballten Faust. Es besteht aus vier Kammern: zwei Vorhöfen und zwei Herzkammern. Die linke Kammer pumpt das Blut in den Körperkreislauf, die rechte in den Lungenkreislauf.",
+      "labels": [
+        {
+          "name": "Aorta",
+          "latin": "Aorta",
+          "info": "Hauptschlagader, die sauerstoffreiches Blut aus der linken Kammer in den Körper leitet."
+        },
+        {
+          "name": "Linker Vorhof",
+          "latin": "Atrium sinistrum",
+          "info": "Nimmt das sauerstoffreiche Blut aus den Lungenvenen auf."
+        },
+        {
+          "name": "Linke Herzkammer",
+          "latin": "Ventriculus sinister",
+          "info": "Hat die dickste Muskelwand und pumpt Blut in die Aorta."
+        },
+        {
+          "name": "Rechter Vorhof",
+          "latin": "Atrium dextrum",
+          "info": "Nimmt das sauerstoffarme Blut aus den Körpervenen auf."
+        },
+        {
+          "name": "Rechte Herzkammer",
+          "latin": "Ventriculus dexter",
+          "info": "Pumpt sauerstoffarmes Blut in die Lungenarterie."
+        },
+        {
+          "name": "Herzscheidewand",
+          "latin": "Septum interventriculare",
+          "info": "Trennt linke und rechte Herzkammer voneinander."
+        },
+        {
+          "name": "Mitralklappe",
+          "latin": "Valva mitralis",
+          "info": "Segelklappe zwischen linkem Vorhof und linker Kammer."
+        },
+        {
+          "name": "Aortenklappe",
+          "latin": "Valva aortae",
+          "info": "Taschenklappe am Ausgang der linken Kammer zur Aorta."
+        },
+        {
+          "name": "Herzspitze",
+          "latin": "Apex cordis",
+          "info": "Unteres, nach links vorn zeigendes Ende des Herzens."
+        }
+      ],
+      "fact": "Das Herz eines gut trainierten Ausdauersportlers kann deutlich größer sein als das typische Herz (OpenStax Anatomy and Physiology 2e).",
+      "sources": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+        "https://www.britannica.com/science/heart",
+        "https://www.kenhub.com/de/library/anatomie/das-herz"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Herzwand",
+      "latin": "Paries cordis",
+      "size": "Myokard der linken Kammer ca. 8–13 mm dick; Endokard in den Kammern 15–100 µm (Angaben je nach Quelle abweichend)",
+      "text": "Die Herzwand besteht von außen nach innen aus Epikard, Myokard und Endokard. Das Myokard ist die dickste Schicht und besteht überwiegend aus Herzmuskelgewebe. Das Endokard kleidet die Kammern und Klappen mit einem Endothel aus.",
+      "labels": [
+        {
+          "name": "Epikard",
+          "latin": "Epicardium",
+          "info": "Äußere Schicht, die zugleich das innere Blatt des Herzbeutels bildet."
+        },
+        {
+          "name": "Myokard",
+          "latin": "Myocardium",
+          "info": "Dickste Schicht aus Herzmuskelzellen, die die Pumpleistung erbringt."
+        },
+        {
+          "name": "Endokard",
+          "latin": "Endocardium",
+          "info": "Innerste Schicht aus Endothel, die Kammern und Klappen auskleidet."
+        },
+        {
+          "name": "Herzbeutel (äußeres Blatt)",
+          "latin": "Pericardium parietale",
+          "info": "Faserige äußere Hülle, die das Herz umschließt."
+        },
+        {
+          "name": "Herzkranzgefäße",
+          "latin": "Arteriae coronariae",
+          "info": "Versorgen das Myokard mit Blut und verlaufen im Epikard."
+        },
+        {
+          "name": "Subendokard",
+          "latin": "Tela subendocardialis",
+          "info": "Enthält die Purkinje-Fasern des Reizleitungssystems."
+        },
+        {
+          "name": "Klappensegel",
+          "latin": "Valvulae cordis",
+          "info": "Bestehen aus Endokard mit viel Bindegewebe und haben keine eigenen Gefäße."
+        },
+        {
+          "name": "Fettgewebe unter dem Epikard",
+          "latin": "Tela subserosa",
+          "info": "Bindegewebe und Fettgewebe unter der äußeren Herzschicht."
+        }
+      ],
+      "fact": "Das Endokard der Vorhöfe ist mit 200–500 µm deutlich dicker als in den Ventrikeln mit 15–100 µm (DocCheck Flexikon).",
+      "sources": [
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+        "https://www.ncbi.nlm.nih.gov/books/NBK545143",
+        "https://viamedici.thieme.de/lernmodul/546370/530400/aufbau+der+herzwand",
+        "https://flexikon.doccheck.com/de/Endokard",
+        "https://thecommonvein.com/heart/size",
+        "https://whitecoatpro.com/de/reference/histology/endocardium-and-epicardium"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Herzmuskelgewebe",
+      "latin": "Textus muscularis cardiacus",
+      "size": "Kardiomyozyten ca. 80–100 µm lang und ca. 15 µm breit (Angaben je nach Quelle abweichend)",
+      "text": "Herzmuskelgewebe ist quergestreift, arbeitet aber unwillkürlich und ohne Ermüdung. Die Zellen sind über Glanzstreifen miteinander verbunden und bilden ein verzweigtes Netzwerk. Kardiomyozyten machen mehr als die Hälfte des Herzgewichts aus.",
+      "labels": [
+        {
+          "name": "Kardiomyozyt",
+          "latin": "Cardiomyocytus",
+          "info": "Einzelne Herzmuskelzelle, der Grundbaustein des Gewebes."
+        },
+        {
+          "name": "Glanzstreifen",
+          "latin": "Disci intercalares",
+          "info": "Verbinden benachbarte Zellen mechanisch und elektrisch."
+        },
+        {
+          "name": "Zellkern",
+          "latin": "Nucleus",
+          "info": "Meist ein zentral gelegener Kern pro Zelle."
+        },
+        {
+          "name": "Kapillare",
+          "latin": "Capillaris",
+          "info": "Dichtes Kapillarnetz, das das Gewebe mit Sauerstoff versorgt."
+        },
+        {
+          "name": "Feines Bindegewebe",
+          "latin": "Endomysium",
+          "info": "Umhüllt die Zellen und trägt die Kapillaren."
+        },
+        {
+          "name": "Mitochondrien",
+          "latin": "Mitochondria",
+          "info": "Sehr zahlreich, weil das Gewebe dauerhaft Energie braucht."
+        },
+        {
+          "name": "Myofibrillen",
+          "latin": "Myofibrillae",
+          "info": "Bündel aus Sarkomeren, die die Kontraktionskraft erzeugen."
+        }
+      ],
+      "fact": "Kardiomyozyten machen laut Thoracic Key mehr als die Hälfte des Herzgewichts aus.",
+      "sources": [
+        "https://thoracickey.com/mechanisms-of-cardiac-contraction-and-relaxation",
+        "http://mmegias.webs.uvigo.es/02-english/8-tipos-celulares/cardiomiocito.php",
+        "https://www.hellenicjcardiol.org/archive/full_text/2012/5/2012_5_367.pdf",
+        "http://www.drjastrow.de/WAI/EM/EMHerz.html"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Kardiomyozyt",
+      "latin": "Cardiomyocytus",
+      "size": "ca. 80–100 µm lang, ca. 15 µm breit (Quellen: 50–170 µm lang, 10–35 µm breit)",
+      "text": "Ein Kardiomyozyt ist eine verzweigte Muskelzelle mit meist einem zentralen Zellkern und vielen Mitochondrien. Seine Myofibrillen aus Sarkomeren erzeugen die Kontraktion. T-Tubuli leiten das Erregungssignal ins Zellinnere.",
+      "labels": [
+        {
+          "name": "Sarkolemm",
+          "latin": "Sarcolemma",
+          "info": "Zellmembran, die das Aktionspotential weiterleitet."
+        },
+        {
+          "name": "T-Tubulus",
+          "latin": "Tubulus transversus",
+          "info": "Einstülpung der Membran, die die Erregung ins Zellinnere bringt."
+        },
+        {
+          "name": "Sarkoplasmatisches Retikulum",
+          "latin": "Reticulum sarcoplasmaticum",
+          "info": "Speicher für Calcium, das die Kontraktion auslöst."
+        },
+        {
+          "name": "Myofibrille",
+          "latin": "Myofibrilla",
+          "info": "Bündel aus hintereinandergeschalteten Sarkomeren."
+        },
+        {
+          "name": "Sarkomer",
+          "latin": "Sarcomerum",
+          "info": "Kleinste Kontraktionseinheit zwischen zwei Z-Scheiben."
+        },
+        {
+          "name": "Mitochondrien",
+          "latin": "Mitochondria",
+          "info": "Liefern den ATP-Bedarf der ständig arbeitenden Zelle."
+        },
+        {
+          "name": "Zellkern",
+          "latin": "Nucleus",
+          "info": "Liegt meist zentral und ist länglich."
+        },
+        {
+          "name": "Glanzstreifen",
+          "latin": "Disci intercalares",
+          "info": "Verbinden die Zelle mit ihren Nachbarn an den Zellenden."
+        }
+      ],
+      "fact": "Die Myofibrillen eines Kardiomyozyten sind nur etwa 1–2 µm dick (Hellenic Journal of Cardiology).",
+      "sources": [
+        "https://thoracickey.com/mechanisms-of-cardiac-contraction-and-relaxation",
+        "https://thoracickey.com/cardiomyocytes",
+        "http://mmegias.webs.uvigo.es/02-english/8-tipos-celulares/cardiomiocito.php",
+        "https://cvphysiology.com/cardiac-function/cf020",
+        "https://www.hellenicjcardiol.org/archive/full_text/2012/5/2012_5_367.pdf"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Sarkomer",
+      "latin": "Sarcomerum",
+      "size": "ca. 1,6–2,2 µm lang im menschlichen Herzen (Ruhelänge ca. 2 µm)",
+      "text": "Ein Sarkomer liegt zwischen zwei Z-Scheiben und ist die kleinste Kontraktionseinheit des Herzmuskels. Dünne Aktinfilamente gleiten an den dicken Myosinfilamenten entlang und verkürzen so das Sarkomer. Titin verankert die Myosinfilamente an den Z-Scheiben.",
+      "labels": [
+        {
+          "name": "Z-Scheibe",
+          "latin": "Discus Z",
+          "info": "Begrenzt das Sarkomer an beiden Enden und verankert die dünnen Filamente."
+        },
+        {
+          "name": "I-Band",
+          "latin": "Banda I",
+          "info": "Enthält nur dünne Aktinfilamente und erscheint hell."
+        },
+        {
+          "name": "A-Band",
+          "latin": "Banda A",
+          "info": "Gesamter Bereich der dicken Myosinfilamente, der dunkel erscheint."
+        },
+        {
+          "name": "H-Zone",
+          "latin": "Zona H",
+          "info": "Mitte des A-Bandes, in der nur dicke Filamente liegen."
+        },
+        {
+          "name": "M-Linie",
+          "latin": "Linea M",
+          "info": "Verbindet die Myosinfilamente in der Mitte des Sarkomers."
+        },
+        {
+          "name": "Dünnes Filament",
+          "latin": "Filamentum tenue",
+          "info": "Besteht aus Aktin, Tropomyosin und Troponin."
+        },
+        {
+          "name": "Dickes Filament",
+          "latin": "Filamentum crassum",
+          "info": "Besteht aus Myosin und bildet das A-Band."
+        },
+        {
+          "name": "Titin",
+          "latin": "Titinum",
+          "info": "Elastisches Riesenprotein, das das Myosin an der Z-Scheibe befestigt."
+        }
+      ],
+      "fact": "Das Herzsarkomer arbeitet laut Biophysical Reviews etwa zwischen 2 und 1,8 µm Länge.",
+      "sources": [
+        "https://cvphysiology.com/cardiac-function/cf020",
+        "https://link.springer.com/article/10.1007/s12551-021-00840-7",
+        "https://www.fmed.uniba.sk/uploads/media/Muscle_tissue_Simona_Polakovicova.pdf",
+        "https://www.hellenicjcardiol.org/archive/full_text/2012/5/2012_5_367.pdf"
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Aktin und Myosin",
+      "latin": "Actinum et myosinum",
+      "size": "Aktinfilament ca. 8 nm dick, ca. 1 µm lang; Myosin-Dickfilament ca. 15 nm dick, ca. 1,6 µm lang (Angaben variieren, siehe Quellen)",
+      "text": "Aktin bildet die dünnen Filamente, Myosin die dicken. Myosinköpfe binden an Aktin, spalten ATP und ziehen die Filamente aneinander. Tropomyosin und Troponin regulieren, wann diese Bindung stattfinden kann.",
+      "labels": [
+        {
+          "name": "F-Aktin",
+          "latin": "Actinum F",
+          "info": "Doppelstrang, der das dünne Filament bildet."
+        },
+        {
+          "name": "Tropomyosin",
+          "latin": "Tropomyosinum",
+          "info": "Liegt im Aktinfaden und blockiert die Bindungsstellen für Myosin."
+        },
+        {
+          "name": "Troponin T",
+          "latin": "Troponinum T",
+          "info": "Bindet an das Tropomyosin."
+        },
+        {
+          "name": "Troponin C",
+          "latin": "Troponinum C",
+          "info": "Bindet Calcium und löst die Regulation aus."
+        },
+        {
+          "name": "Troponin I",
+          "latin": "Troponinum I",
+          "info": "Hemmt die Interaktion zwischen Aktin und Myosin."
+        },
+        {
+          "name": "Myosinkopf (S1)",
+          "latin": "Caput myosini",
+          "info": "Bindet Aktin und spaltet ATP."
+        },
+        {
+          "name": "Myosinschwanz",
+          "latin": "Cauda myosini",
+          "info": "Zwei schwere Ketten, die sich zum Filament verbinden."
+        },
+        {
+          "name": "Leichte Myosinketten",
+          "latin": "Catenae leves myosini",
+          "info": "Sitzen an den Köpfen und regulieren die Kraftentwicklung."
+        }
+      ],
+      "fact": "Ein Myosin-Dickfilament besteht laut uvigo-Atlas aus etwa 400 Myosinmolekülen.",
+      "sources": [
+        "https://www.fmed.uniba.sk/uploads/media/Muscle_tissue_Simona_Polakovicova.pdf",
+        "https://thoracickey.com/cardiomyocytes",
+        "http://mmegias.webs.uvigo.es/02-english/8-tipos-celulares/cardiomiocito.php",
+        "https://www.nature.com/articles/s41586-023-06690-5"
+      ]
+    }
+  ]
+}

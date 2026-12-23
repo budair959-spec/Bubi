@@ -1,0 +1,58 @@
+{"id":"darm","name":"Darm (Dünndarm)","latin":"Intestinum tenue","levels":[
+{"n":1,"title":"Dünndarm (Wandschnitt)","latin":"Intestinum tenue","size":"6–7 m lang post mortem; ca. 3 m im Lebenden (OpenStax)","text":"Der Dünndarm ist der längste Abschnitt des Verdauungstrakts und gliedert sich in Duodenum, Jejunum und Ileum. Die Schleimhaut ist durch Kerckring-Falten, Zotten und Mikrovilli stark vergrößert. Hier findet fast die gesamte Nährstoffaufnahme statt.","labels":[
+{"name":"Kerckring-Falten","latin":"Plicae circulares","info":"Dauerhafte Querfalten der Schleimhaut, die den Chymus verwirbeln und die Oberfläche vergrößern."},
+{"name":"Darmzotten","latin":"Villi intestinales","info":"Fingerförmige Schleimhautvorsprünge, die die Resorptionsfläche erhöhen."},
+{"name":"Krypten","latin":"Glandulae intestinales (Lieberkühn)","info":"Schleimhauteinstülpungen zwischen den Zotten, in denen Stammzellen sitzen."},
+{"name":"Muscularis mucosae","latin":"Lamina muscularis mucosae","info":"Dünne glatte Muskelschicht unter der Schleimhaut."},
+{"name":"Submukosa","latin":"Tela submucosa","info":"Bindegewebsschicht mit Gefäßen und Nervengeflecht, trägt die Kerckring-Falten."},
+{"name":"Muscularis externa","latin":"Tunica muscularis","info":"Äußere Muskelschicht mit Ring- und Längsmuskulatur für die Peristaltik."},
+{"name":"Serosa","latin":"Tunica serosa","info":"Äußere Bauchfellschicht, die den Darm am Mesenterium aufhängt."},
+{"name":"Duodenum","latin":"Duodenum","info":"Erster und kürzester Abschnitt, in den Galle und Pankreassekret münden."},
+{"name":"Jejunum","latin":"Jejunum","info":"Mittlerer Abschnitt mit den größten und dichtesten Kerckring-Falten."},
+{"name":"Ileum","latin":"Ileum","info":"Letzter Abschnitt, in dem Gallensäuren und Vitamin B12 resorbiert werden."}
+],"fact":"Kerckring-Falten, Zotten und Mikrovilli vergrößern laut OpenStax die resorbierende Fläche des Dünndarms mehr als 600-fach.","sources":["https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines","https://www.ncbi.nlm.nih.gov/books/NBK532263","https://www.pathologyoutlines.com/topic/smallbowelnormalhistology.html","https://www.britannica.com/science/small-intestine","https://www.ncbi.nlm.nih.gov/books/NBK459366"]},
+{"n":2,"title":"Darmzotten (Villi)","latin":"Villi intestinales","size":"0,5–1 mm lang (OpenStax); ca. 1 mm (Leeds); 20–40 Zotten pro mm² (OpenStax)","text":"Zotten sind fingerförmige Ausstülpungen der Schleimhaut, die vom Epithel überzogen sind. In jeder Zotte liegen ein Kapillarnetz und ein zentrales Lymphgefäß (Chylusgefäß). Zwischen den Zotten liegen Krypten, in denen Stammzellen die Epithelzellen erneuern.","labels":[
+{"name":"Zottenepithel","latin":"Epithelium villi","info":"Einschichtiges Epithel, das die Zotte überzieht."},
+{"name":"Zentrales Lymphgefäß","latin":"Vas lacteum centrale","info":"Blindendender Lymphgang im Zottenkern, nimmt Fette auf."},
+{"name":"Kapillarnetz","latin":"Rete capillare","info":"Dichtes Netz unter dem Epithel, das Nährstoffe ins Blut aufnimmt."},
+{"name":"Lamina propria","latin":"Lamina propria mucosae","info":"Lockeres Bindegewebe der Zotte mit Immunzellen."},
+{"name":"Becherzellen","latin":"Cellulae caliciformes","info":"Schleim produzierende Zellen zwischen den Enterozyten."},
+{"name":"Enterozyten","latin":"Enterocyti","info":"Resorbierende Zellen der Zottenoberfläche."},
+{"name":"Krypten","latin":"Glandulae intestinales","info":"Einstülpungen zwischen den Zotten, Ort der Zellteilung."},
+{"name":"Muscularis mucosae","latin":"Lamina muscularis mucosae","info":"Glatte Muskelschicht, die die Zottenbewegung ermöglicht."}
+],"fact":"Die Zotten sind bei Menschen laut OpenStax etwa 20 bis 40 pro Quadratmillimeter Schleimhaut dicht angeordnet.","sources":["https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines","https://histology.leeds.ac.uk/home/digestive/small_intestine","https://flylib.com/books/en/2.953.1.30/1"]},
+{"n":3,"title":"Enterozyt (Resorptionszelle)","latin":"Enterocytus","size":"Höhe 20–30 µm (ScienceDirect)","text":"Der Enterozyt ist die häufigste Zelle des Dünndarmepithels, mit 80–95 % der Epithelzellen. Er ist hochprismatisch mit einem basal liegenden Kern. Apikal trägt er den Bürstensaum, basolateral gibt er Nährstoffe an Blut und Lymphe ab.","labels":[
+{"name":"Bürstensaum","latin":"Margo striatus","info":"Dichtes Feld aus Mikrovilli an der Zellspitze, das Enzyme trägt."},
+{"name":"Zellkern","latin":"Nucleus","info":"Liegt im basalen Teil der Zelle."},
+{"name":"Tight Junctions","latin":"Zonula occludens","info":"Dichte Verbindungen, die den Spalt zwischen den Zellen abdichten."},
+{"name":"Desmosomen","latin":"Desmosomata","info":"Haftkontakte, die die Zellen mechanisch verbinden."},
+{"name":"Golgi-Apparat","latin":"Apparatus Golgi","info":"Verpackt und sortiert Proteine, u. a. Enzyme für den Bürstensaum."},
+{"name":"Raues Endoplasmatisches Retikulum","latin":"Reticulum endoplasmaticum granulare","info":"Synthetisiert Proteine, die in die Membran eingebaut oder ausgeschieden werden."},
+{"name":"Mitochondrien","latin":"Mitochondria","info":"Liefern die Energie für den aktiven Transport."},
+{"name":"Basallamina","latin":"Lamina basalis","info":"Basale Schicht, auf der das Epithel aufliegt."},
+{"name":"Glykokalyx","latin":"Glycocalyx","info":"Zuckerreiche Schicht auf den Mikrovilli mit Verdauungsenzymen."},
+{"name":"Laterale Zellmembran","latin":"Membrana lateralis","info":"Seitliche Membran, über die Stoffe zwischen den Zellen transportiert werden."}
+],"fact":"Enterozyten machen laut ScienceDirect 95 % (Duodenum) bis 80 % (Ileum) der Dünndarm-Epithelzellen aus.","sources":["https://www.sciencedirect.com/topics/agricultural-and-biological-sciences/enterocyte","https://www.ncbi.nlm.nih.gov/books/NBK532263"]},
+{"n":4,"title":"Mikrovilli (Bürstensaum)","latin":"Microvilli","size":"ca. 1 µm lang, 0,1 µm (100 nm) Durchmesser","text":"Mikrovilli sind zylindrische Ausstülpungen der apikalen Zellmembran. Im Lichtmikroskop erscheinen sie als Bürstensaum. Jeder Mikrovillus enthält ein Aktinfilament-Bündel, das im Terminalnetz verankert ist.","labels":[
+{"name":"Mikrovillus","latin":"Microvillus","info":"Zylindrische Membranausstülpung, die die Oberfläche vergrößert."},
+{"name":"Aktinfilament-Bündel","latin":"Fasciculus actinicus","info":"Stützgerüst im Inneren jedes Mikrovillus."},
+{"name":"Villin","latin":"Villinum","info":"Aktinbindendes Protein, das die Bündel bildet."},
+{"name":"Fimbrin","latin":"Fimbrinum","info":"Vernetzt die Aktinfilamente im Mikrovillus."},
+{"name":"Myosin I","latin":"Myosinum I","info":"Verbindet die Aktinbündel mit der Zellmembran."},
+{"name":"Glykokalyx","latin":"Glycocalyx","info":"Glykoprotein-Schicht auf dem Mikrovillus mit Enzymen."},
+{"name":"Terminalnetz","latin":"Rete terminale","info":"Aktinreiche Schicht unter dem Bürstensaum, in der die Bündel verankert sind."},
+{"name":"Disaccharidasen","latin":"Disaccharidasae","info":"Enzyme in der Membran, die Disaccharide spalten."},
+{"name":"Apikale Zellmembran","latin":"Membrana apicalis","info":"Membran mit Transportern, die dem Lumen zugewandt ist."}
+],"fact":"Laut Britannica vergrößert der Bürstensaum die Oberfläche der Dünndarmzelle etwa 25-fach.","sources":["https://pmc.ncbi.nlm.nih.gov/articles/PMC6040026","https://www.pnas.org/doi/10.1073/pnas.2122249119","https://www.britannica.com/science/microvillus","https://link.springer.com/chapter/10.1007/978-3-211-99390-3_116","https://rupress.org/jcb/article/207/4/441/37925/Shaping-the-intestinal-brush-borderShaping-the"]},
+{"n":5,"title":"Zellmembran mit SGLT1","latin":"Membrana plasmatica","size":"SGLT1: ca. 73 kDa Molekülmasse, 664 Aminosäuren, 14 Transmembranhelices (keine Längenangabe belegt)","text":"In der apikalen Membran transportiert SGLT1 Natrium und Glukose im Verhältnis 2:1 in die Zelle. Die Antriebskraft liefert der Natriumgradient, den die Na+/K+-ATPase an der Basalseite aufrechterhält. SGLT1 ist ein Monomer mit 14 Transmembranhelices.","labels":[
+{"name":"SGLT1","latin":"Cotransporter natrii-glucosi 1","info":"Natrium-Glukose-Cotransporter, der Glukose gegen ein Konzentrationsgefälle aufnimmt."},
+{"name":"Natriumion","latin":"Natrium (Na+)","info":"Wird mit Glukose zusammen in die Zelle gebracht, angetrieben vom Gradienten."},
+{"name":"Glukosemolekül","latin":"Glucosum","info":"Wird mit Natrium in die Zelle transportiert."},
+{"name":"Transmembranhelices","latin":"Helices transmembranaceae","info":"14 Alpha-Helices, die die Membran mehrfach durchspannen."},
+{"name":"Glukose-Bindungsstelle","latin":"Locus bindendi glucosi","info":"Bereich um die Aminosäuren 457–460, der die Glukose bindet."},
+{"name":"Lipiddoppelschicht","latin":"Bilayer lipidicus","info":"Membranbasis, in der SGLT1 eingebettet ist."},
+{"name":"Glykosylierungsstelle","latin":"Locus glycosylationis","info":"Zuckerbindungsstelle zwischen TM5 und TM6, nicht zwingend für die Funktion."},
+{"name":"Phosphorylierungsstellen","latin":"Loci phosphorylationis","info":"Stellen zwischen TM6/7 und TM8/9, die die Aktivität regulieren können."},
+{"name":"Extrazellulärraum","latin":"Lumen","info":"Darmlumen bzw. Außenseite, aus der Glukose und Natrium aufgenommen werden."}
+],"fact":"SGLT1 transportiert laut Übersichtsarbeiten Natrium und Glukose im Verhältnis 2:1 und ist ein 73-kDa-Membranprotein.","sources":["https://pmc.ncbi.nlm.nih.gov/articles/PMC5045806","https://pmc.ncbi.nlm.nih.gov/articles/PMC4124338","https://pmc.ncbi.nlm.nih.gov/articles/PMC9482448","https://journals.physiology.org/doi/full/10.1152/physiol.00021.2017","https://journals.physiology.org/doi/full/10.1152/ajprenal.2001.280.1.F10"]}
+]}

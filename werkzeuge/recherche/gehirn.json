@@ -1,0 +1,133 @@
+{
+  "id": "gehirn",
+  "name": "Gehirn",
+  "latin": "Encephalon",
+  "levels": [
+    {
+      "n": 1,
+      "title": "Gehirn (Seitenansicht mit Lappen)",
+      "latin": "Encephalon",
+      "size": "ca. 1400 g Gewicht (Erwachsene ca. 1200–1600 g); Volumen ca. 1130 cm³ Hirnvolumen (MRT-Studie, n = 285)",
+      "text": "Das Gehirn liegt geschützt im Schädel und gliedert sich in Großhirn, Kleinhirn und Hirnstamm. Das Großhirn besteht aus vier Lappen, die jeweils eigene Hauptaufgaben übernehmen.",
+      "labels": [
+        {"name": "Frontallappen", "latin": "Lobus frontalis", "info": "Steuert exekutive und motorische Funktionen wie Planung, Problemlösen und Sprachproduktion."},
+        {"name": "Parietallappen", "latin": "Lobus parietalis", "info": "Verarbeitet Wahrnehmung und Sensibilität wie Berührung, Temperatur und Schmerz."},
+        {"name": "Okzipitallappen", "latin": "Lobus occipitalis", "info": "Verarbeitet das Sehen, also Entfernung, Tiefe, Farbe und Gesichtserkennung."},
+        {"name": "Temporallappen", "latin": "Lobus temporalis", "info": "Steuert Sprachverständnis, Hören und Gedächtnis."},
+        {"name": "Zentralfurche", "latin": "Sulcus centralis", "info": "Trennt Frontal- und Parietallappen als Grenze zwischen motorischem und sensorischem Kortex."},
+        {"name": "Seitenfurche", "latin": "Sulcus lateralis", "info": "Trennt Temporallappen vom Frontal- und Parietallappen."},
+        {"name": "Großhirnrinde", "latin": "Cortex cerebri", "info": "Graue Substanz an der Oberfläche des Großhirns, die in Windungen (Gyri) gefaltet ist."},
+        {"name": "Kleinhirn", "latin": "Cerebellum", "info": "Koordiniert Bewegungsabläufe und Gleichgewicht."},
+        {"name": "Hirnstamm", "latin": "Truncus encephali", "info": "Verbindet Gehirn und Rückenmark und steuert Atmung und Kreislauf."}
+      ],
+      "fact": "Das Gehirn wiegt beim Erwachsenen im Schnitt ca. 1400 g und macht damit etwa 2 % des Körpergewichts aus.",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11019715",
+        "https://www.britannica.com/topic/How-Much-Does-a-Human-Brain-Weigh",
+        "https://www.ncbi.nlm.nih.gov/books/NBK549789/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10792718"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Großhirnrinde (6 Schichten)",
+      "latin": "Cortex cerebri, Neokortex (Isokortex)",
+      "size": "Dicke ca. 2–4 mm (Mittelwert ca. 2,5 mm, MRT-Messung)",
+      "text": "Die Großhirnrinde ist eine dünne Schicht grauer Substanz mit sechs Zellschichten, die als Laminae I bis VI bezeichnet werden. Nach Kenhub nehmen die Schichten I bis IV vor allem Eingänge auf, die Schichten V und VI senden Ausgänge aus der Rinde.",
+      "labels": [
+        {"name": "Lamina I (Molekularschicht)", "latin": "Lamina molecularis", "info": "Enthält vor allem Fortsätze tiefer liegender Neurone und nur wenige Zellkörper."},
+        {"name": "Lamina II (äußere Körnerschicht)", "latin": "Lamina granularis externa", "info": "Dicht gepackte kleine Pyramiden- und Körnerzellen."},
+        {"name": "Lamina III (äußere Pyramidenschicht)", "latin": "Lamina pyramidalis externa", "info": "Mittelgroße Pyramidenzellen mit vor allem kortikokortikalen Verbindungen."},
+        {"name": "Lamina IV (innere Körnerschicht)", "latin": "Lamina granularis interna", "info": "Empfängt Eingänge aus dem Thalamus, besonders in sensorischen Arealen."},
+        {"name": "Lamina V (innere Pyramidenschicht)", "latin": "Lamina pyramidalis interna", "info": "Große Pyramidenzellen, deren Axone die Rinde verlassen."},
+        {"name": "Lamina VI (multiforme Schicht)", "latin": "Lamina multiformis", "info": "Vielgestaltige Zellen, die Ausgänge zum Thalamus bilden."},
+        {"name": "Marklager", "latin": "Substantia alba", "info": "Weiße Substanz unter der Rinde, die Faserbahnen zwischen Rindenarealen leitet."},
+        {"name": "Gyrus (Windung)", "latin": "Gyrus", "info": "Erhebung der Rinde, die durch die Faltung die Oberfläche stark vergrößert."},
+        {"name": "Sulcus (Furche)", "latin": "Sulcus", "info": "Vertiefung zwischen zwei Windungen."}
+      ],
+      "fact": "Nach Kenhub macht der Neokortex bis zu 90 % der menschlichen Großhirnrinde aus und besteht aus sechs Schichten.",
+      "sources": [
+        "https://www.kenhub.com/de/library/anatomie/neokortex-isokortex",
+        "https://www.kenhub.com/en/library/anatomy/cerebral-cortex",
+        "https://www.ncbi.nlm.nih.gov/books/NBK10870",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC27146",
+        "https://sisu.ut.ee/histology/cerebral-cortex",
+        "https://doctorlib.org/neurology/nervous/15.html"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Neuron (Pyramidenzelle)",
+      "latin": "Neuron, Neurocytus pyramidalis",
+      "size": "Zellkörper (Soma) ca. 150–250 µm² Querschnittsfläche (Brodmann-Areale 17, 20, 21); Dendritenlänge gesamt ca. 14,5 mm (Schicht 2/3, Mensch)",
+      "text": "Pyramidenzellen sind die wichtigsten Ausgangsneurone der Großhirnrinde. Ein Zellkörper trägt einen langen Apikaldendriten und mehrere Basaldendriten, die Signale aufnehmen, während das Axon Signale weiterleitet.",
+      "labels": [
+        {"name": "Zellkörper (Soma)", "latin": "Soma, Perikaryon", "info": "Enthält den Zellkern und die Syntheseapparate der Zelle."},
+        {"name": "Zellkern", "latin": "Nucleus", "info": "Enthält das Erbgut und steuert die Proteinproduktion."},
+        {"name": "Apikaldendrit", "latin": "Dendritus apicalis", "info": "Langer Hauptdendrit, der zur Rindenoberfläche zieht und Eingänge aus oberen Schichten empfängt."},
+        {"name": "Basaldendriten", "latin": "Dendritae basales", "info": "Verzweigte Dendriten an der Unterseite des Zellkörpers, die Eingänge aus der näheren Umgebung aufnehmen."},
+        {"name": "Dornfortsätze (Spines)", "latin": "Spinae dendriticae", "info": "Kleine Ausstülpungen der Dendriten, an denen die meisten erregenden Synapsen sitzen."},
+        {"name": "Axonhügel", "latin": "Axon initial segment", "info": "Ort, an dem das Aktionspotenzial entsteht, bevor es das Axon entlangläuft."},
+        {"name": "Axon", "latin": "Axon, Neurit", "info": "Leitet Aktionspotenziale über lange Strecken zu anderen Neuronen."},
+        {"name": "Axonkollaterale", "latin": "Collateralis axonis", "info": "Seitenzweig des Axons, der Signale an benachbarte Zielregionen verteilt."},
+        {"name": "Synaptische Endigungen", "latin": "Boutons terminaux", "info": "Verdickte Enden des Axons, an denen Neurotransmitter ausgeschüttet werden."}
+      ],
+      "fact": "Die Dendriten einer menschlichen Pyramidenzelle der Schichten 2 und 3 sind im Schnitt etwa dreimal länger als bei Makak oder Maus (ca. 14,5 mm gesamt).",
+      "sources": [
+        "https://academic.oup.com/cercor/article/34/5/bhae180/7671264",
+        "https://academic.oup.com/cercor/article/25/12/4839/311644",
+        "https://www.ncbi.nlm.nih.gov/books/NBK10870",
+        "https://www.kenhub.com/en/library/anatomy/cerebral-cortex"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Synapse",
+      "latin": "Synapsis",
+      "size": "Klassische zentrale Synapse ca. 0,5–2 µm groß; aktive Zone und Postsynaptische Dichte ca. 5–20 µm² Fläche",
+      "text": "Eine Synapse ist die Kontaktstelle, an der ein Neuron Signale an ein anderes Neuron weitergibt. Die Präsynapse gibt Botenstoffe in den Spalt ab, die Postsynapse trägt Rezeptoren, die sie wieder aufnehmen.",
+      "labels": [
+        {"name": "Präsynaptische Endigung (Bouton)", "latin": "Bouton terminal", "info": "Verdicktes Axonende, das die Signalübertragung auslöst."},
+        {"name": "Synaptische Vesikel", "latin": "Vesicula synaptica", "info": "Bläschen, die Neurotransmitter speichern und bei Reizung mit der Membran verschmelzen."},
+        {"name": "Aktive Zone", "latin": "Zona activa", "info": "Präsynaptischer Bereich, an dem Vesikel andocken und Botenstoffe freisetzen."},
+        {"name": "Synaptischer Spalt", "latin": "Fissura synaptica", "info": "Schmaler Zwischenraum, den der Botenstoff überquert."},
+        {"name": "Postsynaptische Membran", "latin": "Membrana postsynaptica", "info": "Membran der Zielzelle, in der die Rezeptoren sitzen."},
+        {"name": "Postsynaptische Dichte", "latin": "Densitas postsynaptica", "info": "Proteinreiche Verdichtung unter der postsynaptischen Membran, die Rezeptoren verankert."},
+        {"name": "Transmitterrezeptoren", "latin": "Receptores", "info": "Proteine, die Botenstoffe binden und die Zielzelle erregen oder hemmen."},
+        {"name": "Mitochondrium", "latin": "Mitochondrium", "info": "Liefert die Energie (ATP) für die Vesikelfreisetzung und Wiederaufnahme."}
+      ],
+      "fact": "Eine klassische Synapse im Gehirn ist meist nur 0,5 bis 2 µm groß und enthält in hippocampalen Pyramidenzellen 100 bis 400 synaptische Vesikel.",
+      "sources": [
+        "https://www.frontiersin.org/journals/synaptic-neuroscience/articles/10.3389/fnsyn.2020.00032/full",
+        "https://www.ncbi.nlm.nih.gov/books/NBK27964",
+        "https://clinicalpub.com/synaptic-transmission-in-the-nervous-system"
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Synaptischer Spalt mit Vesikeln und Rezeptoren",
+      "latin": "Fissura synaptica",
+      "size": "Spaltbreite ca. 13–30 nm (Quellen widersprechen); synaptisches Vesikel ca. 40 nm Durchmesser",
+      "text": "Im synaptischen Spalt überquert der Botenstoff Glutamat wenige Dutzend Nanometer, bevor er an die Rezeptoren der Gegenseite bindet. Die Vesikel verschmelzen bei Kalziumeinstrom mit der präsynaptischen Membran und setzen ihren Inhalt frei.",
+      "labels": [
+        {"name": "Präsynaptische Membran", "latin": "Membrana presynaptica", "info": "Membran des Axonendes, in die Kalziumkanäle eingebaut sind."},
+        {"name": "Synaptische Vesikel", "latin": "Vesiculae synapticae", "info": "Ca. 40 nm große Bläschen, die Neurotransmitter enthalten."},
+        {"name": "Spaltraum", "latin": "Fissura synaptica", "info": "Extrazellulärer Raum, der den Botenstoff zur Gegenseite trägt."},
+        {"name": "Glutamat", "latin": "Glutamas", "info": "Wichtigster erregender Botenstoff im Gehirn."},
+        {"name": "AMPA-Rezeptor", "latin": "Receptor AMPA", "info": "Glutamatrezeptor, der bei Bindung einen schnellen Natriumeinstrom ermöglicht."},
+        {"name": "Glutamat-Transporter", "latin": "Transporter glutamatergicus", "info": "Nimmt überschüssiges Glutamat aus dem Spalt wieder auf."},
+        {"name": "Postsynaptische Membran", "latin": "Membrana postsynaptica", "info": "Membran der Zielzelle mit den dichten Rezeptorfeldern."},
+        {"name": "Kalziumkanäle", "latin": "Canales calcici", "info": "Öffnen sich bei Erregung und lassen Kalzium einströmen, das die Vesikelfreisetzung auslöst."}
+      ],
+      "fact": "Nach Angaben aus einem Übersichtswerk liegen synaptische AMPA-Rezeptoren mit ca. 910 pro µm² etwa 50-mal dichter als extrasynaptische mit ca. 19 pro µm²; die Tierart wird dort nicht genannt.",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK28154",
+        "https://www.ncbi.nlm.nih.gov/books/NBK27964",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8065904",
+        "https://www.pnas.org/doi/10.1073/pnas.0606636104",
+        "https://www.ncbi.nlm.nih.gov/books/NBK2561",
+        "https://clinicalpub.com/synaptic-transmission-in-the-nervous-system"
+      ]
+    }
+  ]
+}

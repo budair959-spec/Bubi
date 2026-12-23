@@ -1,0 +1,2502 @@
+{
+"herzwand": {
+"t": "Herzwand",
+"la": "Paries cordis",
+"g": "linkes Myokard 8–13 mm",
+"x": "Die Herzwand besteht von außen nach innen aus Epikard, Myokard und Endokard. Das Myokard ist die dickste Schicht und besteht überwiegend aus Herzmuskelgewebe. Das Endokard kleidet die Kammern und Klappen mit einem Endothel aus.",
+"f": "Das Endokard der Vorhöfe ist mit 200–500 µm deutlich dicker als das der Kammern.",
+"q": [
+"https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+"https://www.ncbi.nlm.nih.gov/books/NBK545143",
+"https://viamedici.thieme.de/lernmodul/546370/530400/aufbau+der+herzwand",
+"https://flexikon.doccheck.com/de/Endokard"
+],
+"i": {
+"Herzbeutel (äußeres Blatt)": "Faserige äußere Hülle, die das Herz umschließt.",
+"Epikard": "Äußere Schicht, die zugleich das innere Blatt des Herzbeutels bildet.",
+"Fettgewebe unter dem Epikard": "Bindegewebe und Fettgewebe unter der äußeren Herzschicht.",
+"Herzkranzgefäße": "Versorgen das Myokard mit Blut und verlaufen im Epikard.",
+"Myokard": "Dickste Schicht aus Herzmuskelzellen, die die Pumpleistung erbringt.",
+"Subendokard": "Enthält die Purkinje-Fasern des Reizleitungssystems.",
+"Endokard": "Innerste Schicht aus Endothel, die Kammern und Klappen auskleidet."
+}
+},
+"herzgewebe": {
+"t": "Herzmuskelgewebe",
+"la": "Textus muscularis cardiacus",
+"g": "Zellen 80–100 µm lang",
+"x": "Herzmuskelgewebe ist quergestreift, arbeitet aber unwillkürlich und ohne Ermüdung. Die Zellen sind über Glanzstreifen miteinander verbunden und bilden ein verzweigtes Netzwerk. Kardiomyozyten machen mehr als die Hälfte des Herzgewichts aus.",
+"f": "Herzmuskelzellen machen mehr als die Hälfte des Herzgewichts aus.",
+"q": [
+"https://thoracickey.com/mechanisms-of-cardiac-contraction-and-relaxation",
+"https://www.hellenicjcardiol.org/archive/full_text/2012/5/2012_5_367.pdf"
+],
+"i": {
+"Kardiomyozyt": "Einzelne Herzmuskelzelle, der Grundbaustein des Gewebes.",
+"Glanzstreifen": "Verbinden benachbarte Zellen mechanisch und elektrisch.",
+"Zellkern": "Meist ein zentral gelegener Kern pro Zelle.",
+"Kapillare": "Dichtes Kapillarnetz, das das Gewebe mit Sauerstoff versorgt.",
+"Feines Bindegewebe": "Umhüllt die Zellen und trägt die Kapillaren.",
+"Myofibrillen": "Bündel aus Sarkomeren, die die Kontraktionskraft erzeugen."
+}
+},
+"kardiomyozyt": {
+"t": "Kardiomyozyt",
+"la": "Cardiomyocytus",
+"g": "80–100 µm lang, 15 µm breit",
+"x": "Ein Kardiomyozyt ist eine verzweigte Muskelzelle mit meist einem zentralen Zellkern und vielen Mitochondrien. Seine Myofibrillen aus Sarkomeren erzeugen die Kontraktion. T-Tubuli leiten das Erregungssignal ins Zellinnere.",
+"f": "Die Myofibrillen darin sind nur etwa 1 bis 2 µm dick.",
+"q": [
+"https://thoracickey.com/mechanisms-of-cardiac-contraction-and-relaxation",
+"https://thoracickey.com/cardiomyocytes",
+"https://cvphysiology.com/cardiac-function/cf020",
+"https://www.hellenicjcardiol.org/archive/full_text/2012/5/2012_5_367.pdf"
+],
+"i": {
+"Sarkolemm": "Zellmembran, die das Aktionspotential weiterleitet.",
+"Zellkern": "Liegt meist zentral und ist länglich.",
+"Mitochondrien": "Liefern den ATP-Bedarf der ständig arbeitenden Zelle.",
+"T-Tubulus": "Einstülpung der Membran, die die Erregung ins Zellinnere bringt.",
+"Sarkoplasmatisches Retikulum": "Speicher für Calcium, das die Kontraktion auslöst.",
+"Myofibrille": "Bündel aus hintereinandergeschalteten Sarkomeren.",
+"Glanzstreifen": "Verbinden die Zelle mit ihren Nachbarn an den Zellenden.",
+"Sarkomer": "Kleinste Kontraktionseinheit zwischen zwei Z-Scheiben."
+}
+},
+"sarkomer": {
+"t": "Sarkomer",
+"la": "Sarcomerum",
+"g": "ca. 2 µm",
+"x": "Ein Sarkomer liegt zwischen zwei Z-Scheiben und ist die kleinste Einheit, die sich zusammenziehen kann. Dünne Aktinfilamente gleiten an dicken Myosinfilamenten entlang. Titin verankert das Myosin an den Z-Scheiben.",
+"f": "Beim Zusammenziehen werden die Filamente nicht kürzer, sie gleiten nur ineinander.",
+"q": [
+"https://cvphysiology.com/cardiac-function/cf020",
+"https://link.springer.com/article/10.1007/s12551-021-00840-7",
+"https://www.fmed.uniba.sk/uploads/media/Muscle_tissue_Simona_Polakovicova.pdf",
+"https://www.hellenicjcardiol.org/archive/full_text/2012/5/2012_5_367.pdf"
+],
+"i": {
+"Z-Scheibe": "Begrenzt das Sarkomer an beiden Enden und verankert die dünnen Filamente.",
+"Dünnes Filament": "Besteht aus Aktin, Tropomyosin und Troponin.",
+"Dickes Filament": "Besteht aus Myosin und bildet das A-Band.",
+"Titin": "Elastisches Riesenprotein, das das Myosin an der Z-Scheibe befestigt.",
+"M-Linie": "Verbindet die Myosinfilamente in der Mitte des Sarkomers.",
+"H-Zone": "Mitte des A-Bandes, in der nur dicke Filamente liegen.",
+"A-Band": "Gesamter Bereich der dicken Myosinfilamente, der dunkel erscheint.",
+"I-Band": "Enthält nur dünne Aktinfilamente und erscheint hell."
+}
+},
+"aktinmyosin": {
+"t": "Aktin und Myosin",
+"la": "Actinum et myosinum",
+"g": "Aktin 8 nm, Myosin 15 nm dick",
+"x": "Aktin bildet die dünnen Filamente, Myosin die dicken. Myosinköpfe binden an Aktin, spalten ATP und ziehen die Filamente aneinander. Tropomyosin und Troponin regulieren, wann diese Bindung stattfinden kann.",
+"f": "Ein dickes Filament besteht aus rund 300 bis 400 Myosinmolekülen.",
+"q": [
+"https://www.fmed.uniba.sk/uploads/media/Muscle_tissue_Simona_Polakovicova.pdf",
+"https://thoracickey.com/cardiomyocytes",
+"https://www.nature.com/articles/s41586-023-06690-5"
+],
+"i": {
+"F-Aktin": "Doppelstrang, der das dünne Filament bildet.",
+"Tropomyosin": "Liegt im Aktinfaden und blockiert die Bindungsstellen für Myosin.",
+"Troponin T": "Bindet an das Tropomyosin.",
+"Troponin C": "Bindet Calcium und löst die Regulation aus.",
+"Troponin I": "Hemmt die Interaktion zwischen Aktin und Myosin.",
+"Myosinkopf (S1)": "Bindet Aktin und spaltet ATP.",
+"Leichte Myosinketten": "Sitzen an den Köpfen und regulieren die Kraftentwicklung.",
+"Myosinschwanz": "Zwei schwere Ketten, die sich zum Filament verbinden."
+}
+},
+"bronchiole": {
+"t": "Bronchiole und Alveolarsäckchen",
+"la": "Bronchiolus cum sacculis alveolaribus",
+"g": "0,3–0,6 mm",
+"x": "Bronchiolen haben keinen Knorpel und sind von glatter Muskulatur umgeben. Am Ende verzweigen sie sich in respiratorische Bronchiolen, deren Wand bereits Alveolen trägt. Dort beginnt der eigentliche Gasaustausch.",
+"f": "Eine terminale Bronchiole ist der letzte Abschnitt, der Luft nur leitet und keinen Gasaustausch hat.",
+"q": [
+"https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
+"https://histology.oit.duke.edu/NormalBody/Respiratory/Respiratory.html",
+"https://www.ncbi.nlm.nih.gov/books/NBK534789",
+"https://doctorlib.org/anatomy/histology/8.html"
+],
+"i": {
+"Terminale Bronchiole": "Letzter Abschnitt des leitenden Systems ohne Alveolen.",
+"Glatte Muskulatur": "Regelt den Durchmesser der Bronchiole und damit den Luftstrom.",
+"Flimmerepithel": "Zilien befördern Schleim und Staub nach oben.",
+"Clara-Zellen": "Sekretorische Zellen der Bronchiolen, heute Club-Zellen genannt.",
+"Respiratorische Bronchiole": "Übergangszone, deren Wand von Alveolen unterbrochen wird.",
+"Alveolargang": "Verbindet die respiratorischen Bronchiolen mit den Alveolarsäckchen.",
+"Alveolarsäckchen": "Gemeinsame Kammer mehrerer Alveolen.",
+"Alveolen": "Blind endende Ausstülpungen, an denen der Gasaustausch stattfindet."
+}
+},
+"alveole": {
+"t": "Alveole",
+"la": "Alveolus pulmonis",
+"g": "ca. 200 µm",
+"x": "Eine Alveole ist ein dünnwandiges Luftbläschen. Flache Typ-I-Zellen bedecken fast die ganze Oberfläche, Typ-II-Zellen bilden Surfactant. Außen liegt ein dichtes Kapillarnetz.",
+"f": "Beide Lungen zusammen haben etwa 300 bis 480 Millionen Alveolen.",
+"q": [
+"https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
+"https://www.ncbi.nlm.nih.gov/books/NBK534789",
+"https://basicmedicalkey.com/structure-and-function-of-the-respiratory-system",
+"https://assets.ctfassets.net/zlnfaxb2lcqx/2towbQkYHyAhcXRkv4uniQ/c30a77bbd3c2a951a47db0a0b9889e36/9783437423529_Bennighoff_Anatomie_s.pdf"
+],
+"i": {
+"Typ-I-Pneumozyt": "Flache Zelle, die etwa 96–98 % der Alveolenoberfläche bedeckt.",
+"Typ-II-Pneumozyt": "Bildet Surfactant und kann das Epithel regenerieren.",
+"Surfactant-Film": "Senkt die Oberflächenspannung und verhindert das Zusammenfallen der Alveole.",
+"Kapillare": "Dichtes Netz, das die Alveole umgibt.",
+"Interalveolarseptum": "Gemeinsame Wand zwischen benachbarten Alveolen.",
+"Alveolarmakrophage": "Immunzelle, die Staubpartikel und Keime abfängt.",
+"Alveolenpore": "Verbindet benachbarte Alveolen und gleicht den Luftdruck aus.",
+"Elastische Fasern": "Erlauben das Dehnen der Alveolenwand beim Einatmen."
+}
+},
+"schranke": {
+"t": "Blut-Luft-Schranke",
+"la": "Barriera sanguinis-aeris",
+"g": "im Mittel 0,6–2 µm dick",
+"x": "Die Blut-Luft-Schranke ist die Diffusionsstrecke zwischen Alveolenluft und Blut. Sie besteht aus Surfactant-Film, Alveolarepithel, verschmolzener Basallamina und Kapillarendothel. Die dünnen Abschnitte tragen am stärksten zum Gasaustausch bei.",
+"f": "O₂ und CO₂ wandern hier ohne Energieverbrauch, allein durch Diffusion.",
+"q": [
+"https://assets.ctfassets.net/zlnfaxb2lcqx/2towbQkYHyAhcXRkv4uniQ/c30a77bbd3c2a951a47db0a0b9889e36/9783437423529_Bennighoff_Anatomie_s.pdf",
+"https://uomus.edu.iq/img/lectures21/MUCLecture_2024_11015617.pdf",
+"https://histology.leeds.ac.uk/home/respiratory/respiratory",
+"https://doctorlib.org/anatomy/histology/8.html"
+],
+"i": {
+"Alveolarluft": "Luftraum der Alveole, aus dem O₂ diffundiert.",
+"Surfactant-Film": "Flüssigkeitsfilm auf dem Alveolarepithel, der Surfactant enthält.",
+"Typ-I-Zelle": "Dünnes Zytoplasma des Alveolarepithels.",
+"Verschmolzene Basallamina": "Gemeinsame Basalmembran von Alveolarepithel und Kapillarendothel.",
+"Endothelzelle": "Dünnes Kapillarendothel, das in dünnen Abschnitten große Flächen bedeckt.",
+"Kapillarlumen": "Hier fließt das Blut mit den roten Blutkörperchen.",
+"Erythrozyt": "Gibt CO₂ ab und nimmt O₂ aus der Alveolarluft auf."
+}
+},
+"ery": {
+"t": "Erythrozyt",
+"la": "Erythrocytus",
+"g": "ca. 7,5 µm",
+"x": "Erythrozyten sind kernlose Scheiben, die in der Mitte eingedellt sind. Diese Form gibt ihnen viel Oberfläche und macht sie so verformbar, dass sie durch die engsten Kapillaren passen.",
+"f": "Ein Erythrozyt enthält etwa 270 Millionen Hämoglobinmoleküle.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK263",
+"https://bionumbers.hms.harvard.edu/bionumber.aspx?id=105116&s=n&v=4"
+],
+"i": {
+"Zellmembran": "Elastische Hülle, die die Verformung beim Durchströmen der Kapillaren erlaubt.",
+"Bikonkave Form": "Vergrößert die Oberfläche relativ zum Volumen.",
+"Zentralblässe": "Hellerer Bereich in der Mitte, weil das Hämoglobin am Rand liegt.",
+"Randwulst": "Äußerer Rand, der dicker ist als die Mitte der Scheibe.",
+"Hämoglobin": "Füllt den Zellraum und transportiert den Sauerstoff.",
+"Kein Zellkern": "Reife Erythrozyten von Säugetieren besitzen keinen Zellkern."
+}
+},
+"hb": {
+"t": "Hämoglobin",
+"la": "Haemoglobinum",
+"g": "ca. 5 nm",
+"x": "Hämoglobin ist ein Tetramer aus vier Globinketten, von denen jede ein Häm mit einem Eisenatom trägt. Jedes Eisenatom kann ein O₂-Molekül binden. So transportiert ein einzelnes Molekül bis zu vier Sauerstoffmoleküle.",
+"f": "Ein Hämoglobinmolekül trägt bis zu vier Sauerstoffmoleküle.",
+"q": [
+"https://academic.oup.com/bjaed/article/12/5/251/289041",
+"https://www.physioklin.de/physiohaem/haemotherapie/das-molekulargewicht-des-haemoglobins.html",
+"https://www.ncbi.nlm.nih.gov/books/NBK259",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC3055910"
+],
+"i": {
+"Alpha-Globinkette": "Zwei α-Ketten mit je 141 Aminosäuren.",
+"Beta-Globinkette": "Zwei β-Ketten mit je 146 Aminosäuren.",
+"Häm": "Eisen-Porphyrin-Gruppe, an der der Sauerstoff gebunden wird.",
+"Eisenion Fe²⁺": "Zentrales Eisenatom, das ein O₂-Molekül reversibel bindet.",
+"Protoporphyrinring": "Aus vier Pyrrolringen aufgebaut, die das Eisen umgeben.",
+"αβ-Dimer": "Ein α-β-Paar; zwei davon bilden das Tetramer."
+}
+},
+"cortex": {
+"t": "Großhirnrinde",
+"la": "Cortex cerebri, Neokortex (Isokortex)",
+"g": "2–4 mm dick",
+"x": "Die Großhirnrinde ist graue Substanz mit sechs Zellschichten. Die oberen Schichten nehmen vor allem Eingänge auf, die Schichten V und VI schicken Signale aus der Rinde hinaus.",
+"f": "Bis zu 90 % der Großhirnrinde sind sechsschichtiger Neokortex.",
+"q": [
+"https://www.kenhub.com/de/library/anatomie/neokortex-isokortex",
+"https://www.kenhub.com/en/library/anatomy/cerebral-cortex",
+"https://www.ncbi.nlm.nih.gov/books/NBK10870",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC27146"
+],
+"i": {
+"Lamina I (Molekularschicht)": "Enthält vor allem Fortsätze tiefer liegender Neurone und nur wenige Zellkörper.",
+"Lamina II (äußere Körnerschicht)": "Dicht gepackte kleine Pyramiden- und Körnerzellen.",
+"Lamina III (äußere Pyramidenschicht)": "Mittelgroße Pyramidenzellen mit vor allem kortikokortikalen Verbindungen.",
+"Lamina IV (innere Körnerschicht)": "Empfängt Eingänge aus dem Thalamus, besonders in sensorischen Arealen.",
+"Lamina V (innere Pyramidenschicht)": "Große Pyramidenzellen, deren Axone die Rinde verlassen.",
+"Lamina VI (multiforme Schicht)": "Vielgestaltige Zellen, die Ausgänge zum Thalamus bilden.",
+"Marklager": "Weiße Substanz unter der Rinde, die Faserbahnen zwischen Rindenarealen leitet."
+}
+},
+"neuron": {
+"t": "Pyramidenzelle",
+"la": "Neuron, Neurocytus pyramidalis",
+"g": "Dendriten zusammen ca. 14,5 mm",
+"x": "Pyramidenzellen sind die wichtigsten Ausgangsneurone der Großhirnrinde. Ein Zellkörper trägt einen langen Apikaldendriten und mehrere Basaldendriten, die Signale aufnehmen, während das Axon Signale weiterleitet.",
+"f": "Die Dendriten dieser Zellen sind beim Menschen etwa dreimal so lang wie bei Makak oder Maus.",
+"q": [
+"https://academic.oup.com/cercor/article/34/5/bhae180/7671264",
+"https://academic.oup.com/cercor/article/25/12/4839/311644",
+"https://www.ncbi.nlm.nih.gov/books/NBK10870",
+"https://www.kenhub.com/en/library/anatomy/cerebral-cortex"
+],
+"i": {
+"Zellkörper (Soma)": "Enthält den Zellkern und die Syntheseapparate der Zelle.",
+"Zellkern": "Enthält das Erbgut und steuert die Proteinproduktion.",
+"Apikaldendrit": "Langer Hauptdendrit, der zur Rindenoberfläche zieht und Eingänge aus oberen Schichten empfängt.",
+"Basaldendriten": "Verzweigte Dendriten an der Unterseite des Zellkörpers, die Eingänge aus der näheren Umgebung aufnehmen.",
+"Dornfortsätze (Spines)": "Kleine Ausstülpungen der Dendriten, an denen die meisten erregenden Synapsen sitzen.",
+"Axonhügel": "Ort, an dem das Aktionspotenzial entsteht, bevor es das Axon entlangläuft.",
+"Axon": "Leitet Aktionspotenziale über lange Strecken zu anderen Neuronen.",
+"Axonkollaterale": "Seitenzweig des Axons, der Signale an benachbarte Zielregionen verteilt.",
+"Synaptische Endigungen": "Verdickte Enden des Axons, an denen Neurotransmitter ausgeschüttet werden."
+}
+},
+"synapse": {
+"t": "Synapse",
+"la": "Synapsis",
+"g": "0,5–2 µm",
+"x": "Eine Synapse ist die Kontaktstelle, an der ein Neuron Signale an ein anderes Neuron weitergibt. Die Präsynapse gibt Botenstoffe in den Spalt ab, die Postsynapse trägt Rezeptoren, die sie wieder aufnehmen.",
+"f": "Synapsen von Pyramidenzellen im Hippocampus enthalten etwa 100 bis 400 Vesikel.",
+"q": [
+"https://www.frontiersin.org/journals/synaptic-neuroscience/articles/10.3389/fnsyn.2020.00032/full",
+"https://www.ncbi.nlm.nih.gov/books/NBK27964",
+"https://clinicalpub.com/synaptic-transmission-in-the-nervous-system"
+],
+"i": {
+"Präsynaptische Endigung (Bouton)": "Verdicktes Axonende, das die Signalübertragung auslöst.",
+"Mitochondrium": "Liefert die Energie (ATP) für die Vesikelfreisetzung und Wiederaufnahme.",
+"Synaptische Vesikel": "Bläschen, die Neurotransmitter speichern und bei Reizung mit der Membran verschmelzen.",
+"Aktive Zone": "Präsynaptischer Bereich, an dem Vesikel andocken und Botenstoffe freisetzen.",
+"Synaptischer Spalt": "Schmaler Zwischenraum, den der Botenstoff überquert.",
+"Postsynaptische Dichte": "Proteinreiche Verdichtung unter der postsynaptischen Membran, die Rezeptoren verankert.",
+"Postsynaptische Membran": "Membran der Zielzelle, in der die Rezeptoren sitzen.",
+"Transmitterrezeptoren": "Proteine, die Botenstoffe binden und die Zielzelle erregen oder hemmen.",
+"Astrozyt": "Gliazelle, die die Synapse umhüllt und Glutamat aufräumt."
+}
+},
+"spalt": {
+"t": "Synaptischer Spalt",
+"la": "Fissura synaptica",
+"g": "Spalt 13–30 nm",
+"x": "Kalzium strömt ein, das Vesikel verschmilzt mit der Membran und setzt Glutamat frei. Der Botenstoff überquert den Spalt und öffnet die AMPA-Rezeptoren der Zielzelle.",
+"f": "AMPA-Rezeptoren sitzen in der Synapse rund 50-mal dichter als daneben.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK28154",
+"https://www.ncbi.nlm.nih.gov/books/NBK27964",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC8065904",
+"https://www.pnas.org/doi/10.1073/pnas.0606636104"
+],
+"i": {
+"Synaptische Vesikel": "Ca. 40 nm große Bläschen, die Neurotransmitter enthalten.",
+"Präsynaptische Membran": "Membran des Axonendes, in die Kalziumkanäle eingebaut sind.",
+"Kalziumkanäle": "Öffnen sich bei Erregung und lassen Kalzium einströmen, das die Vesikelfreisetzung auslöst.",
+"Glutamat": "Wichtigster erregender Botenstoff im Gehirn.",
+"Spaltraum": "Extrazellulärer Raum, der den Botenstoff zur Gegenseite trägt.",
+"AMPA-Rezeptor": "Glutamatrezeptor, der bei Bindung einen schnellen Natriumeinstrom ermöglicht.",
+"Postsynaptische Membran": "Membran der Zielzelle mit den dichten Rezeptorfeldern.",
+"Glutamat-Transporter": "Nimmt überschüssiges Glutamat aus dem Spalt wieder auf."
+}
+},
+"retina": {
+"t": "Netzhaut",
+"la": "Retina",
+"g": "ca. 0,25 mm dick",
+"x": "Die Netzhaut hat zehn Schichten. Licht muss erst alle inneren Schichten durchqueren, bevor es die Stäbchen und Zapfen erreicht. Oben im Bild liegt der Glaskörper, unten die Aderhaut.",
+"f": "In der Mitte der Fovea ist die Netzhaut nur 0,10 bis 0,20 mm dünn.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK545310",
+"https://www.ncbi.nlm.nih.gov/books/NBK11556",
+"https://usaarl.health.mil/assets/docs/hmds/Section-13-Chapter-6-Anatomy-and-Structure-of-the-Eye.pdf",
+"https://books.rsc.org/books/edited-volume/2302/chapter/8495932/Anatomy-and-Physiology-of-the-Eye"
+],
+"i": {
+"Einfallendes Licht": "Der Pfeil zeigt, aus welcher Richtung das Licht kommt: aus dem Glaskörper, durch alle inneren Schichten.",
+"Innere Grenzmembran": "Innerste Schicht zum Glaskörper, gebildet aus Müller-Zellen-Endfüßchen.",
+"Nervenfaserschicht": "Axone der Ganglienzellen, die zum Sehnerv ziehen.",
+"Ganglienzellschicht": "Zellkörper der Ganglienzellen, die die Signale an das Gehirn weiterleiten.",
+"Innere plexiforme Schicht": "Synapsen zwischen Bipolar-, Amakrin- und Ganglienzellen.",
+"Innere Körnerschicht": "Zellkörper der Bipolar-, Horizontal- und Amakrinzellen.",
+"Äußere plexiforme Schicht": "Synapsen zwischen Photorezeptoren, Bipolar- und Horizontalzellen.",
+"Äußere Körnerschicht": "Zellkörper der Stäbchen und Zapfen.",
+"Äußere Grenzmembran": "Haftverbindungen zwischen Müller-Zellen und den Photorezeptoren.",
+"Photorezeptorschicht": "Außen- und Innensegmente der Stäbchen und Zapfen.",
+"Retinales Pigmentepithel": "Pigmentierte Zellschicht, die Photorezeptoren versorgt und ihre Außensegmente abbaut."
+}
+},
+"photorez": {
+"t": "Stäbchen und Zapfen",
+"la": "Bacilli retinae und Coni retinae",
+"g": "Stäbchen ca. 2 µm dick",
+"x": "Stäbchen und Zapfen sind die Photorezeptoren der Netzhaut. Stäbchen arbeiten bei wenig Licht und liefern Hell-Dunkel-Sehen, Zapfen arbeiten bei hellem Licht und ermöglichen Farb- und Schärfesehen.",
+"f": "Eine menschliche Netzhaut hat etwa 92 Millionen Stäbchen und 4,6 Millionen Zapfen.",
+"q": [
+"https://www.frontiersin.org/journals/cell-and-developmental-biology/articles/10.3389/fcell.2022.878350/full",
+"https://onlinelibrary.wiley.com/doi/10.1002/cne.902920402",
+"https://www.ncbi.nlm.nih.gov/books/NBK554057?report=classic",
+"https://www.mdpi.com/2073-4409/10/12/3269"
+],
+"i": {
+"Stäbchen": "Lang und schmal, ca. 2 µm dick, mit hoher Lichtempfindlichkeit.",
+"Zapfen": "Kürzer und dicker, mit Farbsehpigmenten, für helles Licht.",
+"Außensegment": "Lichtsensitiver Teil mit gestapelten Membranscheibchen, in dem die Lichtwandlung stattfindet.",
+"Membranscheibchen": "Gestapelte Scheiben im Außensegment, die die Sehpigmente tragen.",
+"Verbindungscilium": "Dünne Verbindung zwischen Innen- und Außensegment, über die neue Bausteine transportiert werden.",
+"Innensegment": "Enthält Mitochondrien und Ribosomen und baut die Sehpigmente zusammen.",
+"Zellkörper": "Enthält den Zellkern des Photorezeptors in der äußeren Körnerschicht.",
+"Axon und Synapsenendigung": "Leitet das Signal an Bipolar- und Horizontalzellen weiter."
+}
+},
+"aussensegment": {
+"t": "Außensegment",
+"la": "Segmentum externum",
+"g": "Scheibchen ca. 1,2 µm breit",
+"x": "Das Außensegment ist ein stark modifiziertes Cilium, das aus einem Stapel abgeflachter Membranscheibchen besteht. Die Scheibchen werden am Ansatz neu gebildet und am Ende von den Pigmentepithelzellen abgebaut.",
+"f": "Ein Stäbchen erneuert seine Scheibchen ständig. Die alten Spitzen frisst das Pigmentepithel.",
+"q": [
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC4207101",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC4259819",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC1560097",
+"https://www.ncbi.nlm.nih.gov/books/NBK11522"
+],
+"i": {
+"Pigmentepithel-Fortsätze": "Fortsätze der Pigmentepithelzellen, die abgelöste Scheibchenspitzen aufnehmen.",
+"Plasmamembran": "Umhüllt das Außensegment und enthält einen Teil des Sehpigments.",
+"Membranscheibchen (Disks)": "Gestapelte, flache Membranbläschen, in denen das Rhodopsin sitzt.",
+"Intradiskaler Raum": "Innenraum der Scheibchen, der bei Stäbchen nicht mit dem äußeren Raum verbunden ist.",
+"Rhodopsin-Moleküle": "Sehpigment in der Scheibchenmembran, das Licht absorbiert.",
+"Einschnürung (Incisur)": "Rand-Einkerbung der Scheibchen, die bei Stäbchen auftritt.",
+"Lipiddoppelschicht": "Bildet die Grundstruktur der Scheibchenmembran."
+}
+},
+"rhodopsin": {
+"t": "Rhodopsin",
+"la": "Rhodopsinum",
+"g": "ca. 25.000 Moleküle pro µm²",
+"x": "Rhodopsin ist das Sehpigment der Stäbchen. Es durchspannt die Scheibchenmembran mit sieben Helices. Trifft ein Photon das Retinal in der Mitte, ändert das Protein seine Form und startet das Sehsignal.",
+"f": "Ein Stäbchen kann schon auf ein einzelnes Photon reagieren.",
+"q": [
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC5581674",
+"https://physoc.onlinelibrary.wiley.com/doi/10.1113/JP282058",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC4259819",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC1560097"
+],
+"i": {
+"Opsinprotein": "Proteinteil des Rhodopsins, der die Membran siebenmal durchspannt.",
+"Retinal (Chromophor)": "Vom Vitamin A abgeleiteter Farbstoff, der das Licht einfängt.",
+"Membran-Doppelschicht": "Lipidschicht, in der das Rhodopsin eingebettet ist; ca. 3,7 nm hoch.",
+"Lipide und Cholesterin": "Füllen den übrigen Membranbereich neben dem Rhodopsin.",
+"Photon (Licht)": "Lichtteilchen, das vom Retinal eingefangen wird.",
+"Intradiskale Seite": "Seite zum Innenraum des Scheibchens. Hier hängen Zuckerketten am Protein.",
+"Zytoplasmatische Seite": "Hier aktiviert Rhodopsin nach dem Lichtreiz das G-Protein Transducin."
+}
+},
+"niere": {
+"t": "Niere im Längsschnitt",
+"la": "Ren",
+"g": "10–12 cm lang",
+"x": "Die Niere ist ein bohnenförmiges, retroperitoneales Organ auf Höhe von T12 bis L3. Im Schnitt sieht man die helle Rinde (Cortex), das dunklere Mark (Medulla) mit den Pyramiden und das Nierenbecken. Hier entsteht der Urin aus dem Blut.",
+"f": "Durch die Nieren fließt etwa ein Fünftel bis ein Viertel des Herzzeitvolumens.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK482385/",
+"https://statpearls.com/as/renal/28331/",
+"https://doctorlib.org/nephrology/kidney/3.html",
+"https://openstax.org/books/anatomy-and-physiology/pages/25-3-gross-anatomy-of-the-kidney"
+],
+"i": {
+"Nierenkapsel": "Bindegewebige Hülle, die dem Organ Form und Schutz gibt.",
+"Nierenrinde": "Äußere Schicht mit den Nierenkörperchen und den meisten Tubuli.",
+"Nierenpyramide": "Keilförmige Markabschnitte, deren Spitzen in die Nierenkelche münden.",
+"Nierenmark": "Innere Schicht, in der die Sammelrohre den Urin konzentrieren.",
+"Nierensäule": "Rindengewebe zwischen den Markpyramiden, leitet Gefäße zur Rinde.",
+"Nierenkelche": "Trichterförmige Auffangräume, die die Pyramidenspitzen umfassen.",
+"Nierenbecken": "Sammelraum, in dem der Urin aus den Kelchen zusammenläuft.",
+"Nierenarterie": "Führt etwa ein Fünftel bis ein Viertel des Herzzeitvolumens in die Niere.",
+"Nierenvene": "Leitet das gereinigte Blut zur unteren Hohlvene zurück.",
+"Harnleiter": "Transportiert den Urin vom Nierenbecken zur Harnblase."
+}
+},
+"nephron": {
+"t": "Nephron",
+"la": "Nephron",
+"g": "30–55 mm lang",
+"x": "Das Nephron ist die funktionelle Einheit der Niere und besteht aus Nierenkörperchen und Tubulussystem. Im Glomerulus wird Blut gefiltert, das Filtrat durchläuft dann Tubulus, Henle-Schleife und Sammelrohr. Dabei werden Wasser und Stoffe zurückgewonnen, Abfallstoffe bleiben im Urin.",
+"f": "Mit Sammelrohr ist ein Nephron 45 bis 65 mm lang, aber nur etwa 0,05 mm dick.",
+"q": [
+"https://doctorlib.org/physiology/ganong-review-medical-physiology/44.html",
+"https://www.britannica.com/science/nephron"
+],
+"i": {
+"Glomerulus": "Kapillarknäuel, in dem das Blut unter Druck gefiltert wird.",
+"Bowman-Kapsel": "Doppelwandige Kapsel, die den Glomerulus umschließt und das Filtrat aufnimmt.",
+"Zuführende Arteriole": "Bringt das Blut zum Glomerulus.",
+"Abführende Arteriole": "Führt das Blut vom Glomerulus weg zu den Tubuli-Kapillaren.",
+"Proximaler Tubulus": "Resorbiert den größten Teil von Wasser, Glukose und Salzen zurück ins Blut.",
+"Henle-Schleife": "U-förmige Schleife, die den Gradienten für die Urinkonzentration aufbaut.",
+"Distaler Tubulus": "Feinregulation von Salz- und Säure-Basen-Haushalt.",
+"Macula densa": "Sensorzellen im distalen Tubulus, die den Salzgehalt messen und den Gefäßtonus steuern.",
+"Sammelrohr": "Sammelt die Filtrate mehrerer Nephrone und gibt den Urin ins Nierenbecken ab."
+}
+},
+"glomerulus": {
+"t": "Nierenkörperchen",
+"la": "Corpusculum renale",
+"g": "ca. 200 µm",
+"x": "Im Nierenkörperchen bildet ein Kapillarknäuel eine Schlinge in der doppelwandigen Bowman-Kapsel. Der Blutdruck presst Wasser und kleine Moleküle durch die Gefäßwand in den Kapselraum. Größere Moleküle wie Albumin werden weitgehend zurückgehalten.",
+"f": "Auf jedem Glomerulus sitzen etwa 500 bis 600 Podozyten.",
+"q": [
+"https://clinicalpub.com/glomerular-cell-biology",
+"https://doctorlib.org/physiology/ganong-review-medical-physiology/44.html",
+"https://www.ajkd.org/article/S0272-6386(11)01071-7/fulltext"
+],
+"i": {
+"Zuführende Arteriole": "Bringt das Blut mit hohem Druck in das Knäuel.",
+"Abführende Arteriole": "Führt das Blut aus dem Knäuel ab und erzeugt Gegendruck.",
+"Bowman-Kapsel": "Doppelwandige Kapsel, die das Knäuel umgibt.",
+"Bowman-Raum": "Kapselraum, in dem sich das Primärfiltrat sammelt.",
+"Glomeruläre Kapillaren": "Kapillarknäuel, durch dessen Wand das Filtrat austritt.",
+"Podozyten": "Epithelzellen des inneren Kapselblatts, die die Filtration abdichten.",
+"Mesangialzellen": "Stützzellen zwischen den Kapillaren, die das Knäuel formen.",
+"Fenestriertes Endothel": "Kapillarinnenschicht mit Poren, die den Durchtritt des Filtrats erlauben."
+}
+},
+"podozyt": {
+"t": "Podozyt auf der Kapillare",
+"la": "Podocytus",
+"g": "Schlitze 30–40 nm",
+"x": "Podozyten sind sternförmige Epithelzellen, die die Kapillare von außen umschlingen. Ihre Fußfortsätze (Pedizellen) verzahnen sich und lassen schmale Spalte frei. Diese Spalte werden von einer dünnen Schlitzmembran überbrückt.",
+"f": "Podozyten können sich kaum teilen. Verlorene Zellen werden nur schlecht ersetzt.",
+"q": [
+"https://www.jci.org/articles/view/22562",
+"https://www.ajkd.org/article/S0272-6386(11)01071-7/fulltext",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC3185190",
+"https://ncbi.nlm.nih.gov/books/NBK554544"
+],
+"i": {
+"Podozytenkörper": "Zellkörper, der in den Harnraum ragt und die Fortsätze trägt.",
+"Zellkern": "Enthält das Erbgut der Podozyten.",
+"Primärfortsatz": "Dicker Hauptast, von dem die Fußfortsätze abgehen.",
+"Fußfortsätze": "Verzahnte Zellausläufer, die die Kapillare umschlingen.",
+"Filtrationsschlitz": "Schmaler Spalt zwischen zwei Fußfortsätzen, durch den das Filtrat fließt.",
+"Kapillar-Endothel": "Innere Kapillarschicht mit Poren, auf der die Podozyten liegen.",
+"Aktinzytoskelett": "Stützgerüst im Fußfortsatz, das die Form der Zelle bestimmt."
+}
+},
+"filter": {
+"t": "Filtrationsbarriere",
+"la": "Barrier filtrationis glomerularis",
+"g": "Basalmembran 200–400 nm",
+"x": "Drei Schichten bilden die glomeruläre Filtrationsbarriere: das fenestrierte Endothel, die Basalmembran und die Schlitzmembran der Podozyten. Wasser und kleine Moleküle passieren, Albumin wird durch die kleinen Poren der Schlitzmembran weitgehend zurückgehalten. Eine Störung dieser Barriere führt zu Proteinurie.",
+"f": "Albumin ist fast so groß wie die Poren der Schlitzmembran und bleibt deshalb im Blut.",
+"q": [
+"https://www.ajkd.org/article/S0272-6386(11)01071-7/fulltext",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC525751",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC3185190",
+"https://ncbi.nlm.nih.gov/books/NBK554544"
+],
+"i": {
+"Podozyt-Fußfortsatz": "Zellausläufer, der die Schlitzmembran trägt.",
+"Filtrationsschlitz": "Spalt, durch den das Filtrat den Harnraum erreicht.",
+"Schlitzmembran": "Äußerste Barriere mit Poren von etwa 5–15 nm Größe.",
+"Nephrin": "Hauptprotein der Schlitzmembran, bildet das Porennetz.",
+"Glomeruläre Basalmembran": "Mittlere Schicht aus Kollagen und Proteoglykanen, 200–400 nm dick.",
+"Fenestriertes Endothel": "Erste Schicht mit Poren von etwa 30 nm, die den Durchtritt erlauben.",
+"Fensterpore": "Endothelpore mit minimal etwa 30 nm Durchmesser.",
+"Endothel-Glykokalyx": "Zuckerreiche Schicht auf dem Endothel, die als Vorfilter wirkt.",
+"Albumin": "Häufigstes Bluteiweiß. Es wird vom Filter weitgehend zurückgehalten."
+}
+},
+"laeppchen": {
+"t": "Leberläppchen",
+"la": "Lobulus hepatis",
+"g": "0,7 mm breit, 2 mm lang",
+"x": "Das Leberläppchen ist die klassische Grundeinheit des Lebergewebes: ein sechseckiger Zylinder mit Zentralvene in der Mitte und Portalfeldern an den Ecken. Blut fließt von den Portalfeldern über die Sinusoide zur Zentralvene, die Galle läuft in die Gegenrichtung.",
+"f": "Blut und Galle fließen im Läppchen in entgegengesetzter Richtung.",
+"q": [
+"https://anatomypubs.onlinelibrary.wiley.com/doi/10.1002/ar.24560",
+"https://rexhepatis.org/anatomy/a11-lobule-acinus-sinusoid/",
+"https://aasldpubs.onlinelibrary.wiley.com/doi/full/10.1002/hep.20764",
+"https://peir.path.uab.edu/wiki/Histologic%3AChapter_12"
+],
+"i": {
+"Zentralvene": "Sammelt das Blut aus den Sinusoiden und leitet es ab.",
+"Portalfeld": "Ecke des Läppchens mit Pfortaderast, Leberarterie und Gallengang.",
+"Ast der Pfortader": "Bringt nährstoffreiches Blut aus dem Darm.",
+"Ast der Leberarterie": "Bringt sauerstoffreiches Blut.",
+"Gallengang": "Leitet die Galle aus dem Läppchen ab.",
+"Leberzellbalken": "Einschichtige Hepatozytenplatten, die radial vom Zentrum zum Portalfeld verlaufen.",
+"Sinusoide": "Blutkapillaren zwischen den Leberzellbalken.",
+"Periportale Zone (Zone 1)": "Zone um das Portalfeld, die als Erstes sauerstoff- und nährstoffreiches Blut erhält.",
+"Perizentrale Zone (Zone 3)": "Zone um die Zentralvene mit dem sauerstoffärmsten Blut."
+}
+},
+"sinusoid": {
+"t": "Lebersinusoid",
+"la": "Sinusoides hepatici",
+"g": "Sinusoid 7–10 µm weit",
+"x": "Zwischen den Leberzellplatten verlaufen Sinusoide, weite Kapillaren mit löchrigem Endothel und ohne durchgehende Basalmembran. Kupffer-Zellen fangen hier Bakterien und Zelltrümmer ab.",
+"f": "Kupffer-Zellen stellen 80 bis 90 % der Gewebsmakrophagen des Körpers.",
+"q": [
+"https://anatomypubs.onlinelibrary.wiley.com/doi/full/10.1002/ar.23263",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC7149729",
+"https://www.aasld.org/liver-fellow-network/core-series/pathology-pearls/normal-liver-histology-101",
+"https://rexhepatis.org/anatomy/a11-lobule-acinus-sinusoid/"
+],
+"i": {
+"Hepatozyt": "Leberzelle, die an zwei Seiten Blut aus dem Sinusoid erhält.",
+"Gallenkanälchen": "Feine Rinne zwischen zwei Leberzellen, in der die Galle abfließt.",
+"Sinusoid": "Blutkapillare mit langsamem Fluss, die Blut zur Zentralvene führt.",
+"Kupffer-Zelle": "Ortsansässiger Makrophage im Sinusoid, der Bakterien und Zelltrümmer aufnimmt.",
+"Endothelzelle": "Fenestrierte Innenzelle des Sinusoids.",
+"Fenestrationen": "Siebartige Poren im Endothel, etwa 100 nm im Durchmesser.",
+"Disse-Raum": "Schmaler Raum zwischen Endothel und Hepatozyten, in dem der Stoffaustausch stattfindet.",
+"Ito-Zelle": "Sternzelle im Disse-Raum, die Vitamin A und Fett speichert."
+}
+},
+"hepatozyt": {
+"t": "Leberzelle",
+"la": "Hepatocytus",
+"g": "20–30 µm",
+"x": "Hepatozyten sind polygonale Zellen mit eosinophilem Zytoplasma und meist zentralem, rundem Kern. Sie sind in einschichtigen Platten angeordnet und liegen mit zwei Seiten am Sinusoid. Apikal bilden sie Gallenkanälchen, im Zytoplasma wird Glykogen gespeichert.",
+"f": "Manche Leberzellen haben zwei Zellkerne. Das ist normal.",
+"q": [
+"https://www.aasld.org/liver-fellow-network/core-series/pathology-pearls/normal-liver-histology-101",
+"https://onlinelibrary.wiley.com/doi/full/10.1002/cld.147",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC7149729"
+],
+"i": {
+"Zellkern": "Meist rund und zentral gelegen, mit deutlichem Kernkörperchen.",
+"Nukleolus": "Kernkörperchen, Ort der Ribosomen-Bildung.",
+"Raues Endoplasmatisches Retikulum": "Membransystem mit Ribosomen für Proteinsynthese, u. a. für Plasmaproteine.",
+"Glattes Endoplasmatisches Retikulum": "Membransystem für Entgiftung und Lipidstoffwechsel.",
+"Golgi-Apparat": "Verpackt und sortiert Proteine und Gallenbestandteile.",
+"Mitochondrien": "Liefern Energie (ATP) für die vielen Stoffwechselprozesse der Leberzelle.",
+"Lysosomen": "Abbau von Zellbestandteilen und Fremdstoffen.",
+"Peroxisomen": "Abbau von Fettsäuren und Entgiftung reaktiver Stoffe.",
+"Glykogenspeicher": "Ablagerungen von Glykogen im Zytoplasma.",
+"Gallenkanälchen": "Apikale Rinne zwischen zwei Hepatozyten, in der die Galle abfließt."
+}
+},
+"mito": {
+"t": "Mitochondrium",
+"la": "Mitochondrium",
+"g": "1–2 µm lang",
+"x": "Mitochondrien sind die Kraftwerke der Zelle, in denen die Atmungskette ATP erzeugt. Die innere Membran faltet sich zu Cristae und vergrößert so die Oberfläche. Mitochondrien können sich teilen und verschmelzen.",
+"f": "Bei Fettleber wurden Riesenmitochondrien mit über 13 µm Länge gefunden.",
+"q": [
+"https://nigms.nih.gov/biobeat/2021/03/take-a-tour-of-your-cells-organelles",
+"https://www.ebsco.com/research-starters/science/mitochondria",
+"https://www.nature.com/articles/s41598-021-82884-z",
+"https://www.ncbi.nlm.nih.gov/books/NBK26894"
+],
+"i": {
+"Äußere Membran": "Glatte äußere Hülle, durchlässig für kleine Moleküle.",
+"Intermembranraum": "Schmaler Raum zwischen äußerer und innerer Membran.",
+"Innere Membran": "Trägt die Atmungskette und ist für Ionen kaum durchlässig.",
+"Cristae": "Faltungen der inneren Membran, die die Oberfläche vergrößern.",
+"Matrix": "Innenraum mit Enzymen des Citratzyklus und der Fettsäureoxidation.",
+"Nukleoid": "Bereich mit mitochondrialer DNA.",
+"Mitochondriale Ribosomen": "Bauen einige Proteine der Atmungskette selbst auf.",
+"ATP-Synthase": "Molekularer Motor, der ATP aus ADP und Phosphat bildet."
+}
+},
+"zotten": {
+"t": "Darmzotten",
+"la": "Villi intestinales",
+"g": "0,5–1 mm lang",
+"x": "Zotten sind fingerförmige Ausstülpungen der Schleimhaut, die vom Epithel überzogen sind. In jeder Zotte liegen ein Kapillarnetz und ein zentrales Lymphgefäß (Chylusgefäß). Zwischen den Zotten liegen Krypten, in denen Stammzellen die Epithelzellen erneuern.",
+"f": "Auf jedem Quadratmillimeter Schleimhaut stehen etwa 20 bis 40 Zotten.",
+"q": [
+"https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+"https://histology.leeds.ac.uk/home/digestive/small_intestine",
+"https://flylib.com/books/en/2.953.1.30/1"
+],
+"i": {
+"Zottenepithel": "Einschichtiges Epithel, das die Zotte überzieht.",
+"Zentrales Lymphgefäß": "Blindendender Lymphgang im Zottenkern, nimmt Fette auf.",
+"Kapillarnetz": "Dichtes Netz unter dem Epithel, das Nährstoffe ins Blut aufnimmt.",
+"Lamina propria": "Lockeres Bindegewebe der Zotte mit Immunzellen.",
+"Becherzellen": "Schleim produzierende Zellen zwischen den Enterozyten.",
+"Enterozyten": "Resorbierende Zellen der Zottenoberfläche.",
+"Krypten": "Einstülpungen zwischen den Zotten, Ort der Zellteilung.",
+"Muscularis mucosae": "Glatte Muskelschicht, die die Zottenbewegung ermöglicht."
+}
+},
+"enterozyt": {
+"t": "Darmzelle (Enterozyt)",
+"la": "Enterocytus",
+"g": "20–30 µm hoch",
+"x": "Der Enterozyt ist die häufigste Zelle des Dünndarmepithels, mit 80–95 % der Epithelzellen. Er ist hochprismatisch mit einem basal liegenden Kern. Apikal trägt er den Bürstensaum, basolateral gibt er Nährstoffe an Blut und Lymphe ab.",
+"f": "80 bis 95 % der Dünndarm-Epithelzellen sind Enterozyten.",
+"q": [
+"https://www.sciencedirect.com/topics/agricultural-and-biological-sciences/enterocyte",
+"https://www.ncbi.nlm.nih.gov/books/NBK532263"
+],
+"i": {
+"Glykokalyx": "Zuckerreiche Schicht auf den Mikrovilli mit Verdauungsenzymen.",
+"Bürstensaum": "Dichtes Feld aus Mikrovilli an der Zellspitze, das Enzyme trägt.",
+"Tight Junctions": "Dichte Verbindungen, die den Spalt zwischen den Zellen abdichten.",
+"Desmosomen": "Haftkontakte, die die Zellen mechanisch verbinden.",
+"Mitochondrien": "Liefern die Energie für den aktiven Transport.",
+"Golgi-Apparat": "Verpackt und sortiert Proteine, u. a. Enzyme für den Bürstensaum.",
+"Raues Endoplasmatisches Retikulum": "Synthetisiert Proteine, die in die Membran eingebaut oder ausgeschieden werden.",
+"Zellkern": "Liegt im basalen Teil der Zelle.",
+"Laterale Zellmembran": "Seitliche Membran zur Nachbarzelle, mit Pumpen und Haftkontakten.",
+"Basallamina": "Basale Schicht, auf der das Epithel aufliegt."
+}
+},
+"mikrovilli": {
+"t": "Bürstensaum",
+"la": "Microvilli",
+"g": "1 µm lang, 0,1 µm dick",
+"x": "Mikrovilli sind zylindrische Ausstülpungen der apikalen Zellmembran. Im Lichtmikroskop erscheinen sie als Bürstensaum. Jeder Mikrovillus enthält ein Aktinfilament-Bündel, das im Terminalnetz verankert ist.",
+"f": "Der Bürstensaum vergrößert die Oberfläche der Darmzelle etwa 25-fach.",
+"q": [
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC6040026",
+"https://www.pnas.org/doi/10.1073/pnas.2122249119",
+"https://www.britannica.com/science/microvillus",
+"https://link.springer.com/chapter/10.1007/978-3-211-99390-3_116"
+],
+"i": {
+"Glykokalyx": "Glykoprotein-Schicht auf dem Mikrovillus mit Enzymen.",
+"Mikrovillus": "Zylindrische Membranausstülpung, die die Oberfläche vergrößert.",
+"Aktinfilament-Bündel": "Stützgerüst im Inneren jedes Mikrovillus.",
+"Villin": "Aktinbindendes Protein, das die Bündel bildet.",
+"Fimbrin": "Vernetzt die Aktinfilamente im Mikrovillus.",
+"Myosin I": "Verbindet die Aktinbündel mit der Zellmembran.",
+"Disaccharidasen": "Enzyme in der Membran, die Disaccharide spalten.",
+"Apikale Zellmembran": "Membran mit Transportern, die dem Lumen zugewandt ist.",
+"Terminalnetz": "Aktinreiche Schicht unter dem Bürstensaum, in der die Bündel verankert sind."
+}
+},
+"sglt": {
+"t": "Glukose-Transporter SGLT1",
+"la": "Membrana plasmatica",
+"g": "664 Aminosäuren, 73 kDa",
+"x": "In der apikalen Membran transportiert SGLT1 Natrium und Glukose im Verhältnis 2:1 in die Zelle. Die Antriebskraft liefert der Natriumgradient, den die Na+/K+-ATPase an der Basalseite aufrechterhält. SGLT1 ist ein Monomer mit 14 Transmembranhelices.",
+"f": "Pro Glukosemolekül wandern zwei Natriumionen mit in die Zelle.",
+"q": [
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC5045806",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC4124338",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC9482448",
+"https://journals.physiology.org/doi/full/10.1152/physiol.00021.2017"
+],
+"i": {
+"Extrazellulärraum": "Darmlumen bzw. Außenseite, aus der Glukose und Natrium aufgenommen werden.",
+"Glykosylierungsstelle": "Zuckerbindungsstelle zwischen TM5 und TM6, nicht zwingend für die Funktion.",
+"Natriumion": "Wird mit Glukose zusammen in die Zelle gebracht, angetrieben vom Gradienten.",
+"Glukosemolekül": "Wird mit Natrium in die Zelle transportiert.",
+"SGLT1": "Natrium-Glukose-Cotransporter, der Glukose gegen ein Konzentrationsgefälle aufnimmt.",
+"Glukose-Bindungsstelle": "Bereich um die Aminosäuren 457–460, der die Glukose bindet.",
+"Lipiddoppelschicht": "Membranbasis, in der SGLT1 eingebettet ist.",
+"Transmembranhelices": "14 Alpha-Helices, die die Membran mehrfach durchspannen.",
+"Phosphorylierungsstellen": "Stellen zwischen TM6/7 und TM8/9, die die Aktivität regulieren können."
+}
+},
+"haut": {
+"t": "Haut im Querschnitt",
+"la": "Cutis",
+"g": "2–4 mm dick",
+"x": "Die Haut besteht aus drei Schichten: Epidermis, Dermis und Subkutis. Die Dermis und die Subkutis machen den größten Teil der Dicke aus. In der Dermis liegen Blutgefäße, Nerven und Hautanhangsgebilde.",
+"f": "Die Haut ist 1,5 bis 2 m² groß.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK144027",
+"https://www.ncbi.nlm.nih.gov/books/NBK279255"
+],
+"i": {
+"Hornschicht": "Abgestorbene, verhornte Zellen, die den Wasserverlust begrenzen.",
+"Epidermis (Oberhaut)": "Verhornendes Plattenepithel, das als Schutzbarriere nach außen dient.",
+"Dermis (Lederhaut)": "Bindegewebsschicht mit Gefäßen, Nerven und Drüsen.",
+"Subkutis (Unterhaut)": "Lockeres Bindegewebe mit Fettgewebe, das als Energiespeicher und Polster dient.",
+"Haarfollikel": "Hülle, in der der Haarschaft verankert ist und wächst.",
+"Talgdrüse": "Gibt Talg in den Haarfollikel ab und fettet Haut und Haare.",
+"Schweißdrüse": "Bildet Schweiß zur Wärmeregulation.",
+"Blutgefäße": "Versorgen Epidermis und Dermis und regulieren die Wärmeabgabe.",
+"Meissner-Tastkörperchen": "Rezeptor für leichte Berührung in den Hautpapillen.",
+"Vater-Pacini-Körperchen": "Rezeptor für Vibration, tief in der Unterhaut."
+}
+},
+"epidermis": {
+"t": "Epidermis",
+"la": "Epidermis",
+"g": "50–100 µm",
+"x": "Die Epidermis besteht aus vier bis fünf Zellschichten, die von der Basalschicht bis zur Hornschicht reichen. Die Zellen wandern von unten nach oben und verhornen dabei. Die Epidermis ist gefäßfrei und wird aus der Dermis ernährt.",
+"f": "Etwa 95 % der Epidermiszellen sind Keratinozyten.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK144027",
+"https://onlinelibrary.wiley.com/doi/full/10.1002/9781119709268.rook002",
+"https://elsevier-elibrary.com/contents/fullcontent/71287/epubcontent_v2/OEBPS/B978072953995150029X.htm",
+"https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin"
+],
+"i": {
+"Hornschicht": "Abgestorbene Korneozyten mit Lipiden als Barriere.",
+"Körnerschicht": "Zellen bilden Keratohyalin-Granula und beginnen zu verhornen.",
+"Stachelzellschicht": "Mehrere Zelllagen, die durch Desmosomen miteinander verbunden sind.",
+"Basalschicht": "Einzellage teilungsaktiver Stammzellen, auf der Basalmembran verankert.",
+"Keratinozyten": "Hauptzelltyp, der etwa 95 % der Epidermiszellen ausmacht.",
+"Langerhans-Zellen": "Immunzellen, die Antigene erkennen und präsentieren.",
+"Melanozyten": "Bilden das Pigment Melanin, das vor UV-Strahlung schützt.",
+"Merkel-Zellen": "Mechanorezeptoren, die an der Tastwahrnehmung beteiligt sind.",
+"Basalmembran": "Trennt die Epidermis von der Dermis und verankert die Basalzellen."
+}
+},
+"keratinozyt": {
+"t": "Keratinozyt",
+"la": "Keratinocytus",
+"g": "10–15 µm",
+"x": "Keratinozyten sind die Hauptzellen der Epidermis und bilden das Protein Keratin. Mit zunehmender Reife wandern sie an die Oberfläche und verhornen. Ihre Zell-Zell-Verbindungen sichern den Zusammenhalt der Epidermis.",
+"f": "Vom Teilen in der Basalschicht bis zur Hornschuppe vergehen etwa vier Wochen.",
+"q": [
+"https://onlinelibrary.wiley.com/doi/full/10.1002/9781119709268.rook002",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC390574"
+],
+"i": {
+"Zellmembran": "Begrenzt die Zelle und reguliert den Stoffaustausch.",
+"Desmosomen": "Verbinden benachbarte Zellen fest miteinander.",
+"Keratinfilamente": "Stabilisieren die Zelle mechanisch und machen die Haut widerstandsfähig.",
+"Zellkern": "Enthält die DNA der Zelle.",
+"Keratohyalin-Granula": "Speichern Vorläuferproteine für die Verhornung.",
+"Mitochondrien": "Liefern die Energie (ATP) für die Zellfunktionen.",
+"Golgi-Apparat": "Verpackt und sortiert Proteine und Lipide.",
+"Raues endoplasmatisches Retikulum": "Baut Proteine für Membran und Export."
+}
+},
+"kern": {
+"t": "Zellkern",
+"la": "Nucleus",
+"g": "5–10 µm",
+"x": "Der Zellkern ist meist das größte Organell der Zelle und kann bis zu 10 % des Zellraums einnehmen. Er ist von einer doppelten Membran umgeben, die durch Kernporen Stoffe austauscht. Im Inneren liegt das Chromatin, also die verpackte DNA.",
+"f": "Der Zellkern ist meist das größte Organell der Zelle.",
+"q": [
+"https://www.kenhub.com/en/library/anatomy/cell-nucleus",
+"https://nigms.nih.gov/biobeat/2021/03/take-a-tour-of-your-cells-organelles",
+"https://bionumbers.hms.harvard.edu/bionumber.aspx?id=109953"
+],
+"i": {
+"Kernhülle": "Doppelte Membran, die den Kern vom Zellplasma trennt.",
+"Kernporen": "Kanäle in der Kernhülle für den Transport von RNA und Proteinen.",
+"Nukleolus (Kernkörperchen)": "Hier entstehen die Ribosomen-Untereinheiten.",
+"Heterochromatin": "Dicht gepacktes, meist inaktives Chromatin am Kernrand.",
+"Euchromatin": "Locker gepacktes, aktives Chromatin.",
+"Kernplasma": "Gelartige Grundsubstanz im Zellkern.",
+"Raues endoplasmatisches Retikulum": "Membransystem, das an die Kernhülle anschließt und Proteine herstellt."
+}
+},
+"chromatin": {
+"t": "Chromatin und Nukleosomen",
+"la": "Chromatinum, Nucleosoma",
+"g": "Nukleosom ca. 11 nm",
+"x": "Chromatin ist die verpackte DNA im Zellkern. Die Grundeinheit ist das Nukleosom: Etwa 146–147 Basenpaare DNA sind um einen Kern aus acht Histonen gewickelt. Zwischen den Nukleosomen liegt Linker-DNA.",
+"f": "Um jedes Nukleosom sind 146 bis 147 Basenpaare DNA gewickelt, das sind etwa 1,7 Windungen.",
+"q": [
+"https://arxiv.org/pdf/1102.0761",
+"https://rotel.pressbooks.pub/genetics/chapter/geometry-of-the-double-helix/"
+],
+"i": {
+"Histon H2A": "Kernhiston, Teil des Oktamers.",
+"Histon H2B": "Kernhiston, Teil des Oktamers.",
+"Histon H3": "Kernhiston, Teil des Oktamers; trägt Modifikationen zur Genregulation.",
+"Histon H4": "Kernhiston, Teil des Oktamers.",
+"DNA-Doppelhelix (umwickelt)": "Um das Histon-Oktamer gewickelte DNA mit 146–147 Basenpaaren.",
+"Histon H1 (Linkerhiston)": "Bindet die Linker-DNA und stabilisiert die höhere Verpackung.",
+"Linker-DNA": "Verbindungsstück der DNA zwischen zwei Nukleosomen.",
+"Histon-Oktamer (Kern)": "Acht Histonproteine, um die die DNA gewickelt ist."
+}
+},
+"dna": {
+"t": "DNA-Doppelhelix",
+"la": "Acidum desoxyribonucleicum",
+"g": "2 nm dick",
+"x": "Die DNA besteht aus zwei Strängen, die sich schraubenförmig umeinander winden. Die beiden Stränge werden durch Basenpaare aus Adenin, Thymin, Guanin und Cytosin zusammengehalten. Das Zucker-Phosphat-Rückgrat bildet die Außenseite der Helix.",
+"f": "Zwischen zwei Basenpaaren liegen 0,34 nm.",
+"q": [
+"https://rotel.pressbooks.pub/genetics/chapter/geometry-of-the-double-helix/",
+"https://arxiv.org/pdf/1102.0761"
+],
+"i": {
+"Zucker-Phosphat-Rückgrat": "Außenseite der Helix aus Desoxyribose und Phosphatgruppen.",
+"Phosphatgruppe": "Verbindet die Zuckereinheiten zu einem Strang.",
+"Desoxyribose": "Zuckerbaustein des Rückgrats.",
+"Adenin (A)": "Purinbase, paart sich mit Thymin.",
+"Thymin (T)": "Pyrimidinbase, paart sich mit Adenin.",
+"Guanin (G)": "Purinbase, paart sich mit Cytosin.",
+"Cytosin (C)": "Pyrimidinbase, paart sich mit Guanin.",
+"Große und kleine Furche": "Spalten an der Helixoberfläche, an denen Proteine binden.",
+"Wasserstoffbrücken": "Halten die Basenpaare zusammen."
+}
+},
+"knochenschnitt": {
+"t": "Kompakta und Spongiosa",
+"la": "Substantia compacta, Substantia spongiosa",
+"g": "Trabekel 100–200 µm",
+"x": "Ein Knochen besteht außen aus fester Kompakta und innen aus der schwammartigen Spongiosa. Die Spongiosa bildet ein Netz aus feinen Knochenbalken, die Trabekel. Zwischen den Trabekeln liegt das Knochenmark.",
+"f": "Die Trabekel richten sich nach der Belastung aus und werden ständig umgebaut.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK279149",
+"https://musculoskeletalkey.com/skeletal-biology",
+"https://emedicine.medscape.com/article/1269334-workup"
+],
+"i": {
+"Periost (Knochenhaut)": "Bindegewebshülle außen, die den Knochen ernährt und für Wachstum sorgt.",
+"Kompakta (Knochenrinde)": "Dichte äußere Knochenschicht, die der Biegung und Torsion standhält.",
+"Osteon (Havers-System)": "Funktionelle Einheit der Kompakta um einen Havers-Kanal.",
+"Volkmann-Kanal": "Quer verlaufender Kanal, der Havers-Kanäle verbindet und Gefäße führt.",
+"Endost": "Gefäßreiche Zellschicht, die Markhöhle und Spongiosa auskleidet.",
+"Spongiosa": "Schwammartiges Innere, das Gewicht leicht und trotzdem stabil macht.",
+"Trabekel": "Feine Knochenbalken der Spongiosa, die entlang der Belastungslinien ausgerichtet sind.",
+"Markhöhle": "Hohlraum im Schaft, der das Knochenmark enthält."
+}
+},
+"osteon": {
+"t": "Osteon",
+"la": "Systema osteonale (Havers-System)",
+"g": "84–300 µm",
+"x": "Das Osteon ist die funktionelle Einheit der Kompakta. Um einen zentralen Havers-Kanal liegen konzentrische Lamellen aus Knochenmatrix. In den Lamellen sitzen die Osteozyten in kleinen Hohlräumen.",
+"f": "Die Lamellen eines Osteons sind je nach Quelle 2 bis 20 µm dick.",
+"q": [
+"https://imrpress.com/imr/journal/FBL/article/494378/1752774032058.pdf",
+"https://link.springer.com/chapter/10.1007/978-3-642-70420-8_107",
+"https://aqb.jp/english/file/TheBasicsPart2-1.pdf"
+],
+"i": {
+"Havers-Kanal": "Zentraler Kanal mit Blutgefäßen und Nerven.",
+"Blutgefäße im Havers-Kanal": "Versorgen die Osteozyten über die Kanälchen.",
+"Konzentrische Lamellen": "Ringförmige Knochenschichten um den Kanal, deren Kollagenfasern wechselnd verlaufen.",
+"Osteozyten in Lakunen": "Knochenzellen in kleinen Hohlräumen zwischen den Lamellen.",
+"Kanälchen": "Feine Kanäle, über die Osteozyten Nährstoffe und Signale austauschen.",
+"Zementlinie": "Grenze, die das Osteon nach außen begrenzt.",
+"Interstitielle Lamellen": "Reste älterer Osteone zwischen den neuen Osteonen."
+}
+},
+"osteozyt": {
+"t": "Osteozyt",
+"la": "Osteocytus in lacuna",
+"g": "ca. 15 µm",
+"x": "Osteozyten sind die häufigsten Knochenzellen. Jede liegt in einer Lakune und ist über Fortsätze mit den Nachbarzellen verbunden. Diese Fortsätze laufen durch die Kanälchen und halten den Knochen am Leben.",
+"f": "Jeder Osteozyt hat etwa 40 bis 60 Fortsätze.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK558990?report=reader",
+"https://www.sciencedirect.com/science/article/pii/S2352187217300116"
+],
+"i": {
+"Osteozyt (Zellkörper)": "Knochenzelle, die in der Lakune eingeschlossen ist.",
+"Zellkern": "Enthält die DNA der Osteozyte.",
+"Lakune (Knochenhöhle)": "Hohlraum in der Knochenmatrix, der die Zelle umgibt.",
+"Zytoplasmafortsätze": "Dünne Fortsätze, die zu Nachbarzellen reichen.",
+"Kanälchen": "Feiner Kanal, der die Lakunen miteinander verbindet.",
+"Knochenmatrix (Lamelle)": "Mineralisierte Grundsubstanz, die die Zelle umgibt.",
+"Mitochondrium": "Liefert Energie (ATP) für die Zelle."
+}
+},
+"kollagen": {
+"t": "Kollagen und Knochenmineral",
+"la": "Fibrilla collagenosa, Hydroxylapatitum",
+"g": "Fibrille ca. 100 nm",
+"x": "Kollagenfibrillen sind die Zugfestigkeit des Knochens. In sie werden Hydroxylapatit-Kristalle eingelagert, die dem Knochen Druckfestigkeit verleihen. Die Kristalle liegen in der Fibrille in regelmäßigen Abständen.",
+"f": "Die Kristalle im Knochen sind nur 2 bis 4 nm dick.",
+"q": [
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC3781166"
+],
+"i": {
+"Kollagenfibrille": "Bündel aus Tropokollagen-Molekülen mit hoher Zugfestigkeit.",
+"Tropokollagen-Molekül": "Dreifachhelix aus Kollagenketten, Baustein der Fibrille.",
+"Hydroxylapatit-Kristall": "Mineralkristall, der dem Knochen Druckfestigkeit verleiht.",
+"Lochzone (Gap-Zone)": "Bereich der Fibrille, in dem sich die Kristalle bevorzugt ablagern.",
+"Überlappungszone": "Bereich, in dem benachbarte Tropokollagen-Moleküle überlappen.",
+"Nicht-kollagene Proteine": "Steuern Mineralisierung und Zusammenhalt der Matrix.",
+"Wasser": "Gebunden an Kollagen und Mineral; beeinflusst die Elastizität."
+}
+},
+"faszikel": {
+"t": "Muskelfaserbündel",
+"la": "Fasciculus musculi",
+"g": "20–80 Fasern pro Bündel",
+"x": "Muskelfasern sind zu Faszikeln gebündelt, die von Bindegewebe umhüllt sind. Ein Faszikel ist eine funktionelle Einheit, die gemeinsam angesteuert wird. Mehrere Faszikel bilden zusammen den Muskel.",
+"f": "Die Fasern eines Bündels können viele Zentimeter lang sein.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK57140",
+"https://www.ncbi.nlm.nih.gov/books/NBK537139",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC13037424"
+],
+"i": {
+"Muskelfaser (Muskelzelle)": "Eine einzige, vielkernige Zelle.",
+"Endomysium": "Feine Bindegewebsschicht um jede einzelne Muskelfaser.",
+"Perimysium": "Bindegewebshülle um jeden Faszikel.",
+"Kapillare zwischen den Fasern": "Bringt Sauerstoff bis an jede Faser.",
+"Zellkern am Faserrand": "Skelettmuskelkerne liegen am Rand der Faser.",
+"Arterie": "Bringt sauerstoffreiches Blut zum Muskel.",
+"Vene": "Führt das Blut zurück.",
+"Nerv": "Leitet die Impulse zu den Muskelfasern."
+}
+},
+"faser": {
+"t": "Muskelfaser",
+"la": "Fibra musculosa",
+"g": "10–100 µm dick",
+"x": "Die Muskelfaser ist eine lange, vielkernige Zelle. Sie ist mit Myofibrillen gefüllt, die die Kontraktion erzeugen. Die Zellmembran heißt Sarkolemm und leitet Aktionspotenziale weiter.",
+"f": "Die Kerne liegen am Rand, weil die Myofibrillen das Innere fast ganz ausfüllen.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK537139",
+"https://www.ncbi.nlm.nih.gov/books/NBK28375",
+"https://openstax.org/books/biology-ap-courses-2e/pages/29-4-muscle-contraction-and-locomotion",
+"https://histology.siu.edu/ssb/muscle.htm"
+],
+"i": {
+"Sarkolemm": "Zellmembran der Muskelfaser, auf der Aktionspotenziale laufen.",
+"Myofibrillen": "Kontraktile Bündel, die die ganze Zelllänge durchziehen.",
+"Zellkern": "Eine Faser hat viele Kerne, alle direkt unter dem Sarkolemm.",
+"Mitochondrien": "Liefern die Energie für die Kontraktion.",
+"Querstreifung": "Entsteht, weil die Sarkomere aller Myofibrillen auf gleicher Höhe liegen.",
+"Satellitenzelle": "Muskelstammzelle für Reparatur und Wachstum.",
+"Motorische Endplatte": "Synapse zwischen Nerv und Muskelfaser. Botenstoff ist Acetylcholin.",
+"Kapillare": "Versorgt die Faser mit Sauerstoff."
+}
+},
+"myofibrille": {
+"t": "Myofibrille",
+"la": "Myofibrilla cum triade",
+"g": "1–2 µm dick",
+"x": "Eine Myofibrille besteht aus hintereinander gereihten Sarkomeren. Die Triade aus einem T-Tubulus und zwei Zisternen des Sarkoplasmatischen Retikulums liegt an der Grenze zwischen A-Band und I-Band. Sie koppelt das elektrische Signal an die Calciumfreisetzung.",
+"f": "In Skelettmuskeln liegen die Triaden an der Grenze zwischen A- und I-Band.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK28375",
+"https://histology.siu.edu/ssb/muscle.htm",
+"https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle"
+],
+"i": {
+"Myofibrille": "Kette aus vielen Sarkomeren hintereinander.",
+"Z-Scheibe": "Grenze zwischen zwei Sarkomeren, an der die dünnen Filamente verankert sind.",
+"A-Band": "Dunkler Bereich, der die dicken Myosinfilamente umfasst.",
+"T-Tubulus": "Einstülpung des Sarkolemms, die die Erregung ins Innere leitet.",
+"Terminale Zisterne": "Kalziumspeicher direkt neben dem T-Tubulus.",
+"Longitudinales Retikulum": "Netz des sarkoplasmatischen Retikulums zwischen den Zisternen.",
+"Triade": "Ein T-Tubulus mit zwei angrenzenden Zisternen des Sarkoplasmatischen Retikulums.",
+"Mitochondrium": "Liefert ATP direkt an die Myofibrillen."
+}
+},
+"arterie": {
+"t": "Arterie im Querschnitt",
+"la": "Arteria",
+"g": "wenige mm weit",
+"x": "Die Wand einer Arterie hat drei Schichten: Intima, Media und Adventitia. Die kräftige Muskelschicht in der Mitte steuert, wie viel Blut hindurchfließt.",
+"f": "Venen haben dieselben drei Schichten, aber eine viel dünnere Muskelschicht und oft Klappen.",
+"q": [
+"https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels"
+],
+"i": {
+"Tunica externa (Adventitia)": "Bindegewebe, das das Gefäß in der Umgebung verankert.",
+"Vasa vasorum": "Kleine Gefäße, die die Wand großer Gefäße selbst versorgen.",
+"Tunica media": "Ringförmige glatte Muskulatur. Sie verengt oder erweitert das Gefäß.",
+"Elastische Membran": "Gewellte elastische Schicht zwischen Intima und Media.",
+"Endothel (Tunica intima)": "Einschichtige, glatte Innenauskleidung.",
+"Gefäßlumen": "Innenraum, durch den das Blut fließt.",
+"Erythrozyten": "Rote Blutkörperchen, die den Sauerstoff tragen."
+}
+},
+"zelle": {
+"t": "Körperzelle (Schema)",
+"la": "Cellula",
+"g": "meist 10–30 µm",
+"x": "Fast jede Zelle des Körpers hat diese Grundausstattung: Zellkern, Mitochondrien, endoplasmatisches Retikulum und Golgi-Apparat. Das Bild ist ein allgemeines Schema und zeigt keine spezielle Zelle dieses Organs.",
+"f": "In fast allen Körperzellen steckt dieselbe DNA. Je nach Zelltyp sind andere Gene aktiv.",
+"q": [
+"https://openstax.org/books/anatomy-and-physiology-2e/pages/3-2-the-cytoplasm-and-cellular-organelles"
+],
+"i": {
+"Zellmembran": "Hülle aus Lipiden und Proteinen, die den Stoffaustausch regelt.",
+"Zellkern": "Enthält die DNA.",
+"Nukleolus": "Hier entstehen die Ribosomen-Untereinheiten.",
+"Raues endoplasmatisches Retikulum": "Baut Proteine für Membran und Export.",
+"Golgi-Apparat": "Sortiert und verpackt Proteine.",
+"Mitochondrien": "Erzeugen ATP.",
+"Lysosomen": "Bauen Zellmüll ab.",
+"Zentriolen": "Organisieren die Teilungsspindel.",
+"Zytoskelett": "Stützgerüst und Transportbahnen.",
+"Ribosomen": "Setzen Proteine zusammen."
+}
+},
+"penis": {
+"t": "Penis im Querschnitt",
+"la": "Penis",
+"g": "Schaft etwa 3 cm dick",
+"x": "Drei Schwellkörper bilden den Schaft: oben zwei nebeneinander (Corpora cavernosa), unten einer rund um die Harnröhre (Corpus spongiosum). Jeder ist von einer festen Bindegewebshülle umgeben, die an den oberen beiden besonders dick ist. Darüber liegen lockeres Bindegewebe und dünne, verschiebliche Haut.",
+"f": "Ein Penisknochen, wie ihn viele Säugetiere haben, fehlt beim Menschen.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK482236/",
+"https://histologyguide.com/slideview/MH-184-penis/19-slide-1.html",
+"https://histology.siu.edu/erg/penis.htm"
+],
+"i": {
+"Haut": "Dünn und gut verschieblich, fast ohne Fettgewebe darunter.",
+"Tunica albuginea": "Feste Hülle aus Kollagen. Sie begrenzt die Ausdehnung und gibt dadurch Steifigkeit.",
+"Schwellkörper (Corpus cavernosum)": "Paariger Schwellkörper mit vielen Bluträumen.",
+"Tiefe Penisarterie": "Liegt in der Mitte jedes Schwellkörpers und versorgt ihn mit Blut.",
+"Trennwand (Septum)": "Trennt die beiden oberen Schwellkörper unvollständig, Blut kann hindurch.",
+"Harnröhrenschwellkörper (Corpus spongiosum)": "Umgibt die Harnröhre und bleibt weicher, damit sie offen bleibt.",
+"Harnröhre": "Leitet Urin und Samenflüssigkeit nach außen.",
+"Tiefe Rückenvene": "Sammelt das Blut aus den Schwellkörpern.",
+"Rückenarterie": "Versorgt Eichel und Haut.",
+"Rückennerv": "Leitet Berührung und andere Empfindungen."
+}
+},
+"schwellkoerper": {
+"t": "Schwellkörpergewebe",
+"la": "Textus cavernosus",
+"g": "Balken etwa 0,1–0,3 mm dick",
+"x": "Das Gewebe ist wie ein Schwamm gebaut: Zwischen Balken aus glatter Muskulatur und Bindegewebe liegen Bluträume, die mit Endothel ausgekleidet sind. Erschlaffen die Muskeln, strömt über die Rankenarterien viel Blut ein, die Räume füllen sich und drücken die abführenden Venen an der Hülle zu.",
+"f": "Signalstoff für das Erschlaffen der Muskeln ist vor allem Stickstoffmonoxid aus Nerven und Endothel.",
+"q": [
+"https://digitalhistology.org/organs-systems/reproductive/male/penis/penis-1/",
+"https://histologyguide.com/slideview/MH-184-penis/19-slide-1.html",
+"https://www.ncbi.nlm.nih.gov/books/NBK482236/"
+],
+"i": {
+"Blutraum (Kaverne)": "Mit Blut gefüllter Hohlraum, weitet sich bei der Erektion.",
+"Endothel": "Dünne Zellschicht, die jeden Blutraum auskleidet.",
+"Glatte Muskulatur im Balken": "Hält die Räume im Ruhezustand eng.",
+"Balken (Trabekel)": "Gerüst aus Muskelzellen, Kollagen und elastischen Fasern.",
+"Rankenarterie": "Gewundene kleine Arterie, die direkt in die Bluträume mündet.",
+"Nervenfaserbündel": "Steuert die glatte Muskulatur.",
+"Rote Blutkörperchen": "Füllen die Räume; das Blut ist hier in ständigem Austausch."
+}
+},
+"hoden": {
+"t": "Hoden im Längsschnitt",
+"la": "Testis",
+"g": "etwa 4–5 cm lang",
+"x": "Eine feste Bindegewebskapsel umgibt den Hoden. Von ihr ziehen dünne Scheidewände nach innen und teilen ihn in viele Läppchen mit stark gewundenen Samenkanälchen. Alle Kanälchen münden in das Hodennetz, von dort gelangen die Spermien in den Nebenhoden.",
+"f": "Hintereinander gelegt wären die Samenkanälchen eines Hodens mehrere Hundert Meter lang.",
+"q": [
+"https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-male-reproductive-system",
+"https://histology.siu.edu/erg/testis.htm",
+"https://histology.oit.duke.edu/NormalBody/MaleRepro/MaleRepro.html"
+],
+"i": {
+"Tunica albuginea": "Weißliche, feste Kapsel aus Kollagen.",
+"Hodenläppchen": "Fach mit meist ein bis vier Samenkanälchen.",
+"Samenkanälchen": "Gewundener Schlauch, in dem Spermien entstehen.",
+"Scheidewand": "Dünne Bindegewebswand zwischen den Läppchen.",
+"Hodennetz (Rete testis)": "Netz aus Spalten, in dem alle Kanälchen zusammenlaufen.",
+"Ausführende Gänge": "Verbinden das Hodennetz mit dem Nebenhoden.",
+"Nebenhoden": "Hier reifen die Spermien und werden gespeichert.",
+"Samenleiter": "Führt die Spermien zur Harnröhre."
+}
+},
+"samenkanal": {
+"t": "Samenkanälchen",
+"la": "Tubulus seminiferus",
+"g": "etwa 0,2 mm Durchmesser",
+"x": "In der Wand entstehen die Spermien von außen nach innen: Außen teilen sich die Stammzellen, weiter innen liegen immer reifere Stufen, ganz innen die fertigen Spermien. Sertoli-Zellen stützen und ernähren sie. Zwischen den Kanälchen liegen die Leydig-Zellen, die Testosteron bilden.",
+"f": "Von der Stammzelle bis zum Spermium dauert es rund zweieinhalb Monate.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK553142/",
+"https://histology.siu.edu/erg/testis.htm",
+"https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-male-reproductive-system"
+],
+"i": {
+"Spermatogonien": "Stammzellen ganz außen auf der Basalmembran.",
+"Sertoli-Zelle": "Reicht vom Rand bis zur Lichtung und bildet die Blut-Hoden-Schranke.",
+"Spermatozyten": "Große Zellen in der Reifeteilung, die das Erbgut halbiert.",
+"Spermatiden": "Runde Zellen mit halbem Chromosomensatz, die sich zu Spermien umformen.",
+"Reife Spermien": "Lösen sich von der Wand und treiben in die Lichtung.",
+"Lichtung": "Hohlraum, in den die Spermien abgegeben werden.",
+"Leydig-Zellen": "Bilden Testosteron und liegen zwischen den Kanälchen.",
+"Muskelartige Hüllzellen": "Bewegen durch leichtes Zusammenziehen den Inhalt weiter.",
+"Blutkapillare": "Versorgt das Gewebe und nimmt Testosteron auf."
+}
+},
+"spermium": {
+"t": "Spermium",
+"la": "Spermatozoon",
+"g": "etwa 55–60 µm lang, Kopf 4–5 µm",
+"x": "Der Kopf enthält das dicht gepackte Erbgut und trägt vorne eine Kappe mit Enzymen. Dahinter folgen Hals und Mittelstück, in dem Mitochondrien in einer Spirale um den Achsenfaden liegen. Sie liefern Energie für den Schwanz, der nur zum Teil im Bild ist.",
+"f": "Im Spermienkopf ist die DNA nicht um Histone, sondern größtenteils um viel kleinere Protamine gewickelt und daher besonders dicht gepackt.",
+"q": [
+"https://link.springer.com/article/10.1007/s10815-016-0652-1",
+"https://onlinelibrary.wiley.com/doi/10.1002/cm.21338",
+"https://www.ncbi.nlm.nih.gov/books/NBK553142/"
+],
+"i": {
+"Akrosom": "Kappe mit Enzymen, die beim Eindringen in die Eizelle helfen.",
+"Zellkern (dicht gepackte DNA)": "Halber Chromosomensatz auf kleinstem Raum.",
+"Zellmembran": "Hülle der Zelle, wichtig für das Erkennen der Eizelle.",
+"Hals mit Zentriol": "Hier setzt der Achsenfaden an.",
+"Mitochondrien-Spirale": "Mitochondrien wickeln sich um den Achsenfaden und liefern Energie.",
+"Achsenfaden (Axonem)": "Bewegliches Gerüst des Schwanzes.",
+"Mittelstück": "Kräftigster Teil des Schwanzes hinter dem Hals."
+}
+},
+"axonem": {
+"t": "Achsenfaden einer Geißel oder Zilie",
+"la": "Axonema",
+"g": "etwa 0,2 µm Durchmesser",
+"x": "Im Querschnitt zeigt sich das 9+2-Muster: neun Doppelröhren außen, zwei einzelne Mikrotubuli in der Mitte. Dynein-Arme laufen unter ATP-Verbrauch an der Nachbarröhre entlang, dadurch biegt sich das ganze Bündel. Gezeigt ist der Grundbau; beim Spermium liegen außen zusätzlich dichte Stützfasern.",
+"f": "Dasselbe Muster treibt Spermien an und lässt die Flimmerhärchen der Atemwege schlagen.",
+"q": [
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC5204319/",
+"https://link.springer.com/article/10.1007/s10815-016-0652-1",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC7017342/"
+],
+"i": {
+"Äußere Doppelröhre": "Vollständiger A-Tubulus mit angelagertem, unvollständigem B-Tubulus.",
+"Zentrales Mikrotubuluspaar": "Zwei einzelne Mikrotubuli in der Achse.",
+"Dynein-Arme": "Motorproteine, die an der nächsten Doppelröhre ziehen.",
+"Radialspeiche": "Verbindet die Doppelröhre mit der Mitte und steuert den Schlag.",
+"Verbindung (Nexin)": "Hält benachbarte Doppelröhren zusammen.",
+"Zellmembran": "Hülle der Geißel oder Zilie."
+}
+},
+"nebenhoden": {
+"t": "Nebenhodengang",
+"la": "Ductus epididymidis",
+"g": "Gang etwa 0,2–0,4 mm weit",
+"x": "Der Nebenhoden besteht aus einem einzigen, sehr stark gewundenen Gang. Im Schnitt ist derselbe Gang deshalb viele Male getroffen. Hohe Zellen mit langen, unbeweglichen Fortsätzen kleiden ihn aus, innen liegen gespeicherte Spermien.",
+"f": "Ausgestreckt ist der Gang etwa 5 bis 6 Meter lang.",
+"q": [
+"https://histology.siu.edu/erg/epidid.htm",
+"https://ntp.niehs.nih.gov/sites/default/files/2025-03/feb2025-usatlas-epididymis-final.pdf",
+"https://histology.oit.duke.edu/NormalBody/MaleRepro/MaleRepro.html"
+],
+"i": {
+"Nebenhodengang": "Immer derselbe Gang, mehrfach angeschnitten.",
+"Hauptzellen": "Hohe Zellen, die Flüssigkeit aufnehmen und Stoffe für die Reifung abgeben.",
+"Stereozilien": "Lange, unbewegliche Fortsätze; keine echten Zilien.",
+"Basalzellen": "Kleine Zellen am Rand, die das Epithel erneuern.",
+"Gespeicherte Spermien": "Dicht gelagert, erst hier werden sie beweglich.",
+"Glatte Muskulatur": "Schiebt den Inhalt langsam weiter.",
+"Bindegewebe": "Füllt den Raum zwischen den Windungen."
+}
+},
+"samenleiter": {
+"t": "Samenleiter im Querschnitt",
+"la": "Ductus deferens",
+"g": "etwa 3 mm Durchmesser",
+"x": "Der Samenleiter hat eine sehr enge Lichtung und eine ungewöhnlich dicke Muskelwand aus drei Lagen: innen längs, in der Mitte ringförmig, außen längs. Ihr kräftiges Zusammenziehen treibt die Spermien vorwärts.",
+"f": "Die Wand ist so fest, dass man den Samenleiter wie eine Schnur tasten kann.",
+"q": [
+"https://histology.siu.edu/erg/vas.htm",
+"https://histology.oit.duke.edu/NormalBody/MaleRepro/MaleRepro.html",
+"https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-male-reproductive-system"
+],
+"i": {
+"Enge Lichtung": "Durch Längsfalten sternförmig.",
+"Mehrreihiges Epithel": "Hohe Zellen mit Stereozilien und kleine Basalzellen.",
+"Innere Längsmuskulatur": "Dünne innere Muskellage.",
+"Ringmuskulatur": "Kräftige mittlere Lage.",
+"Äußere Längsmuskulatur": "Kräftige äußere Lage.",
+"Bindegewebshülle": "Verbindet den Samenleiter mit der Umgebung und führt Gefäße.",
+"Venengeflecht": "Venen des Samenstrangs neben dem Samenleiter."
+}
+},
+"samenblase": {
+"t": "Samenblase",
+"la": "Glandula vesiculosa",
+"g": "etwa 5 cm lang, Wand hier 2–3 mm im Bild",
+"x": "Die Samenblase ist ein gewundener Drüsenschlauch. Ihre Schleimhaut bildet hohe, verzweigte Falten und dadurch viele Kammern. Das Epithel gibt eine dickliche, fruchtzuckerreiche Flüssigkeit ab, die Muskelwand presst sie beim Samenerguss aus.",
+"f": "Der größte Teil der Samenflüssigkeit stammt aus den Samenblasen, nicht aus den Hoden.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK499854/",
+"https://histology.siu.edu/erg/semves.htm",
+"https://histology.oit.duke.edu/NormalBody/MaleRepro/MaleRepro.html"
+],
+"i": {
+"Schleimhautfalte": "Hohe, verzweigte Falten vergrößern die Oberfläche.",
+"Drüsenepithel": "Ein- bis zweireihige Zellen, die das Sekret bilden.",
+"Sekret": "Enthält Fruktose als Energiequelle für die Spermien.",
+"Bindegewebe": "Dünner Kern jeder Falte.",
+"Ringmuskulatur": "Innere Muskellage.",
+"Längsmuskulatur": "Äußere Muskellage."
+}
+},
+"prostata": {
+"t": "Prostata",
+"la": "Prostata",
+"g": "Drüsenschläuche etwa 0,2–0,6 mm weit",
+"x": "Verzweigte Drüsenschläuche liegen in einem festen Gerüst aus Bindegewebe und glatter Muskulatur. Das Epithel ist unregelmäßig gefaltet und bildet ein dünnflüssiges, leicht saures Sekret. Mit dem Alter entstehen in den Schläuchen oft geschichtete Körperchen.",
+"f": "Das Sekret enthält PSA, ein Enzym, das die Samenflüssigkeit nach dem Erguss wieder verflüssigt.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK540987/",
+"https://histology.siu.edu/erg/prostate.htm",
+"https://histology.oit.duke.edu/NormalBody/MaleRepro/MaleRepro.html"
+],
+"i": {
+"Drüsenschlauch": "Weite, gefaltete Drüsenlichtung.",
+"Sekretbildende Zellen": "Hohe Zellen, darunter flache Basalzellen.",
+"Prostatastein (Corpus amylaceum)": "Geschichtetes Körperchen aus eingedicktem Sekret.",
+"Fibromuskuläres Stroma": "Festes Gerüst zwischen den Drüsen.",
+"Glatte Muskulatur": "Presst das Sekret beim Samenerguss aus.",
+"Blutgefäß": "Versorgt das Drüsengewebe."
+}
+},
+"luftroehre": {
+"t": "Wand der Luftröhre",
+"la": "Trachea",
+"g": "Wand etwa 2–3 mm dick",
+"x": "Innen liegt ein Flimmerepithel, darunter Bindegewebe mit Schleimdrüsen. Hufeisenförmige Spangen aus hyalinem Knorpel halten die Luftröhre offen; nach hinten sind sie durch glatte Muskulatur geschlossen.",
+"f": "Die Luftröhre hat etwa 16 bis 20 Knorpelspangen.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK448070/",
+"https://www.ncbi.nlm.nih.gov/books/NBK541061/",
+"https://histologylab.ctl.columbia.edu/lab14"
+],
+"i": {
+"Flimmerepithel": "Mehrreihiges Epithel mit Zilien und Becherzellen.",
+"Lamina propria": "Lockeres Bindegewebe mit vielen elastischen Fasern.",
+"Seromuköse Drüse": "Bildet Schleim und dünnflüssiges Sekret.",
+"Drüsengang": "Leitet das Sekret an die Oberfläche.",
+"Knorpelhaut (Perichondrium)": "Hülle, aus der der Knorpel wächst und ernährt wird.",
+"Hyaliner Knorpel": "Hält die Atemwege offen.",
+"Knorpelzellen": "Liegen einzeln oder in kleinen Gruppen in ihren Höhlen.",
+"Adventitia": "Verbindet die Luftröhre mit der Umgebung."
+}
+},
+"flimmer": {
+"t": "Flimmerepithel",
+"la": "Epithelium pseudostratificatum ciliatum",
+"g": "etwa 50 µm hoch",
+"x": "Alle Zellen stehen auf der Basalmembran, aber nicht alle reichen bis oben. Deshalb liegen die Kerne in verschiedenen Höhen. Becherzellen geben Schleim ab, der Staub und Keime festhält. Die Zilien schieben ihn wie ein Förderband Richtung Rachen.",
+"f": "Eine Flimmerzelle trägt etwa 200 bis 300 Zilien.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK541061/",
+"https://histologylab.ctl.columbia.edu/lab14",
+"https://www.ncbi.nlm.nih.gov/books/NBK448070/"
+],
+"i": {
+"Schleimschicht": "Fängt Staub und Keime ab.",
+"Zilien": "Bewegliche Härchen, die im Takt schlagen.",
+"Basalkörperchen": "Verankerung jeder Zilie in der Zelle.",
+"Flimmerzelle": "Hohe Zelle mit vielen Zilien.",
+"Becherzelle": "Bildet und entleert Schleim.",
+"Zellkern": "Liegt je nach Zelltyp in anderer Höhe.",
+"Basalzelle": "Kleine Vorläuferzelle für Nachschub.",
+"Basalmembran": "Dünne Unterlage des Epithels.",
+"Bindegewebe": "Trägt Blutgefäße und Abwehrzellen."
+}
+},
+"stimmlippe": {
+"t": "Stimmlippe",
+"la": "Plica vocalis",
+"g": "Schleimhaut etwa 1 mm dick",
+"x": "Die Stimmlippe besteht aus Schichten: Plattenepithel, eine lockere, gallertige Lage (Reinke-Raum), das feste Stimmband und darunter der Stimmmuskel. Beim Sprechen schwingt die weiche Deckschicht über dem festeren Untergrund. An den übrigen Teilen des Kehlkopfs liegt meist Flimmerepithel.",
+"f": "Beim Sprechen schwingen die Stimmlippen meist rund 100 bis 250 Mal pro Sekunde.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK535342/"
+],
+"i": {
+"Mehrschichtiges Plattenepithel": "Widerstandsfähige Deckschicht am schwingenden Rand.",
+"Reinke-Raum": "Lockere Lage, auf der die Deckschicht gleitet.",
+"Stimmband (Ligamentum vocale)": "Elastische und kollagene Fasern in Längsrichtung.",
+"Stimmmuskel (Musculus vocalis)": "Quergestreifter Muskel, verändert Spannung und Dicke.",
+"Freier Rand": "Hier berühren sich die beiden Stimmlippen.",
+"Drüsen": "Befeuchten die Stimmlippe; am freien Rand selbst fehlen sie."
+}
+},
+"knorpel": {
+"t": "Hyaliner Knorpel",
+"la": "Cartilago hyalina",
+"g": "Zellhöhlen etwa 20–40 µm",
+"x": "Knorpel besteht fast nur aus fester, wasserreicher Grundsubstanz, in der wenige Zellen in kleinen Höhlen liegen. Er enthält weder Blutgefäße noch Nerven und wird durch Stofftransport aus der Umgebung ernährt. Am Rand liegt meist eine Knorpelhaut, die auf Gelenkflächen fehlt.",
+"f": "Weil Blutgefäße fehlen, heilt verletzter Knorpel nur schlecht.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK557576/",
+"https://openstax.org/books/anatomy-and-physiology-2e/pages/4-3-connective-tissue-supports-and-protects"
+],
+"i": {
+"Knorpelhaut (Perichondrium)": "Bindegewebshülle mit Vorläuferzellen; fehlt am Gelenkknorpel.",
+"Junge Knorpelzellen": "Flache Zellen direkt unter der Knorpelhaut.",
+"Knorpelzelle (Chondrozyt)": "Bildet und erhält die Grundsubstanz.",
+"Isogene Gruppe": "Tochterzellen einer Knorpelzelle, die beieinander geblieben sind.",
+"Knorpelhof": "Dunkler gefärbter Saum um die Zellgruppe.",
+"Knorpelgrundsubstanz": "Kollagen Typ II, Proteoglykane und viel Wasser."
+}
+},
+"chondrozyt": {
+"t": "Knorpelzelle",
+"la": "Chondrocytus",
+"g": "etwa 10–20 µm",
+"x": "Die Knorpelzelle liegt allein in ihrer Höhle und stellt Kollagen Typ II und Aggrekan her. Aggrekan bindet sehr viel Wasser. Dadurch wird der Knorpel druckfest und federt Stöße ab.",
+"f": "Knorpelzellen gewinnen ihre Energie größtenteils ohne Sauerstoff, weil im Knorpel wenig davon ankommt.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK557576/",
+"https://openstax.org/books/anatomy-and-physiology-2e/pages/4-3-connective-tissue-supports-and-protects"
+],
+"i": {
+"Zellkern": "Enthält die Bauanleitung für Kollagen und Aggrekan.",
+"Raues ER": "Baut die Kollagenketten zusammen.",
+"Golgi-Apparat": "Hängt Zuckerketten an die Proteine und verpackt sie.",
+"Mitochondrium": "Wenige, wegen des geringen Sauerstoffangebots.",
+"Fetttröpfchen": "Kleiner Energiespeicher.",
+"Perizelluläre Matrix": "Dünne Schutzzone direkt um die Zelle.",
+"Kollagen Typ II": "Feines Fasernetz, das dem Zug standhält.",
+"Aggrekan (Proteoglykan)": "Flaschenbürstenförmiges Riesenmolekül, das Wasser festhält."
+}
+},
+"speiseroehre": {
+"t": "Wand der Speiseröhre",
+"la": "Oesophagus",
+"g": "Wand etwa 3–4 mm dick",
+"x": "Ein dickes, unverhorntes Plattenepithel schützt vor harten Bissen. Darunter folgen Bindegewebe, eine kräftige Schleimhautmuskulatur, die Submukosa mit Schleimdrüsen und zwei Muskellagen, die die Nahrung nach unten schieben.",
+"f": "Oben besteht die Muskelwand aus quergestreifter, unten aus glatter Muskulatur; im mittleren Teil ist sie gemischt.",
+"q": [
+"https://histology.medicine.umich.edu/resources/oral-cavity-pharynx-esophagus-stomach",
+"http://www.histologyguide.org/about-us/Sorenson-and-Brelje-Chapter-14-Gastrointestinal-Tract-4th-Edition.pdf"
+],
+"i": {
+"Unverhorntes Plattenepithel": "Viele Zelllagen als Schutz gegen Reibung.",
+"Lamina propria": "Lockeres Bindegewebe mit Papillen.",
+"Muscularis mucosae": "Kräftige Längsmuskulatur der Schleimhaut.",
+"Submukosa": "Verschiebeschicht mit Gefäßen und Drüsen.",
+"Schleimdrüse": "Macht die Oberfläche gleitfähig.",
+"Drüsengang": "Leitet den Schleim durch das Epithel.",
+"Ringmuskulatur": "Schnürt hinter dem Bissen ein.",
+"Nervengeflecht": "Steuert die Bewegung der Wand.",
+"Längsmuskulatur": "Verkürzt den Abschnitt vor dem Bissen.",
+"Adventitia": "Bindegewebe, das die Speiseröhre im Brustraum befestigt."
+}
+},
+"plattenepithel": {
+"t": "Unverhorntes Plattenepithel",
+"la": "Epithelium stratificatum squamosum",
+"g": "etwa 0,1–0,5 mm dick",
+"x": "Unten auf der Basalmembran teilen sich kleine, runde Zellen. Auf dem Weg nach oben werden sie größer und flacher, bis sie an der Oberfläche abschilfern. Anders als bei der Haut behalten die oberen Zellen ihren Kern und bleiben feucht.",
+"f": "Es bedeckt Stellen mit viel Reibung: Mund, Rachen, Speiseröhre und den Rand der Stimmlippen.",
+"q": [
+"https://histology.medicine.umich.edu/resources/oral-cavity-pharynx-esophagus-stomach",
+"https://www.ncbi.nlm.nih.gov/books/NBK559063/",
+"http://www.histologyguide.org/about-us/Sorenson-and-Brelje-Chapter-14-Gastrointestinal-Tract-4th-Edition.pdf"
+],
+"i": {
+"Abgeschilferte Zelle": "Verbrauchte Zelle, die mit Speichel oder Nahrung abgeht.",
+"Oberflächenschicht": "Flache Zellen, die noch einen Kern haben.",
+"Mittlere Schicht (Stachelzellen)": "Größere, vieleckige Zellen.",
+"Zellbrücken (Desmosomen)": "Halten die Zellen fest zusammen.",
+"Basalschicht": "Hier teilen sich die Stammzellen.",
+"Basalmembran": "Grenze zum Bindegewebe.",
+"Bindegewebspapille": "Zapfen aus Bindegewebe, verzahnt beide Schichten.",
+"Kapillare": "Versorgt das gefäßlose Epithel von unten."
+}
+},
+"magen": {
+"t": "Magenwand",
+"la": "Gaster",
+"g": "Schleimhaut etwa 1 mm dick",
+"x": "Die Oberfläche ist mit kleinen Grübchen übersät, in die lange Magendrüsen münden. Das Oberflächenepithel bildet einen zähen Schleim, der die Wand vor der Säure schützt. Gezeigt ist die Wand von Magenkörper und Magengrund mit Beleg- und Hauptzellen.",
+"f": "Die Muskelwand des Magens hat zusätzlich zu Ring- und Längsmuskeln eine schräge innere Lage.",
+"q": [
+"https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach",
+"https://histology.medicine.umich.edu/resources/oral-cavity-pharynx-esophagus-stomach",
+"https://histology.siu.edu/erg/stomach.htm"
+],
+"i": {
+"Magengrübchen": "Trichter, in den mehrere Drüsen münden.",
+"Schleimbildendes Oberflächenepithel": "Bildet schützenden Schleim und Bikarbonat.",
+"Magendrüse": "Langer Schlauch, der den Magensaft bildet.",
+"Belegzellen (rosa)": "Bilden Salzsäure und Intrinsic Factor.",
+"Hauptzellen (violett)": "Bilden Pepsinogen, liegen vor allem unten.",
+"Muscularis mucosae": "Dünne Muskellage der Schleimhaut.",
+"Submukosa": "Bindegewebe mit größeren Gefäßen.",
+"Schräge Muskulatur": "Innerste Muskellage, nur im Magen vorhanden.",
+"Ringmuskulatur": "Mittlere, kräftige Muskellage."
+}
+},
+"magendruese": {
+"t": "Magendrüse",
+"la": "Glandula gastrica propria",
+"g": "Belegzellen etwa 20–25 µm",
+"x": "Belegzellen sind groß, rosa gefärbt und voller Mitochondrien; sie pumpen Säure in feine Kanälchen. Hauptzellen sind durch ihr raues ER violett und speichern Pepsinogen in Körnchen. Erst die Säure macht daraus das Enzym Pepsin, das Eiweiß spaltet.",
+"f": "Belegzellen bilden auch den Intrinsic Factor. Ohne ihn kann der Darm Vitamin B12 kaum aufnehmen.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK547758/",
+"https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach",
+"https://histology.medicine.umich.edu/resources/oral-cavity-pharynx-esophagus-stomach"
+],
+"i": {
+"Belegzelle": "Säurebildende Zelle mit Kern in der Mitte.",
+"Sekretkanälchen der Belegzelle": "Verästelter Spalt, in den die Säure gepumpt wird.",
+"Mitochondrien": "Liefern die viele Energie für die Säurepumpen.",
+"Hauptzelle": "Enzymbildende Zelle mit dunkler Basis.",
+"Pepsinogen-Körnchen": "Speicher der Enzymvorstufe.",
+"Drüsenlichtung": "Enger Hohlraum, durch den der Magensaft abfließt.",
+"Blutkapillare": "Bringt Sauerstoff und nimmt Bikarbonat auf."
+}
+},
+"dickdarm": {
+"t": "Dickdarmwand",
+"la": "Colon",
+"g": "Schleimhaut etwa 0,5 mm dick",
+"x": "Im Dickdarm gibt es keine Zotten, sondern nur gerade, dicht stehende Krypten mit vielen Becherzellen. Hier werden vor allem Wasser und Salze aufgenommen. Die äußere Längsmuskulatur ist am Kolon zu drei Bändern zusammengerafft; am Mastdarm bildet sie eine geschlossene Lage.",
+"f": "Die drei Muskelbänder sind kürzer als der Darm und raffen ihn zu den typischen Ausbuchtungen.",
+"q": [
+"https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+"https://histology.siu.edu/erg/colon.htm"
+],
+"i": {
+"Glatte Oberfläche ohne Zotten": "Anders als im Dünndarm ohne Zotten.",
+"Krypte": "Gerader Schlauch, an dessen Grund sich Zellen teilen.",
+"Becherzellen": "Bilden Schleim, der den Stuhl gleiten lässt.",
+"Lymphfollikel": "Ansammlung von Abwehrzellen.",
+"Muscularis mucosae": "Dünne Muskellage der Schleimhaut.",
+"Submukosa": "Bindegewebe mit Gefäßen.",
+"Ringmuskulatur": "Schnürt den Darm ein und mischt den Inhalt.",
+"Nervengeflecht": "Steuert die Bewegung (Plexus myentericus).",
+"Längsmuskelband (Taenia)": "Eines von drei Längsbändern des Kolons."
+}
+},
+"krypte": {
+"t": "Darmkrypten im Querschnitt",
+"la": "Cryptae intestinales",
+"g": "etwa 60–100 µm Durchmesser",
+"x": "Quer geschnitten sehen die Krypten wie kleine Ringe aus. Helle Becherzellen wechseln sich mit schlanken Zellen ab, die Wasser und Salze aufnehmen. Das Bindegewebe dazwischen ist voller Abwehrzellen.",
+"f": "Das Darmepithel erneuert sich etwa alle drei bis fünf Tage.",
+"q": [
+"https://histology.siu.edu/erg/colon.htm",
+"https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines"
+],
+"i": {
+"Lichtung der Krypte": "Hohlraum, der zur Darmoberfläche führt.",
+"Becherzelle mit Schleim": "Der Schleim füllt den oberen Teil der Zelle.",
+"Aufnehmende Zelle (Kolonozyt)": "Nimmt Wasser und Salze auf.",
+"Zellkerne": "Liegen an der Basis der Zellen.",
+"Plasmazelle": "Gibt Antikörper ab, vor allem IgA.",
+"Lymphozyten": "Überwachen die Schleimhaut.",
+"Blutkapillare": "Nimmt das Wasser ins Blut auf.",
+"Lamina propria": "Lockeres Bindegewebe zwischen den Krypten."
+}
+},
+"appendix": {
+"t": "Wurmfortsatz im Querschnitt",
+"la": "Appendix vermiformis",
+"g": "etwa 6–8 mm Durchmesser",
+"x": "Der Wurmfortsatz ist wie der Dickdarm gebaut, hat aber viel mehr Abwehrgewebe. Rund um die enge Lichtung liegen viele Lymphfollikel, oft mit hellem Keimzentrum. Die Muskelwand besteht aus einer Ring- und einer geschlossenen Längslage.",
+"f": "Das viele Abwehrgewebe ist bei Kindern und Jugendlichen am stärksten und bildet sich später zurück.",
+"q": [
+"http://www.histologyguide.org/about-us/Sorenson-and-Brelje-Chapter-14-Gastrointestinal-Tract-4th-Edition.pdf",
+"https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines"
+],
+"i": {
+"Lichtung": "Eng und oft mit Schleim oder Stuhlresten gefüllt.",
+"Krypten": "Schläuche wie im Dickdarm, aber weniger dicht.",
+"Lymphfollikel": "Ansammlung von B-Lymphozyten.",
+"Keimzentrum": "Hier vermehren sich aktivierte B-Zellen.",
+"Submukosa": "Bindegewebe mit Gefäßen und Fett.",
+"Ringmuskulatur": "Kräftige innere Muskellage.",
+"Fettgewebe des Gekröses": "Führt die Blutgefäße heran."
+}
+},
+"gallenblase": {
+"t": "Wand der Gallenblase",
+"la": "Vesica biliaris",
+"g": "Wand etwa 2–3 mm dick",
+"x": "Die Schleimhaut bildet unregelmäßige Falten mit einem einschichtigen, hohen Epithel. Es entzieht der Galle Wasser und dickt sie ein. Eine Submukosa und eine Muscularis mucosae fehlen; unter der Schleimhaut liegt gleich ein Geflecht aus glatter Muskulatur.",
+"f": "Nach einer fetten Mahlzeit gibt das Hormon Cholezystokinin das Signal, die Gallenblase zu entleeren.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK459288/",
+"http://www.histologyguide.org/about-us/Sorenson-and-Brelje-Chapter-14-Gastrointestinal-Tract-4th-Edition.pdf"
+],
+"i": {
+"Galle in der Lichtung": "Gelbgrüne Flüssigkeit, die bei der Fettverdauung hilft.",
+"Schleimhautfalte": "Glättet sich, wenn die Gallenblase gefüllt ist.",
+"Zylinderepithel": "Nimmt Wasser und Salze auf.",
+"Lamina propria": "Lockeres Bindegewebe der Falten.",
+"Rokitansky-Aschoff-Sinus": "Ausstülpung der Schleimhaut in die Muskulatur; häufig, aber nicht bei jedem Menschen.",
+"Glatte Muskulatur": "Presst die Galle in den Gallengang.",
+"Bindegewebe und Gefäße": "Zur Leber hin mit deren Kapsel verwachsen."
+}
+},
+"pankreas": {
+"t": "Bauchspeicheldrüse",
+"la": "Pancreas",
+"g": "Inseln etwa 0,1–0,2 mm",
+"x": "Der größte Teil besteht aus Drüsenbeeren (Azini), die Verdauungsenzyme bilden. Dazwischen liegen helle Zellhaufen, die Langerhans-Inseln. Sie geben Hormone wie Insulin und Glukagon direkt ins Blut ab.",
+"f": "Die Inseln machen nur etwa 1 bis 2 Prozent des Organs aus, sind aber rund eine Million.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK532912/",
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC7565096/",
+"https://histology.siu.edu/erg/glands.htm"
+],
+"i": {
+"Langerhans-Insel": "Rundlicher Haufen hormonbildender Zellen.",
+"Beta-Zellen (Insulin)": "Senken den Blutzucker.",
+"Alpha-Zellen (Glukagon)": "Heben den Blutzucker. Beim Menschen liegen sie zwischen den Beta-Zellen verteilt.",
+"Inselkapillare": "Nimmt die Hormone auf.",
+"Azinus": "Beere aus enzymbildenden Zellen.",
+"Zymogenkörnchen": "Speicher der Enzymvorstufen.",
+"Ausführungsgang": "Leitet den Bauchspeichel Richtung Zwölffingerdarm.",
+"Arteriole": "Bringt das Blut zu Inseln und Drüsen."
+}
+},
+"azinus": {
+"t": "Drüsenbeere der Bauchspeicheldrüse",
+"la": "Acinus pancreaticus",
+"g": "etwa 30–40 µm",
+"x": "Keilförmige Zellen stehen um eine winzige Lichtung. Unten liegen Kern und viel raues ER, oben die Körnchen mit Enzymvorstufen. In der Mitte sieht man oft helle Kerne: Hier beginnt schon der Ausführungsgang.",
+"f": "Die Enzyme werden als unwirksame Vorstufen abgegeben, damit sich die Drüse nicht selbst verdaut.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK532912/",
+"https://www.columbia.edu/itc/hs/medical/sbpm_histology_2009/lab/lab14_pancreas.html",
+"https://vivo.colostate.edu/hbooks/pathphys/digestion/pancreas/histo_exo.html"
+],
+"i": {
+"Azinuszelle": "Bildet Enzyme für Eiweiß, Fett und Stärke.",
+"Zymogenkörnchen": "Wandern zur Lichtung und werden dort entleert.",
+"Zellkern": "Rund, liegt nahe der Zellbasis.",
+"Raues ER": "Stellt große Mengen Enzyme her, färbt die Basis dunkel.",
+"Zentroazinäre Zelle": "Erste Zelle des Gangsystems, mitten im Azinus.",
+"Lichtung": "Sehr enger Hohlraum.",
+"Blutkapillare": "Versorgt die Drüsenzellen."
+}
+},
+"milz": {
+"t": "Milzgewebe",
+"la": "Splen",
+"g": "weiße Pulpa als Punkte unter 1 mm",
+"x": "Die rote Pulpa filtert das Blut und baut alte rote Blutkörperchen ab. Darin liegen helle Inseln aus Lymphozyten, die weiße Pulpa, die das Blut auf Erreger überwacht. Eine Kapsel mit Balken gibt dem weichen Organ Halt.",
+"f": "Das gesamte Blut fließt viele Male am Tag durch die Milz.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK482235/",
+"https://histology.oit.duke.edu/MBS/SysSci/SS-Lymphatic/SS-Lymphatic.html"
+],
+"i": {
+"Kapsel": "Dünne Bindegewebshülle.",
+"Balken (Trabekel)": "Führen größere Gefäße in das Organ.",
+"Weiße Pulpa": "Abwehrgewebe um eine kleine Arterie.",
+"Keimzentrum": "Heller Kern, in dem sich B-Zellen vermehren.",
+"Zentralarterie": "Kleine Arterie, die durch die weiße Pulpa zieht.",
+"Randzone": "Grenze, an der Blut und Abwehrzellen zusammentreffen.",
+"Rote Pulpa": "Blutfilter aus Sinus und Pulpasträngen.",
+"Milzsinus": "Weites Blutgefäß mit durchlässiger Wand."
+}
+},
+"pulpa": {
+"t": "Rote Pulpa der Milz",
+"la": "Pulpa rubra",
+"g": "Sinus etwa 20–40 µm weit",
+"x": "Rote Blutkörperchen müssen sich aus den Pulpasträngen durch enge Spalten in die Sinus zwängen. Junge, biegsame Zellen schaffen das. Alte und starre bleiben hängen und werden von Makrophagen gefressen.",
+"f": "Das Eisen aus abgebauten Blutkörperchen wird gesammelt und für neue wiederverwendet.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK482235/",
+"https://histology.oit.duke.edu/MBS/SysSci/SS-Lymphatic/SS-Lymphatic.html"
+],
+"i": {
+"Milzsinus": "Weiter Blutraum mit Spalten in der Wand.",
+"Sinusendothel (Stabzellen)": "Längliche Zellen, die wie Fassdauben nebeneinander liegen.",
+"Pulpastrang": "Schwammiges Gewebe zwischen den Sinus.",
+"Makrophage": "Fresszelle, die alte Blutzellen abbaut.",
+"Aufgenommener Erythrozyt": "Wird im Inneren der Fresszelle zerlegt.",
+"Rotes Blutkörperchen": "Fließt im Sinus weiter, wenn es biegsam genug ist.",
+"Lymphozyt": "Abwehrzelle auf der Durchreise."
+}
+},
+"harnleiter": {
+"t": "Harnleiter im Querschnitt",
+"la": "Ureter",
+"g": "etwa 3–5 mm Durchmesser",
+"x": "Der leere Harnleiter hat eine sternförmige Lichtung, die sich beim Durchfluss weitet. Innen liegt Übergangsepithel, außen glatte Muskulatur, die den Urin in Wellen zur Blase schiebt. Im unteren Drittel kommt eine dritte, äußere Längslage dazu.",
+"f": "Die Muskellagen sind umgekehrt angeordnet wie im Darm: innen längs, außen ringförmig.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK532980/",
+"https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport"
+],
+"i": {
+"Sternförmige Lichtung": "Faltet sich im leeren Zustand zusammen.",
+"Übergangsepithel": "Dehnbar und dicht gegen Urin.",
+"Lamina propria": "Bindegewebe, das die Falten bildet.",
+"Innere Längsmuskulatur": "Verkürzt den Harnleiter abschnittsweise.",
+"Ringmuskulatur": "Schnürt ihn ein und treibt den Urin weiter.",
+"Adventitia": "Befestigt den Harnleiter in der Umgebung.",
+"Blutgefäße": "Liegen in der Adventitia."
+}
+},
+"harnblase": {
+"t": "Wand der Harnblase",
+"la": "Vesica urinaria",
+"g": "leer etwa 3–5 mm dick, gedehnt dünner",
+"x": "Innen liegt dehnbares Übergangsepithel, darunter Bindegewebe und ein kräftiges Geflecht aus glatter Muskulatur. Beim Füllen glätten sich die Falten und das Epithel wird flacher. Beim Wasserlassen zieht sich die ganze Muskelwand zusammen.",
+"f": "Harndrang spürt man meist ab etwa 150 bis 300 Millilitern.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK540963/",
+"https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport"
+],
+"i": {
+"Urin in der Lichtung": "Wird hier gesammelt, bis die Blase entleert wird.",
+"Übergangsepithel": "Passt sich der Füllung an.",
+"Lamina propria": "Bindegewebe unter dem Epithel.",
+"Blutgefäß": "Versorgt Schleimhaut und Muskel.",
+"Muskelgeflecht (Detrusor)": "Muskelbündel in allen Richtungen.",
+"Adventitia mit Fett": "Polstert die Blase im Becken."
+}
+},
+"urothel": {
+"t": "Übergangsepithel (Urothel)",
+"la": "Urothelium",
+"g": "leer etwa 5–7 Zelllagen",
+"x": "Große Deckzellen schützen das Gewebe vor dem Urin. Ihre Oberfläche ist mit Eiweißplatten, den Uroplakinen, verstärkt. In Bläschen halten sie zusätzliche Membran bereit, die beim Dehnen eingebaut wird. Dann wird das Epithel flacher.",
+"f": "Deckzellen haben oft zwei Zellkerne.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK540963/",
+"https://www.ncbi.nlm.nih.gov/books/NBK532980/"
+],
+"i": {
+"Deckzelle (Schirmzelle)": "Größte Zelle, überdeckt mehrere darunterliegende.",
+"Zwei Zellkerne": "Häufig in Deckzellen.",
+"Uroplakin-Schicht": "Macht die Oberfläche fest und dicht.",
+"Tight Junction": "Schließt den Spalt zwischen den Deckzellen.",
+"Intermediärzellen": "Mittlere, birnenförmige Zellen.",
+"Basalzellen": "Unterste Lage, sorgt für Nachschub.",
+"Lamina propria": "Bindegewebe unter dem Epithel.",
+"Blutkapillare": "Versorgt das Epithel von unten."
+}
+},
+"nebenniere": {
+"t": "Nebenniere",
+"la": "Glandula suprarenalis",
+"g": "Rinde etwa 1–2 mm dick",
+"x": "Die Rinde besteht aus drei Zonen, die verschiedene Hormone bilden: außen Aldosteron, in der Mitte Kortisol, innen männliche Geschlechtshormone. Ganz innen liegt das Mark, das bei Stress Adrenalin und Noradrenalin ausschüttet.",
+"f": "Rinde und Mark haben verschiedene Herkunft: Das Mark stammt wie Nervengewebe aus der Neuralleiste.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK278945/",
+"https://ntp.niehs.nih.gov/sites/default/files/2025-03/mar2025-us_atlas-adrenal-gland-final.pdf",
+"https://histology.oit.duke.edu/NormalBody/Endocrine/Endocrine.html"
+],
+"i": {
+"Kapsel": "Bindegewebshülle des Organs.",
+"Zona glomerulosa": "Zellknäuel, bilden Aldosteron für den Salzhaushalt.",
+"Zona fasciculata": "Gerade Zellsäulen voller Fetttröpfchen, bilden Kortisol.",
+"Zona reticularis": "Netz aus Zellsträngen, bildet Androgene.",
+"Nebennierenmark": "Bildet Adrenalin und Noradrenalin.",
+"Mark-Vene": "Sammelt das Blut mit den Hormonen.",
+"Blutkapillare": "Zieht zwischen den Zellsäulen nach innen."
+}
+},
+"thymus": {
+"t": "Thymus",
+"la": "Thymus",
+"g": "Läppchen etwa 0,5–2 mm",
+"x": "Im Thymus lernen T-Lymphozyten, fremd und eigen zu unterscheiden. Die dunkle Rinde ist dicht mit jungen Zellen gefüllt. Im helleren Mark liegen reifere Zellen und die geschichteten Hassall-Körperchen. Gezeigt ist jugendliches Gewebe.",
+"f": "Nach der Pubertät wird der Thymus nach und nach durch Fettgewebe ersetzt.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK539748/",
+"https://histology.oit.duke.edu/MBS/SysSci/SS-Lymphatic/SS-Lymphatic.html"
+],
+"i": {
+"Kapsel und Septen": "Teilt das Organ in Läppchen.",
+"Rinde (Cortex)": "Dicht gepackte, junge T-Zellen.",
+"Mark (Medulla)": "Hellerer Bereich mit reiferen T-Zellen.",
+"Hassall-Körperchen": "Zwiebelschalenartig geschichtete Epithelzellen, nur im Mark.",
+"Läppchen": "Einheit aus Rinde und Mark.",
+"Fettgewebe": "Nimmt mit dem Alter stark zu.",
+"Blutgefäß": "Verläuft in den Septen."
+}
+},
+"lymphknoten": {
+"t": "Lymphknoten",
+"la": "Nodus lymphoideus",
+"g": "meist unter 1 cm",
+"x": "Lymphe fließt über mehrere Gefäße hinein, sickert durch den Knoten und verlässt ihn an einer Stelle, dem Hilum. Unterwegs prüfen Abwehrzellen sie auf Erreger. Außen liegen Follikel mit B-Zellen, weiter innen die Zone der T-Zellen.",
+"f": "Der Körper hat mehrere Hundert Lymphknoten.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK557717/",
+"https://www.ncbi.nlm.nih.gov/books/NBK559053/"
+],
+"i": {
+"Zuführendes Lymphgefäß": "Bringt Lymphe aus dem Gewebe.",
+"Kapsel": "Bindegewebshülle.",
+"Randsinus": "Hier verteilt sich die Lymphe zuerst.",
+"Lymphfollikel": "Bereich der B-Zellen.",
+"Keimzentrum": "Hier vermehren sich B-Zellen nach Kontakt mit einem Erreger.",
+"Parakortex": "Bereich der T-Zellen.",
+"Mark mit Marksträngen": "Stränge mit Plasmazellen, dazwischen Marksinus.",
+"Abführendes Lymphgefäß": "Führt die gefilterte Lymphe am Hilum ab.",
+"Arterie und Vene": "Treten am Hilum ein und aus."
+}
+},
+"follikel": {
+"t": "Lymphfollikel",
+"la": "Nodulus lymphoideus secundarius",
+"g": "etwa 0,3–0,5 mm",
+"x": "Im Keimzentrum verbessern B-Zellen ihre Antikörper. In der dunklen Zone teilen sie sich schnell, in der hellen Zone werden die am besten passenden ausgewählt. Außen herum liegt ein Mantel aus ruhenden B-Zellen.",
+"f": "Viele B-Zellen bestehen die Auswahl nicht. Fresszellen räumen ihre Reste weg.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK557717/",
+"https://www.ncbi.nlm.nih.gov/books/NBK559053/"
+],
+"i": {
+"Mantelzone (ruhende B-Zellen)": "Kappe aus kleinen, dunklen Zellen.",
+"Keimzentrum, helle Zone": "Hier werden B-Zellen auf ihre Passung geprüft.",
+"Keimzentrum, dunkle Zone": "Hier teilen sich die B-Zellen.",
+"Fresszelle": "Nimmt abgestorbene B-Zellen auf.",
+"Follikulär-dendritische Zelle": "Zeigt den B-Zellen Bruchstücke der Erreger.",
+"T-Zell-Zone": "Nachbarbereich mit T-Zellen.",
+"Hochendotheliale Venole": "Durch ihre Wand wandern Lymphozyten aus dem Blut ein."
+}
+},
+"tonsille": {
+"t": "Gaumenmandel",
+"la": "Tonsilla palatina",
+"g": "Ausschnitt etwa 6 mm breit",
+"x": "Das Plattenepithel der Mundhöhle senkt sich in tiefe Krypten ein. Rundherum liegen Lymphfollikel dicht an dicht. So kommt das Abwehrgewebe früh mit Erregern aus Nahrung und Atemluft in Berührung.",
+"f": "Eine Gaumenmandel hat etwa 15 Krypten, die ihre Oberfläche stark vergrößern.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK538296/",
+"https://histologylab.ctl.columbia.edu/lab08/tonsils",
+"https://histology.siu.edu/erg/oralcav.htm"
+],
+"i": {
+"Unverhorntes Plattenepithel": "Dasselbe Epithel wie im Mund.",
+"Krypte": "Tiefe Einsenkung, in der sich abgeschilferte Zellen sammeln.",
+"Lymphfollikel": "Ansammlung von B-Zellen.",
+"Keimzentrum": "Heller Bereich mit teilenden B-Zellen.",
+"Abwehrgewebe": "Dicht mit Lymphozyten gefüllt.",
+"Bindegewebskapsel": "Trennt die Mandel von der Muskulatur.",
+"Schlundmuskulatur": "Quergestreifte Muskulatur der Rachenwand."
+}
+},
+"speichel": {
+"t": "Speicheldrüse",
+"la": "Glandula salivaria",
+"g": "Endstücke etwa 40 µm",
+"x": "Dunkle, seröse Endstücke geben dünnen, enzymreichen Speichel ab, helle, muköse Endstücke zähen Schleim. Gezeigt ist eine gemischte Drüse wie die Unterkieferdrüse. Die Ohrspeicheldrüse ist fast rein serös, die Unterzungendrüse überwiegend mukös.",
+"f": "Am Tag entstehen etwa 0,5 bis 1,5 Liter Speichel.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK551688/",
+"https://www.ncbi.nlm.nih.gov/books/NBK542251/",
+"https://histology.siu.edu/erg/glands.htm"
+],
+"i": {
+"Seröser Azinus": "Bildet dünnflüssigen Speichel mit Amylase.",
+"Muköses Endstück": "Bildet zähen Schleim.",
+"Myoepithelzelle": "Presst das Endstück aus.",
+"Streifenstück": "Entzieht dem Speichel Kochsalz.",
+"Basale Streifung": "Falten der Zellmembran mit vielen Mitochondrien.",
+"Ausführungsgang": "Leitet den Speichel zur Mundhöhle.",
+"Blutgefäß": "Versorgt das Drüsengewebe."
+}
+},
+"schilddruese": {
+"t": "Schilddrüse",
+"la": "Glandula thyroidea",
+"g": "Follikel meist 0,05–0,5 mm",
+"x": "Die Schilddrüse besteht aus Bläschen, den Follikeln. In ihrem Inneren speichert ein zähes Kolloid das Eiweiß Thyreoglobulin mit den Vorstufen der Hormone. Bei Bedarf holen die Wandzellen es zurück und geben T3 und T4 ins Blut ab.",
+"f": "Als einzige Hormondrüse lagert sie ihren Vorrat außerhalb der Zellen, genug für Wochen.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK551659/",
+"https://histology.oit.duke.edu/NormalBody/Endocrine/Endocrine.html"
+],
+"i": {
+"Follikel": "Bläschen, Grundeinheit der Drüse.",
+"Kolloid (Thyreoglobulin)": "Hormonspeicher.",
+"Follikelepithel": "Flach in Ruhe, hoch bei starker Tätigkeit.",
+"Resorptionsbläschen": "Hier wird Kolloid zurück in die Zelle geholt.",
+"C-Zellen (Calcitonin)": "Bilden Calcitonin und liegen am Follikelrand.",
+"Blutkapillare": "Nimmt die Hormone auf.",
+"Bindegewebe": "Trennt die Follikel."
+}
+},
+"nebenschild": {
+"t": "Nebenschilddrüse",
+"la": "Glandula parathyroidea",
+"g": "Drüse etwa 5 mm, Zellen 5–10 µm",
+"x": "Dicht gepackte kleine Hauptzellen bilden das Parathormon. Es hebt den Kalziumspiegel im Blut. Dazwischen liegen größere, rosafarbene oxyphile Zellen, deren Aufgabe nicht sicher geklärt ist, und beim Erwachsenen Fettzellen.",
+"f": "Die meisten Menschen haben vier Nebenschilddrüsen.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK546596/",
+"https://histology.oit.duke.edu/NormalBody/Endocrine/Endocrine.html"
+],
+"i": {
+"Hauptzellen (Parathormon)": "Reagieren sehr empfindlich auf den Kalziumspiegel.",
+"Oxyphile Zellen": "Größer und voller Mitochondrien; nehmen mit dem Alter zu.",
+"Fettzellen": "Werden mit dem Alter mehr.",
+"Blutkapillare": "Nimmt das Parathormon auf."
+}
+},
+"hypophyse": {
+"t": "Hirnanhangsdrüse",
+"la": "Hypophysis",
+"g": "etwa 1–1,5 cm breit",
+"x": "Der Vorderlappen ist eine echte Drüse, der Hinterlappen ein Teil des Gehirns. Vorne bilden verschieden färbbare Zellen sechs Haupthormone, gesteuert über ein eigenes Gefäßsystem. Hinten werden nur Hormone gespeichert, die im Hypothalamus entstanden sind.",
+"f": "Sie wiegt nur etwa ein halbes Gramm und steuert viele andere Hormondrüsen.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK551529/",
+"https://histology.oit.duke.edu/NormalBody/Endocrine/Endocrine.html"
+],
+"i": {
+"Hypophysenvorderlappen": "Drüsengewebe mit verschiedenen Hormonzellen.",
+"Azidophile Zellen (rosa)": "Bilden Wachstumshormon und Prolaktin.",
+"Basophile Zellen (violett)": "Bilden TSH, ACTH, FSH und LH.",
+"Zwischenlappen": "Beim Menschen nur schmal, oft mit kleinen Zysten.",
+"Hypophysenhinterlappen": "Nervenfasern, die Oxytocin und ADH abgeben.",
+"Hypophysenstiel": "Verbindet die Drüse mit dem Hypothalamus.",
+"Pfortadersystem": "Bringt Steuerhormone direkt zum Vorderlappen.",
+"Knochen (Türkensattel)": "Schützende Mulde im Keilbein."
+}
+},
+"sehne": {
+"t": "Sehne oder Band",
+"la": "Tendo, Ligamentum",
+"g": "Faserbündel etwa 0,15–0,5 mm",
+"x": "Fast alles besteht aus Kollagenfasern, die parallel in Zugrichtung liegen und in Ruhe leicht gewellt sind. Zwischen ihnen reihen sich schmale Zellen. Bänder sind gleich aufgebaut, ihre Fasern liegen nur etwas weniger regelmäßig.",
+"f": "Die leichte Wellung streckt sich zuerst, dadurch federt die Sehne den ersten Zug ab.",
+"q": [
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC4507431/",
+"https://openstax.org/books/anatomy-and-physiology-2e/pages/4-3-connective-tissue-supports-and-protects"
+],
+"i": {
+"Sehnenbündel (Faszikel)": "Von lockerem Bindegewebe umhülltes Bündel.",
+"Kollagenfaser": "Besteht aus vielen Fibrillen.",
+"Sehnenzellen (Tenozyten)": "Flache Zellen in Reihen, erhalten das Kollagen.",
+"Lockeres Bindegewebe (Endotendineum)": "Lässt die Bündel aneinander gleiten.",
+"Blutgefäß": "Nur wenige, daher heilen Sehnen langsam."
+}
+},
+"fibrille": {
+"t": "Kollagenfibrillen",
+"la": "Fibrillae collageni",
+"g": "wenige bis etwa 500 nm dick",
+"x": "Jede Fibrille ist ein Bündel versetzt angeordneter Kollagenmoleküle. Durch den Versatz entsteht im Elektronenmikroskop eine Querstreifung, die sich alle 67 Nanometer wiederholt. Dünne und dicke Fibrillen liegen gemischt nebeneinander.",
+"f": "Kollagen ist das häufigste Eiweiß im menschlichen Körper.",
+"q": [
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC4507431/"
+],
+"i": {
+"Kollagenfibrille": "Zugfestes Seil aus Kollagenmolekülen.",
+"Querstreifung (67 nm)": "Zeigt den regelmäßigen Versatz der Moleküle.",
+"Proteoglykan-Brücken": "Halten Abstand und Zusammenhalt zwischen den Fibrillen.",
+"Dünne Fibrille": "Dünne Fibrillen füllen die Lücken."
+}
+},
+"faszie": {
+"t": "Faszie",
+"la": "Fascia",
+"g": "meist unter 1 bis wenige mm dick",
+"x": "Faszien sind feste Hüllen aus Kollagen. Die Fasern liegen in Lagen mit wechselnder Richtung. Dazwischen sorgt eine dünne, lockere Schicht dafür, dass die Lagen gegeneinander gleiten. Die Hülle überträgt Zug und trennt Muskeln voneinander.",
+"f": "Faszien enthalten viele Nervenendigungen und können selbst schmerzen.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK568725/"
+],
+"i": {
+"Lockeres Bindegewebe": "Gleitschicht mit viel Wasser und Hyaluronsäure.",
+"Kollagenlage, längs getroffen": "Fasern in der Bildebene.",
+"Kollagenlage, quer getroffen": "Fasern, die auf den Betrachter zulaufen.",
+"Fibroblast": "Bildet und erneuert Kollagen.",
+"Gefäß und Nerv": "Ziehen durch die Faszie hindurch.",
+"Skelettmuskel darunter": "Wird von der Faszie umhüllt."
+}
+},
+"bandscheibe": {
+"t": "Bandscheibe",
+"la": "Discus intervertebralis",
+"g": "an der Lende etwa 1 cm hoch",
+"x": "Ein weicher, wasserreicher Gallertkern liegt in einem festen Faserring aus vielen Lagen. In jeder Lage verlaufen die Fasern schräg, in der nächsten entgegengesetzt. So hält die Scheibe Druck und Drehung aus.",
+"f": "Über den Tag verlieren die Bandscheiben Wasser. Abends ist man etwa 1 bis 2 Zentimeter kleiner als morgens.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK470583/"
+],
+"i": {
+"Wirbelkörper": "Knochen mit schwammartigem Inneren.",
+"Knorpelige Endplatte": "Dünne Knorpelschicht, über die die Scheibe ernährt wird.",
+"Faserring (Anulus fibrosus)": "Hält den Kern in der Mitte.",
+"Faserlamellen, gekreuzt": "Etwa 15 bis 25 Lagen mit wechselnder Faserrichtung.",
+"Gallertkern (Nucleus pulposus)": "Verteilt den Druck gleichmäßig.",
+"Innerer Faserring": "Übergang zum Kern mit mehr Knorpelanteil."
+}
+},
+"faserknorpel": {
+"t": "Faserknorpel",
+"la": "Cartilago fibrosa",
+"g": "Zellen etwa 10–15 µm",
+"x": "Faserknorpel ist eine Mischung aus Sehne und Knorpel. Dicke Bündel aus Kollagen Typ I halten Zug aus, dazwischen liegen Knorpelzellen in kurzen Reihen. Man findet ihn in Bandscheiben, Menisken und der Schambeinfuge.",
+"f": "Anders als hyaliner Knorpel hat er keine eigene Knorpelhaut.",
+"q": [
+"https://openstax.org/books/anatomy-and-physiology-2e/pages/4-3-connective-tissue-supports-and-protects",
+"https://www.ncbi.nlm.nih.gov/books/NBK470583/",
+"https://www.ncbi.nlm.nih.gov/books/NBK557576/"
+],
+"i": {
+"Kollagen Typ I, längs": "Zugfeste Bündel in der Bildebene.",
+"Kollagen, schräg getroffen": "Dieselben Fasern, in anderer Richtung geschnitten.",
+"Knorpelzellen in Reihen": "Liegen hintereinander zwischen den Fasern.",
+"Knorpelhof": "Schmaler Saum aus Grundsubstanz um die Zellen.",
+"Grenze zweier Lamellen": "Hier wechselt die Faserrichtung."
+}
+},
+"synovia": {
+"t": "Gelenkinnenhaut",
+"la": "Membrana synovialis",
+"g": "Deckschicht 1–4 Zellen dick",
+"x": "Eine dünne Zellschicht ohne Basalmembran kleidet Gelenke, Schleimbeutel und Sehnenscheiden aus. Sie bildet die Gelenkschmiere und nimmt Abrieb auf. Darunter liegt lockeres, gut durchblutetes Gewebe, außen die feste Kapsel.",
+"f": "Ein gesundes Kniegelenk enthält nur wenige Milliliter Gelenkflüssigkeit.",
+"q": [
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC3263506/"
+],
+"i": {
+"Gelenkflüssigkeit": "Schmiert und ernährt den Knorpel.",
+"Synovialzotte": "Fingerförmige Falte, vergrößert die Oberfläche.",
+"Typ-A-Zelle (Fresszelle)": "Nimmt Abrieb und Zellreste auf.",
+"Typ-B-Zelle (bildet Hyaluronsäure)": "Bildet Hyaluronsäure und Lubricin.",
+"Kapillare": "Liefert die Flüssigkeit aus dem Blut.",
+"Lockere Schicht mit Fettzellen": "Polstert und lässt die Innenhaut gleiten.",
+"Faserige Kapsel": "Gibt dem Gelenk Halt."
+}
+},
+"serosa": {
+"t": "Glatte Hülle (Serosa)",
+"la": "Tunica serosa",
+"g": "Zellen etwa 25 µm breit",
+"x": "Bauchfell, Brustfell und Herzbeutel sind innen mit einer einzigen Lage flacher Mesothelzellen überzogen. Kleine Fortsätze halten einen Flüssigkeitsfilm fest, sodass die Organe reibungsarm aneinander gleiten.",
+"f": "Zwischen den beiden Blättern des Brustfells liegen normalerweise nur wenige Milliliter Flüssigkeit.",
+"q": [
+"https://onlinelibrary.wiley.com/doi/full/10.1046/j.1440-1843.2002.00404.x"
+],
+"i": {
+"Flüssigkeitsfilm": "Lässt die Organe gleiten.",
+"Mesothelzelle": "Flache Zelle, die den Hohlraum auskleidet.",
+"Mikrovilli": "Feine Fortsätze, die den Film festhalten.",
+"Basalmembran": "Unterlage der Mesothelzellen.",
+"Bindegewebe": "Lockere Schicht unter dem Epithel.",
+"Elastische und kollagene Fasern": "Lassen die Hülle mitdehnen.",
+"Blutkapillare": "Bildet zusammen mit dem Mesothel die Flüssigkeit.",
+"Lymphspalt": "Führt überschüssige Flüssigkeit ab."
+}
+},
+"fettgewebe": {
+"t": "Fettgewebe",
+"la": "Textus adiposus",
+"g": "Fettzellen etwa 50–150 µm",
+"x": "Jede Fettzelle ist fast ganz von einem einzigen Fetttropfen ausgefüllt. Kern und Zellplasma sind an den Rand gedrückt. Im üblichen Präparat ist das Fett herausgelöst, deshalb wirken die Zellen leer.",
+"f": "Fettgewebe ist auch eine Hormondrüse: Es bildet zum Beispiel Leptin, das dem Gehirn den Füllstand meldet.",
+"q": [
+"https://histology.leeds.ac.uk/home/tissue_types/connective/connective_adipocyte",
+"https://openstax.org/books/anatomy-and-physiology-2e/pages/4-3-connective-tissue-supports-and-protects"
+],
+"i": {
+"Fettzelle (Adipozyt)": "Speichert Energie und polstert.",
+"Großer Fetttropfen": "Besteht aus Triglyzeriden.",
+"Flacher Zellkern am Rand": "Durch den Tropfen platt gedrückt.",
+"Blutkapillare": "Jede Fettzelle grenzt an mindestens eine Kapillare."
+}
+},
+"dura": {
+"t": "Hirnhäute",
+"la": "Meninges",
+"g": "harte Hirnhaut etwa 0,5–1 mm dick",
+"x": "Unter dem Schädelknochen liegen drei Häute: die feste Dura mater aus zwei Blättern, die zarte Arachnoidea und die Pia mater, die dem Gehirn direkt aufliegt. Zwischen Arachnoidea und Pia fließt der Liquor, der das Gehirn polstert.",
+"f": "Das Gehirn selbst spürt keinen Schmerz, die Dura dagegen schon.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK545301/"
+],
+"i": {
+"Schädelknochen": "Innere Tafel des Schädeldachs.",
+"Äußeres (periostales) Blatt": "Mit dem Knochen verwachsen.",
+"Inneres (meningeales) Blatt": "Liegt dem Gehirn zugewandt.",
+"Hirnhautarterie": "Versorgt Dura und Knochen; verletzt droht eine Blutung.",
+"Grenzzellschicht": "Lockere Zellschicht, die leicht aufreißt.",
+"Spinnwebhaut (Arachnoidea)": "Zarte Haut mit feinen Bälkchen.",
+"Liquorraum": "Gefüllt mit Hirnwasser, enthält die großen Hirngefäße.",
+"Weiche Hirnhaut (Pia mater)": "Folgt jeder Furche des Gehirns.",
+"Großhirnrinde": "Oberste Schicht des Gehirns."
+}
+},
+"zahn": {
+"t": "Zahn im Längsschnitt",
+"la": "Dens",
+"g": "etwa 2 cm lang",
+"x": "Außen schützt der harte Schmelz die Krone, darunter liegt das Zahnbein. Innen sitzt das weiche Zahnmark mit Gefäßen und Nerven. Die Wurzel ist mit Zement überzogen und hängt an feinen Fasern im Kieferknochen.",
+"f": "Zahnschmelz ist die härteste Substanz im Körper. Er kann nicht nachwachsen, weil die Zellen, die ihn bilden, beim Durchbruch verloren gehen.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK572055/",
+"https://www.ncbi.nlm.nih.gov/books/NBK537112/"
+],
+"i": {
+"Zahnschmelz": "Fast nur Mineral, ohne lebende Zellen.",
+"Zahnbein (Dentin)": "Von feinen Kanälchen durchzogen und empfindlich.",
+"Zahnmark (Pulpa)": "Weiches Gewebe mit Nerv und Gefäßen.",
+"Zahnzement": "Knochenähnliche Schicht auf der Wurzel.",
+"Wurzelhaut (Desmodont)": "Fasern, an denen der Zahn federnd aufgehängt ist.",
+"Zahnfleisch": "Schleimhaut, die den Zahnhals abdichtet.",
+"Kieferknochen": "Bildet das Zahnfach.",
+"Gefäße und Nerv": "Treten an der Wurzelspitze ein."
+}
+},
+"zahnhart": {
+"t": "Grenze von Schmelz und Zahnbein",
+"la": "Enamelum et dentinum",
+"g": "Kanälchen etwa 1–3 µm weit",
+"x": "Der Schmelz besteht aus langen Prismen, dicht gepackt aus Mineralkristallen. Im Zahnbein laufen feine Kanälchen zum Zahnmark. In ihnen stecken Fortsätze der Odontoblasten, der Zellen, die das Zahnbein bilden.",
+"f": "Bewegt sich Flüssigkeit in den Kanälchen, etwa bei Kälte, meldet der Zahn Schmerz.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK572055/",
+"https://www.ncbi.nlm.nih.gov/books/NBK537112/"
+],
+"i": {
+"Schmelzprismen": "Stäbe aus Mineral, etwa 5 µm dick.",
+"Hydroxylapatit-Kristalle": "Kalziumphosphat, gibt die Härte.",
+"Schmelz-Dentin-Grenze": "Wellige Grenze, verzahnt beide Schichten.",
+"Dentinkanälchen": "Ziehen vom Zahnmark nach außen.",
+"Fortsatz des Odontoblasten": "Die Zelle selbst sitzt am Rand des Zahnmarks.",
+"Zwischenliegendes Dentin": "Mineral und Kollagen zwischen den Kanälchen."
+}
+},
+"nervquer": {
+"t": "Nerv im Querschnitt",
+"la": "Nervus periphericus",
+"g": "hier etwa 3 mm dick",
+"x": "Ein Nerv ist wie ein Kabel gebaut. Viele Nervenfasern liegen zu Bündeln zusammen, jedes von einer dichten Hülle umgeben. Alle Bündel stecken in einer äußeren Hülle aus Bindegewebe, in der auch Blutgefäße und Fett liegen.",
+"f": "Der dickste Nerv, der Ischiasnerv, ist etwa so dick wie ein Finger.",
+"q": [
+"https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+"https://www.ncbi.nlm.nih.gov/books/NBK541009/"
+],
+"i": {
+"Epineurium": "Äußere Hülle des ganzen Nervs.",
+"Perineurium": "Dichte Hülle um jedes Bündel, schützt vor Fremdstoffen.",
+"Nervenfaserbündel (Faszikel)": "Enthält Hunderte bis Tausende Fasern.",
+"Endoneurium": "Zartes Bindegewebe um jede einzelne Faser.",
+"Blutgefäß im Nerv": "Ernährt den Nerv.",
+"Fettgewebe": "Polstert die Bündel."
+}
+},
+"nervfaser": {
+"t": "Nervenfasern",
+"la": "Neurofibrae",
+"g": "etwa 1–20 µm dick",
+"x": "Dicke Fasern sind von einer Markscheide umwickelt und leiten sehr schnell. Dünne, marklose Fasern liegen zu mehreren in Falten einer Schwann-Zelle und leiten langsam. In Gehirn und Rückenmark bilden Oligodendrozyten die Markscheiden, nicht Schwann-Zellen.",
+"f": "Schnelle markhaltige Fasern leiten mit bis zu etwa 120 Metern pro Sekunde, marklose mit rund einem Meter.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK541009/",
+"https://www.ncbi.nlm.nih.gov/books/NBK537273/",
+"https://openstax.org/books/anatomy-and-physiology-2e/pages/12-2-nervous-tissue"
+],
+"i": {
+"Achsenzylinder (Axon)": "Leitet das elektrische Signal.",
+"Markscheide (Myelin)": "Viele Lagen Membran, isolieren die Faser.",
+"Schwann-Zelle": "Bildet im peripheren Nerv die Markscheide.",
+"Marklose Fasern (Remak-Bündel)": "Mehrere dünne Fasern in einer Schwann-Zelle.",
+"Endoneurium mit Kollagen": "Füllt den Raum zwischen den Fasern.",
+"Fibroblast": "Bildet das Kollagen.",
+"Neurofilamente": "Stützgerüst im Axon, bestimmt die Dicke."
+}
+},
+"myelin": {
+"t": "Markscheide",
+"la": "Myelinum",
+"g": "eine Wicklung etwa 12–18 nm",
+"x": "Die Schwann-Zelle hat ihre Membran viele Male um das Axon gewickelt und dabei das Zellplasma herausgedrückt. Im Elektronenmikroskop wechseln dunkle und hellere Linien ab. Weil die Schicht fettreich ist, isoliert sie gut.",
+"f": "Das Signal springt von einer Lücke der Markscheide zur nächsten, den Ranvier-Schnürringen.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK541009/",
+"https://www.ncbi.nlm.nih.gov/books/NBK537273/"
+],
+"i": {
+"Zytoplasma der Schwann-Zelle": "Äußerster Rand der Zelle.",
+"Hauptlinie (dunkel)": "Hier liegen die Innenseiten der Membran aneinander.",
+"Zwischenlinie (heller)": "Hier liegen die Außenseiten aneinander.",
+"Eine Wicklung": "Zwei Membranen, eng aufeinander.",
+"Innere Zunge der Schwann-Zelle": "Innerster Rest des Zellplasmas.",
+"Axonmembran": "Hülle der Nervenfaser.",
+"Mikrotubulus": "Schiene für den Transport im Axon.",
+"Neurofilamente": "Stützfäden im Axon."
+}
+},
+"ganglion": {
+"t": "Spinalganglion",
+"la": "Ganglion sensorium nervi spinalis",
+"g": "Nervenzellen etwa 20–100 µm",
+"x": "Hier liegen die Zellkörper der Fühlnerven. Sie sind groß und rund, haben einen hellen Kern in der Mitte und sind von einem Kranz kleiner Satellitenzellen umgeben. Synapsen gibt es im Spinalganglion nicht. In vegetativen Ganglien sind die Zellen kleiner, liegen lockerer und tragen Synapsen.",
+"f": "Die Faser einer solchen Zelle kann vom Rücken bis zur Zehe reichen und ist damit länger als einen Meter.",
+"q": [
+"https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+"https://openstax.org/books/anatomy-and-physiology-2e/pages/12-2-nervous-tissue"
+],
+"i": {
+"Nervenzellkörper": "Rund und ohne Dendriten.",
+"Zellkern mit Kernkörperchen": "Heller Kern, dunkler Punkt in der Mitte.",
+"Satellitenzellen": "Umhüllen und versorgen die Nervenzelle.",
+"Nissl-Substanz": "Raues ER, hier fein verteilt.",
+"Alterspigment (Lipofuszin)": "Sammelt sich mit dem Alter an.",
+"Nervenfasern": "Ziehen in Bündeln zwischen den Zellen hindurch.",
+"Blutkapillare": "Versorgt die Zellkörper."
+}
+},
+"kleinhirn": {
+"t": "Kleinhirnrinde",
+"la": "Cortex cerebelli",
+"g": "Rinde etwa 1 mm dick",
+"x": "Die Rinde hat drei Schichten: außen die zellarme Molekularschicht, dann eine einzelne Reihe großer Purkinje-Zellen, innen die Körnerschicht mit dicht gepackten kleinen Nervenzellen. Sie stimmt Bewegungen fein ab und hält das Gleichgewicht.",
+"f": "Im Kleinhirn liegen mehr Nervenzellen als im gesamten übrigen Gehirn, die meisten davon Körnerzellen.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK545154/",
+"https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+],
+"i": {
+"Hirnoberfläche": "Von der weichen Hirnhaut bedeckt.",
+"Molekularschicht": "Vor allem Fasern und Synapsen.",
+"Dendritenbaum": "Fächerförmig verzweigt.",
+"Purkinje-Zelle": "Einzige Zelle, die Signale aus der Rinde hinausschickt.",
+"Körnerschicht": "Dicht gepackte, kleine Zellen.",
+"Kleine Körnerzellen": "Ihre Fasern ziehen in die Molekularschicht.",
+"Weiße Substanz": "Markhaltige Fasern zu und von der Rinde."
+}
+},
+"purkinje": {
+"t": "Purkinje-Zelle",
+"la": "Neuron purkinjense",
+"g": "Zellkörper etwa 25–40 µm",
+"x": "Der flache Dendritenbaum steht wie ein Spalier in der Molekularschicht. Quer hindurch ziehen die Parallelfasern der Körnerzellen und bilden sehr viele Synapsen. Dazu kommt eine einzige Kletterfaser, die sich am Baum hochwindet.",
+"f": "Eine Purkinje-Zelle empfängt Signale über mehr als 100 000 Synapsen.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK545154/"
+],
+"i": {
+"Zellkörper": "Groß und birnenförmig.",
+"Zellkern": "Liegt in der Mitte der Zelle.",
+"Dendritenbaum": "In einer Ebene ausgebreitet.",
+"Dornen (Synapsen)": "Kleine Vorsprünge, an denen die Synapsen sitzen.",
+"Parallelfasern (Punkte)": "Im Schnitt als Punkte getroffen.",
+"Kletterfaser": "Kommt aus dem unteren Olivenkern.",
+"Axon": "Hemmt die Kleinhirnkerne in der Tiefe.",
+"Körnerzellen": "Liegen unter der Purkinje-Zelle."
+}
+},
+"rueckenmark": {
+"t": "Rückenmark im Querschnitt",
+"la": "Medulla spinalis",
+"g": "etwa 1–1,4 cm breit",
+"x": "Innen liegt schmetterlingsförmig die graue Substanz mit den Nervenzellen, außen die weiße Substanz mit den Leitungsbahnen. Hinten kommen Empfindungen an, vorne gehen die Befehle für die Muskeln ab.",
+"f": "Das Rückenmark endet bei Erwachsenen etwa auf Höhe des ersten oder zweiten Lendenwirbels.",
+"q": [
+"https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+"https://www.ncbi.nlm.nih.gov/books/NBK542179/"
+],
+"i": {
+"Hinterhorn (Fühlen)": "Hier kommen Signale von Haut und Organen an.",
+"Vorderhorn (Bewegen)": "Hier liegen die Motoneurone.",
+"Hinterstrang": "Leitet feine Berührung und Lagesinn zum Gehirn.",
+"Seitenstrang": "Enthält auf- und absteigende Bahnen.",
+"Vorderstrang": "Enthält auf- und absteigende Bahnen.",
+"Zentralkanal": "Enger Kanal mit Liquor, beim Erwachsenen oft verschlossen.",
+"Hinterwurzel": "Bringt Empfindungen zum Rückenmark.",
+"Vorderwurzel": "Führt Befehle zu den Muskeln.",
+"Weiche Hirnhaut und Liquorraum": "Umhüllt und polstert das Rückenmark.",
+"Vordere Rückenmarksarterie": "Versorgt den vorderen Teil."
+}
+},
+"motoneuron": {
+"t": "Motorische Nervenzelle",
+"la": "Neuron motorium",
+"g": "Zellkörper bis etwa 100 µm",
+"x": "Diese großen Zellen schicken ihr Axon direkt zu den Muskeln. Viel raues ER, als Nissl-Schollen sichtbar, stellt die nötigen Eiweiße her. Auf Zellkörper und Dendriten sitzen Tausende Synapsen, deren Signale zusammengezählt werden.",
+"f": "Ein Motoneuron und alle Muskelfasern, die es steuert, heißen motorische Einheit.",
+"q": [
+"https://openstax.org/books/anatomy-and-physiology-2e/pages/12-2-nervous-tissue",
+"https://www.ncbi.nlm.nih.gov/books/NBK542179/"
+],
+"i": {
+"Zellkörper": "Stoffwechselzentrum der Zelle.",
+"Zellkern mit Kernkörperchen": "Groß und hell mit deutlichem Kernkörperchen.",
+"Nissl-Schollen (raues ER)": "Stellen Eiweiße her; fehlen am Ansatz des Axons.",
+"Dendrit": "Empfängt Signale anderer Nervenzellen.",
+"Synapsen auf der Zelle": "Kontaktstellen anderer Nervenzellen.",
+"Axon": "Leitet das Signal zum Muskel.",
+"Markscheide": "Beginnt kurz hinter dem Ansatz des Axons.",
+"Gliazellen": "Stützen und versorgen die Nervenzelle.",
+"Kapillare": "Versorgt die Zelle mit Sauerstoff."
+}
+},
+"schnecke": {
+"t": "Schneckengang",
+"la": "Ductus cochlearis",
+"g": "eine Windung etwa 2 mm weit",
+"x": "Jede Windung der Hörschnecke enthält drei flüssigkeitsgefüllte Räume. Oben und unten verläuft Perilymphe, dazwischen der dreieckige Schneckengang mit Endolymphe. Auf seinem Boden sitzt das Corti-Organ, das Schall in Nervensignale umsetzt.",
+"f": "Hohe Töne werden am Anfang der Schnecke gehört, tiefe an der Spitze.",
+"q": [
+"https://histology.oit.duke.edu/NormalBody/EyeEar/Ear.html",
+"https://stacks.cdc.gov/view/cdc/213368/cdc_213368_DS1.pdf",
+"https://medcell.org/histology/sensory_systems_lab.php"
+],
+"i": {
+"Vorhoftreppe (Scala vestibuli)": "Beginnt am ovalen Fenster.",
+"Reissner-Membran": "Sehr dünne Trennwand.",
+"Schneckengang (Scala media)": "Gefüllt mit kaliumreicher Endolymphe.",
+"Paukentreppe (Scala tympani)": "Endet am runden Fenster.",
+"Corti-Organ": "Eigentliches Hörorgan.",
+"Deckmembran (Tektorialmembran)": "Liegt über den Haarzellen.",
+"Gefäßstreifen (Stria vascularis)": "Bildet die Endolymphe.",
+"Hörnerv-Ganglion": "Zellkörper des Hörnervs.",
+"Knochen": "Eine der härtesten Knochenkapseln des Körpers."
+}
+},
+"corti": {
+"t": "Corti-Organ",
+"la": "Organum spirale",
+"g": "etwa 0,1 mm breit",
+"x": "Schall lässt die Basilarmembran schwingen. Dabei werden die Härchen der Haarzellen gegen die Deckmembran abgebogen. Eine Reihe innerer Haarzellen meldet den Ton ans Gehirn, drei Reihen äußerer Haarzellen verstärken ihn.",
+"f": "Ein Mensch hat pro Ohr nur etwa 3500 innere Haarzellen. Verlorene wachsen nicht nach.",
+"q": [
+"https://histology.oit.duke.edu/NormalBody/EyeEar/Ear.html",
+"https://stacks.cdc.gov/view/cdc/213368/cdc_213368_DS1.pdf",
+"https://medcell.org/histology/sensory_systems_lab.php"
+],
+"i": {
+"Deckmembran (Tektorialmembran)": "Gallertige Platte; die längsten Härchen der äußeren Haarzellen berühren sie.",
+"Innere Haarzelle": "Meldet den Schall an den Hörnerv.",
+"Äußere Haarzellen": "Verkürzen sich im Takt und verstärken leise Töne.",
+"Stereozilien": "Härchen, die auf Auslenkung reagieren.",
+"Tunnel": "Flüssigkeitsgefüllter Raum zwischen den Pfeilern.",
+"Pfeilerzellen": "Starre Stützen, die den Tunnel aufspannen.",
+"Deiters-Stützzelle": "Trägt eine äußere Haarzelle.",
+"Basilarmembran": "Schwingt je nach Tonhöhe an anderer Stelle.",
+"Hörnervenfasern": "Ziehen vor allem zu den inneren Haarzellen."
+}
+},
+"haarzelle": {
+"t": "Haarbündel einer Haarzelle",
+"la": "Stereocilia",
+"g": "wenige µm hoch",
+"x": "Die Stereozilien stehen wie Orgelpfeifen in Reihen verschiedener Höhe. Feine Fäden verbinden die Spitze der kürzeren mit der nächsthöheren. Wird das Bündel gebogen, spannen sich die Fäden und öffnen Kanäle. So wird aus Bewegung ein elektrisches Signal.",
+"f": "An der Hörschwelle bewegt sich das Haarbündel nur um rund einen Milliardstel Meter oder weniger.",
+"q": [
+"https://stacks.cdc.gov/view/cdc/213368/cdc_213368_DS1.pdf",
+"https://histology.oit.duke.edu/NormalBody/EyeEar/Ear.html"
+],
+"i": {
+"Hohe Stereozilien": "Höchste Reihe.",
+"Mittlere Reihe": "Durch Fäden mit der höchsten Reihe verbunden.",
+"Kurze Reihe": "An ihren Spitzen sitzen Ionenkanäle.",
+"Verbindungsfaden (Tip-Link)": "Zieht beim Biegen am Ionenkanal.",
+"Aktinplatte (Kutikularplatte)": "Fester Boden, in dem die Härchen verankert sind.",
+"Mitochondrien": "Liefern Energie direkt unter der Platte.",
+"Dichte Zellverbindung": "Trennt Endolymphe und Perilymphe.",
+"Stützzelle": "Hält die Haarzelle an ihrem Platz."
+}
+},
+"bogengang": {
+"t": "Bogengang mit Sinnesleiste",
+"la": "Crista ampullaris",
+"g": "Ausschnitt etwa 1,7 mm breit",
+"x": "In der Erweiterung jedes Bogengangs steht eine Leiste mit Haarzellen. Darauf sitzt eine Gallertkuppel. Dreht man den Kopf, bleibt die Flüssigkeit zurück und biegt die Kuppel samt Härchen. So spürt man Drehungen. In Utriculus und Sacculus liegen stattdessen flache Sinnesfelder mit kleinen Kristallen.",
+"f": "Drei Bogengänge stehen ungefähr im rechten Winkel zueinander und erfassen so jede Drehrichtung.",
+"q": [
+"https://histology.oit.duke.edu/NormalBody/EyeEar/Ear.html",
+"https://stacks.cdc.gov/view/cdc/213368/cdc_213368_DS1.pdf"
+],
+"i": {
+"Knöcherner Bogengang": "Schützende Hülle aus Knochen.",
+"Häutiger Gang": "Schwimmt in Perilymphe.",
+"Endolymphe": "Bleibt bei Drehung zurück.",
+"Gallertkuppel (Cupula)": "Wird von der Strömung gebogen.",
+"Haarzellen der Crista": "Wandeln die Biegung in ein Signal um.",
+"Bindegewebe": "Trägt die Sinneszellen und führt Nervenfasern.",
+"Gleichgewichtsnerv": "Leitet das Signal zum Hirnstamm."
+}
+},
+"trommelfell": {
+"t": "Trommelfell",
+"la": "Membrana tympanica",
+"g": "etwa 0,1 mm dick",
+"x": "Das Trommelfell hat drei Schichten: außen sehr dünne Haut, in der Mitte Kollagenfasern, innen die zarte Schleimhaut der Paukenhöhle. Die Fasern laufen außen strahlenförmig und innen ringförmig und halten die Haut gespannt.",
+"f": "Es ist etwa 9 bis 10 Millimeter groß.",
+"q": [
+"https://link.springer.com/chapter/10.1007/978-94-009-6598-0_1",
+"https://www.frontiersin.org/journals/cell-and-developmental-biology/articles/10.3389/fcell.2021.720383/full",
+"https://histology.oit.duke.edu/NormalBody/EyeEar/Ear.html"
+],
+"i": {
+"Gehörgang (Außenseite)": "Von hier kommt der Schall.",
+"Dünne Haut": "Wächst nach außen und reinigt sich so selbst.",
+"Radiäre Fasern": "Ziehen vom Hammergriff zum Rand.",
+"Ringförmige Fasern": "Laufen parallel zum Rand.",
+"Schleimhaut der Paukenhöhle": "Eine einzige flache Zelllage.",
+"Paukenhöhle (Innenseite)": "Luftgefüllter Raum mit den Gehörknöchelchen."
+}
+},
+"hornhaut": {
+"t": "Hornhaut",
+"la": "Cornea",
+"g": "in der Mitte etwa 0,55 mm dick",
+"x": "Die Hornhaut ist klar, weil sie keine Blutgefäße hat und ihre Kollagenfasern sehr regelmäßig liegen. Außen schützt ein Epithel, innen pumpt eine einzelne Zellschicht ständig Wasser heraus.",
+"f": "Etwa zwei Drittel der Lichtbrechung im Auge leistet die Hornhaut, nicht die Linse.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK470340/",
+"https://eyewiki.aao.org/Basic_Histology_of_the_Eye_and_Accessory_Structures"
+],
+"i": {
+"Tränenfilm": "Glättet die Oberfläche und bringt Sauerstoff.",
+"Epithel (5 bis 7 Lagen)": "Erneuert sich in etwa einer Woche.",
+"Bowman-Schicht": "Feste Schicht ohne Zellen, wächst nicht nach.",
+"Stroma": "Etwa 90 Prozent der Dicke, viele Kollagenlagen.",
+"Keratozyten": "Flache Zellen, die das Kollagen erhalten.",
+"Descemet-Membran": "Unterlage des Endothels, wird mit dem Alter dicker.",
+"Endothel": "Hält die Hornhaut trocken; verlorene Zellen wachsen kaum nach.",
+"Vordere Augenkammer": "Gefüllt mit Kammerwasser."
+}
+},
+"linse": {
+"t": "Augenlinse",
+"la": "Lens",
+"g": "etwa 9–10 mm Durchmesser",
+"x": "Die Linse besteht aus Schichten langer Zellen, die wie Zwiebelschalen übereinander liegen. Am Rand entstehen lebenslang neue. Die ältesten Fasern liegen im Kern und stammen aus der Zeit vor der Geburt. Zonulafasern halten die Linse und verändern ihre Form.",
+"f": "Weil die Linse mit dem Alter steifer wird, brauchen viele Menschen ab etwa 45 Jahren eine Lesebrille.",
+"q": [
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC5656279/",
+"https://www.ncbi.nlm.nih.gov/books/NBK544343/"
+],
+"i": {
+"Linsenkapsel": "Elastische Hülle.",
+"Linsenepithel (nur vorne)": "Einzige Zelllage mit Zellteilung.",
+"Linsenrinde": "Jüngere, weichere Fasern.",
+"Linsenkern": "Älteste, dichteste Fasern.",
+"Linsennaht": "Hier stoßen die Faserenden Y-förmig zusammen.",
+"Bildungszone am Äquator": "Hier strecken sich Zellen zu neuen Fasern.",
+"Zonulafasern": "Verbinden die Linse mit dem Ziliarkörper."
+}
+},
+"linsenfaser": {
+"t": "Linsenfasern im Querschnitt",
+"la": "Fibrae lentis",
+"g": "etwa 10 µm breit, 2–4 µm dick",
+"x": "Quer geschnitten sind die Fasern flache Sechsecke, die lückenlos aneinander passen. Reife Fasern haben weder Kern noch andere Organellen, die das Licht streuen würden. Sie sind mit klaren Eiweißen gefüllt.",
+"f": "Diese Eiweiße werden im Kern der Linse nie erneuert und müssen ein Leben lang klar bleiben.",
+"q": [
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC5656279/"
+],
+"i": {
+"Linsenfaser (sechseckig)": "Lange Zelle ohne Kern.",
+"Kristalline": "Gelöste Eiweiße, die das Licht brechen.",
+"Verzahnung der Zellen": "Hält die Fasern beim Verformen zusammen.",
+"Gap Junctions": "Verbinden die Zellen und verteilen Nährstoffe."
+}
+},
+"iris": {
+"t": "Regenbogenhaut",
+"la": "Iris",
+"g": "etwa 0,5 mm dick",
+"x": "Die Iris ist die Blende des Auges. Ein ringförmiger Muskel am Rand verengt die Pupille, ein strahlenförmiger erweitert sie. Die Farbe hängt davon ab, wie viel Pigment im vorderen Bindegewebe liegt; hinten ist jede Iris fast schwarz.",
+"f": "Blaue Augen enthalten kein blaues Pigment. Das Blau entsteht durch Streuung des Lichts.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK544343/",
+"https://eyewiki.aao.org/Basic_Histology_of_the_Eye_and_Accessory_Structures",
+"https://histology.oit.duke.edu/NormalBody/EyeEar/Eye.html"
+],
+"i": {
+"Pupille": "Öffnung, durch die Licht ins Auge fällt.",
+"Vordere Grenzschicht": "Dichte Lage aus Bindegewebs- und Pigmentzellen.",
+"Stroma mit Pigmentzellen": "Bestimmt die Augenfarbe.",
+"Schließmuskel (M. sphincter)": "Verengt die Pupille bei Licht.",
+"Erweiterer (M. dilatator)": "Weitet die Pupille im Dunkeln.",
+"Pigmentepithel": "Hält Streulicht zurück.",
+"Blutgefäß": "Dickwandig und leicht geschlängelt.",
+"Linse": "Liegt direkt hinter der Iris."
+}
+},
+"vene": {
+"t": "Vene im Schnitt",
+"la": "Vena",
+"g": "hier etwa 4 mm weit",
+"x": "Venen haben eine weite Lichtung und eine dünne Wand mit wenig Muskulatur. Die äußere Bindegewebshülle ist meist die dickste Schicht. In Armen und Beinen verhindern Klappen, dass Blut zurückfließt. Große Venen wie die Hohlvenen haben kaum oder keine Klappen.",
+"f": "In Ruhe befinden sich etwa zwei Drittel des Blutes in den Venen.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK553217/",
+"https://www.ncbi.nlm.nih.gov/books/NBK554407/"
+],
+"i": {
+"Weite Lichtung mit Blut": "Der Druck ist hier niedrig.",
+"Venenklappe": "Zwei zarte Segel, die sich bei Rückfluss schließen.",
+"Intima (Endothel)": "Glatte innere Zellschicht.",
+"Dünne Media": "Nur wenige Muskellagen.",
+"Dicke Adventitia": "Verankert die Vene im Gewebe.",
+"Kleines Gefäß in der Hülle": "Versorgt die Wand größerer Venen.",
+"Fettgewebe": "Umgibt die Vene."
+}
+},
+"herzklappe": {
+"t": "Segel einer Herzklappe",
+"la": "Valva cordis",
+"g": "meist unter 1 mm dick",
+"x": "Das dünne Segel hat drei Lagen: eine feste aus Kollagen, eine weiche, stoßdämpfende in der Mitte und eine elastische. Beide Seiten sind mit Endothel überzogen. Gezeigt ist eine Taschenklappe; an den Segelklappen heißt die elastische Lage Atrialis und liegt zum Vorhof hin.",
+"f": "Eine Herzklappe öffnet und schließt sich rund 100 000 Mal am Tag.",
+"q": [
+"https://pmc.ncbi.nlm.nih.gov/articles/PMC4209403/",
+"https://www.ncbi.nlm.nih.gov/books/NBK545143/"
+],
+"i": {
+"Endothel": "Glatte Oberfläche, an der kein Blut haften soll.",
+"Fibrosa (Kollagen)": "Trägt die Hauptlast bei geschlossener Klappe.",
+"Spongiosa (Proteoglykane)": "Dämpft Stöße.",
+"Ventrikularis (elastische Fasern)": "Zieht das Segel in Form zurück.",
+"Klappenzelle (Interstitialzelle)": "Erhält und repariert das Gewebe.",
+"Blutstrom": "Strömt bei jedem Schlag vorbei."
+}
+},
+"zunge": {
+"t": "Zungenoberfläche",
+"la": "Lingua",
+"g": "Ausschnitt etwa 5 mm breit",
+"x": "Die Oberfläche trägt verschiedene Papillen. Fadenpapillen machen die Zunge rau und haben keine Geschmacksknospen. Pilz- und Wallpapillen tragen Knospen; bei den Wallpapillen sitzen sie im Graben. Im echten Gewebe liegen Fadenpapillen vorne und Wallpapillen hinten, hier stehen sie zur Übersicht nebeneinander.",
+"f": "Wallpapillen gibt es nur etwa 8 bis 12, in einer V-förmigen Reihe am Zungengrund.",
+"q": [
+"https://histology.siu.edu/erg/oralcav.htm",
+"https://histology.leeds.ac.uk/home/oral/tongue",
+"https://histology.medicine.umich.edu/resources/oral-cavity-pharynx-esophagus-stomach"
+],
+"i": {
+"Fadenpapille": "Verhornte Spitze, für die Reibung.",
+"Pilzpapille": "Rundlich, trägt einzelne Geschmacksknospen.",
+"Wallpapille": "Groß und von einem Graben umgeben.",
+"Graben": "Hier sammeln sich gelöste Geschmacksstoffe.",
+"Geschmacksknospen": "Liegen in der Seitenwand der Papille.",
+"Mehrschichtiges Plattenepithel": "Schützt die Zunge.",
+"Spüldrüsen (von Ebner)": "Spülen den Graben für neue Reize frei.",
+"Zungenmuskulatur, kreuz und quer": "Bündel in drei Richtungen machen die Zunge so beweglich."
+}
+},
+"geschmack": {
+"t": "Geschmacksknospe",
+"la": "Caliculus gustatorius",
+"g": "etwa 50–80 µm hoch",
+"x": "Rund 50 bis 100 schlanke Zellen stehen wie Orangenspalten zusammen. Ihre Spitzen ragen in eine kleine Pore, durch die gelöste Stoffe eindringen. Unten nehmen Nervenfasern das Signal auf. Die Einteilung in helle und dunkle Zellen ist eine Vereinfachung.",
+"f": "Geschmackszellen leben nur etwa 10 Tage und werden ständig ersetzt.",
+"q": [
+"https://histology.siu.edu/erg/oralcav.htm",
+"https://histology.medicine.umich.edu/resources/oral-cavity-pharynx-esophagus-stomach",
+"https://histology.leeds.ac.uk/home/oral/tongue"
+],
+"i": {
+"Geschmackspore": "Öffnung zur Mundhöhle.",
+"Mikrovilli": "Tragen die Empfänger für Geschmacksstoffe.",
+"Geschmackszelle (dunkel)": "Schlanke Zelle der Knospe.",
+"Stützende Zelle (hell)": "Größere, blasse Zelle.",
+"Zellkern": "Länglich, in der unteren Hälfte.",
+"Basalzelle": "Teilt sich und liefert Nachschub.",
+"Nervenfaser": "Leitet den Geschmack zum Hirnstamm.",
+"Plattenepithel": "Umgibt die Knospe."
+}
+},
+"plexus": {
+"t": "Adergeflecht",
+"la": "Plexus choroideus",
+"g": "Zotten etwa 0,1–0,2 mm",
+"x": "Das Adergeflecht hängt in den Hirnkammern und bildet das Hirnwasser. Zotten mit weiten, durchlässigen Kapillaren sind von einer Lage dicht verbundener Zellen überzogen. Diese Zellen entscheiden, was aus dem Blut in den Liquor gelangt.",
+"f": "Täglich entstehen etwa 500 Milliliter Liquor, obwohl nur rund 150 Milliliter Platz haben. Er wird also mehrmals am Tag erneuert.",
+"q": [
+"https://www.ncbi.nlm.nih.gov/books/NBK538156/",
+"http://link.springer.com/chapter/10.1007/978-981-97-9495-9_2"
+],
+"i": {
+"Liquor": "Umspült Gehirn und Rückenmark.",
+"Plexusepithel": "Würfelförmige Zellen mit dichten Verbindungen.",
+"Bürstensaum": "Vergrößert die Oberfläche zum Liquor.",
+"Weite Kapillare": "Wand mit feinen Poren.",
+"Bindegewebskern": "Lockeres Gewebe um die Gefäße."
+}
+}
+}

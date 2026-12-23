@@ -1,0 +1,5 @@
+roh/
+quelle/
+node_modules/
+__pycache__/
+*.pkl

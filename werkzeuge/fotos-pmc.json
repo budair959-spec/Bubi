@@ -1,0 +1,523 @@
+{
+ "sinusoid": {
+  "pmc": "PMC8755686",
+  "bild": "418_2021_2030_Fig1_HTML",
+  "box": null,
+  "autor": "Wisse et al. 2021",
+  "text": "Leber eines Patienten im Elektronenmikroskop, Bereich mit normalen Zellen. Die hellen Gänge sind Sinusoide mit Blutzellen darin, rundherum liegen Leberzellen mit runden Kernen. Balken: 10 µm.",
+  "pdfbild": "000.jpg"
+ },
+ "cortex": {
+  "pmc": "PMC6426783",
+  "bild": "fpsyt-10-00122-g0002",
+  "box": [
+   126,
+   250,
+   410,
+   520
+  ],
+  "autor": "Petanjek et al. 2019",
+  "text": "Hirnrinde des Menschen. Mit der Golgi-Färbung werden nur einzelne Nervenzellen schwarz, so sieht man ihre Fortsätze.",
+  "pdfbild": "001.jpg",
+  "pdfbox": [
+   357,
+   709,
+   1163,
+   1475
+  ]
+ },
+ "neuron": {
+  "pmc": "PMC6426783",
+  "bild": "fpsyt-10-00122-g0005",
+  "box": [
+   346,
+   3,
+   651,
+   308
+  ],
+  "autor": "Petanjek et al. 2019",
+  "text": "Pyramidenzelle aus der Hirnrinde eines Kindes (7 Monate), mit Golgi-Färbung geschwärzt. In der Mitte liegt der Zellkörper, rundherum die Dendriten.",
+  "pdfbild": "004.jpg",
+  "pdfbox": [
+   519,
+   5,
+   977,
+   462
+  ]
+ },
+ "synapse": {
+  "pmc": "PMC6194692",
+  "bild": "13229_2018_238_Fig1_HTML",
+  "box": [
+   388,
+   528,
+   787,
+   869
+  ],
+  "autor": "Burette et al. 2018",
+  "text": "Synapsen in der Hirnrinde des Menschen im Elektronenmikroskop. Die vielen kleinen Kreise sind Bläschen mit Botenstoff.",
+  "pdfbild": "004.jpg",
+  "pdfbox": [
+   583,
+   794,
+   1183,
+   1306
+  ]
+ },
+ "kern": {
+  "pmc": "PMC8755686",
+  "bild": "418_2021_2030_Fig6_HTML",
+  "box": [
+   0,
+   0,
+   591,
+   590
+  ],
+  "autor": "Wisse et al. 2021",
+  "text": "Zellkern einer Gefäßzelle aus der Leber des Menschen im Elektronenmikroskop. Dunkle Stellen sind dicht gepacktes Chromatin. Balken: 2 µm.",
+  "pdfbild": "005.jpg",
+  "pdfbox": [
+   0,
+   0,
+   889,
+   886
+  ]
+ },
+ "sarkomer": {
+  "pmc": "PMC6887992",
+  "bild": "ijms-20-05715-g002",
+  "box": [
+   66,
+   30,
+   765,
+   396
+  ],
+  "autor": "Squire 2019",
+  "text": "Ein einzelnes Sarkomer aus einem Wirbeltier-Muskel im Elektronenmikroskop. Es reicht von Z-Linie zu Z-Linie, hier etwa 2,3 µm. Die farbigen Linien wurden dazugezeichnet.",
+  "pdfbild": "005.jpg",
+  "pdfbox": [
+   198,
+   90,
+   2295,
+   1188
+  ]
+ },
+ "bronchiole": {
+  "pmc": "PMC8397636",
+  "bild": "418_2021_2013_Fig1_HTML",
+  "box": [
+   0,
+   0,
+   334,
+   274
+  ],
+  "autor": "Mühlfeld 2021",
+  "text": "Lunge des Menschen im Lichtmikroskop, blau gefärbt. Die hellen Räume sind Lungenbläschen, die blauen Linien ihre dünnen Wände.",
+  "pdfbild": "000.jpg",
+  "pdfbox": [
+   0,
+   0,
+   1004,
+   823
+  ]
+ },
+ "schranke": {
+  "pmc": "PMC8397636",
+  "bild": "418_2021_2013_Fig1_HTML",
+  "box": [
+   0,
+   284,
+   450,
+   502
+  ],
+  "autor": "Mühlfeld 2021",
+  "text": "Wand zwischen zwei Lungenbläschen des Menschen im Elektronenmikroskop. Links eine Kapillare voller roter Blutkörperchen, rechts vergrößert die dünne Schranke zwischen Luft und Blut.",
+  "pdfbild": "000.jpg",
+  "pdfbox": [
+   0,
+   853,
+   1353,
+   1508
+  ]
+ },
+ "osteon": {
+  "pmc": "PMC12754215",
+  "bild": "gr1",
+  "box": [
+   0,
+   0,
+   333,
+   268
+  ],
+  "autor": "Miszkiewicz et al. 2026",
+  "text": "Osteon aus dem Oberschenkelknochen eines Menschen aus dem Mittelalter, in polarisiertem Licht. Die dunklen Punkte sind die Hohlräume der Knochenzellen.",
+  "pdfbild": "002.jpg",
+  "pdfbox": [
+   0,
+   0,
+   797,
+   642
+  ]
+ },
+ "osteozyt": {
+  "pmc": "PMC9678891",
+  "bild": "41413_2022_234_Fig2_HTML",
+  "box": [
+   0,
+   0,
+   750,
+   508
+  ],
+  "autor": "Wei et al. 2022",
+  "text": "Knochenzelle (Osteozyt) des Menschen aus einer Zellkultur im Rasterelektronenmikroskop, nachträglich orange gefärbt.",
+  "kurz": {
+   "Cell body": "Zellkörper",
+   "Cell processes": "Zellfortsätze"
+  }
+ },
+ "retina": {
+  "pmc": "PMC12517378",
+  "bild": "iovs-66-13-14-f001",
+  "box": [
+   404,
+   0,
+   666,
+   768
+  ],
+  "autor": "Köller et al. 2025",
+  "text": "Netzhaut eines Menschen im Lichtmikroskop, blau gefärbt. Oben liegt der Glaskörper, unten die Außensegmente der Sehzellen. Das Pigmentepithel ist auf diesem Schnitt nicht dabei. Balken: 5 µm.",
+  "pdfbild": "001.jpg",
+  "pdfbox": [
+   809,
+   0,
+   1333,
+   1537
+  ],
+  "kurz": {
+   "ILM": "Innere Grenzmembran",
+   "NFL": "Nervenfaserschicht",
+   "GCL": "Ganglienzellschicht",
+   "IPL": "Innere plexiforme Schicht",
+   "INL": "Innere Körnerschicht",
+   "OPL": "Äußere plexiforme Schicht",
+   "ONL": "Äußere Körnerschicht",
+   "ELM": "Äußere Grenzmembran",
+   "IS": "Innensegmente",
+   "OS": "Außensegmente"
+  }
+ },
+ "aussensegment": {
+  "pmc": "PMC12517378",
+  "bild": "iovs-66-13-14-f005",
+  "box": [
+   0,
+   0,
+   224,
+   298
+  ],
+  "autor": "Köller et al. 2025",
+  "text": "Stäbchen aus der Netzhaut eines Menschen im Elektronenmikroskop. Im Außensegment (ROS) liegen die Membranscheiben dicht gestapelt.",
+  "pdfbild": "005.jpg",
+  "pdfbox": [
+   0,
+   0,
+   896,
+   1193
+  ],
+  "kurz": {
+   "ROS": "Außensegment eines Stäbchens",
+   "RIS": "Innensegment eines Stäbchens",
+   "m": "Mitochondrium"
+  }
+ },
+ "podozyt": {
+  "pmc": "PMC12284917",
+  "bild": "APHA-241-e70081-g013",
+  "box": [
+   0,
+   0,
+   417,
+   170
+  ],
+  "autor": "Loreth et al. 2025",
+  "text": "Nierenkörperchen einer Maus im Rasterelektronenmikroskop. Rechts vergrößert ein Podozyt mit seinen Fortsätzen.",
+  "pdfbild": "001.jpg",
+  "pdfbox": [
+   0,
+   0,
+   1216,
+   496
+  ],
+  "kurz": {
+   "cb": "Zellkörper des Podozyten",
+   "mp": "Hauptfortsatz",
+   "fp": "Füßchen",
+   "bs": "Bowman-Raum",
+   "ptc": "Zelle des proximalen Tubulus"
+  }
+ },
+ "filter": {
+  "pmc": "PMC12284917",
+  "bild": "APHA-241-e70081-g013",
+  "box": [
+   0,
+   172,
+   417,
+   336
+  ],
+  "autor": "Loreth et al. 2025",
+  "text": "Filterschranke der Niere im Elektronenmikroskop. Links eine Kapillarschlinge, rechts die Schranke stark vergrößert.",
+  "pdfbild": "001.jpg",
+  "pdfbox": [
+   0,
+   502,
+   1216,
+   980
+  ],
+  "kurz": {
+   "fp": "Füßchen der Podozyten",
+   "sd": "Schlitzmembran",
+   "gbm": "Basalmembran",
+   "ecf": "Pore im Endothel",
+   "urine": "Harnraum",
+   "blood": "Blut"
+  }
+ },
+ "haut": {
+  "pmc": "PMC11492288",
+  "bild": "41419_2024_7146_Fig1_HTML",
+  "autor": "Cho et al. 2024",
+  "box": [
+   4,
+   4,
+   175,
+   174
+  ],
+  "text": "Gesunde Haut des Menschen im Lichtmikroskop (HE). Oben die dünne Oberhaut, darunter die Lederhaut mit ihren Kollagenfasern.",
+  "pdfbild": "002.jpg",
+  "pdfbox": [
+   10,
+   10,
+   438,
+   435
+  ]
+ },
+ "epidermis": {
+  "pmc": "PMC11492288",
+  "bild": "41419_2024_7146_Fig1_HTML",
+  "autor": "Cho et al. 2024",
+  "box": [
+   526,
+   4,
+   697,
+   174
+  ],
+  "text": "Oberhaut eines gesunden Menschen im Lichtmikroskop. Blau gefärbt ist Keratin 14, das vor allem in den unteren Zellschichten vorkommt.",
+  "pdfbild": "002.jpg",
+  "pdfbox": [
+   1315,
+   10,
+   1742,
+   435
+  ],
+  "kurz": {
+   "KRT14": "Keratin 14, blau",
+   "NLRP10": "ein Abwehrprotein, violett"
+  }
+ },
+ "glomerulus": {
+  "pmc": "PMC10580867",
+  "bild": "cureus-0015-00000045397-i05",
+  "box": null,
+  "autor": "Alobaidi et al. 2023",
+  "text": "Nierenrinde des Menschen im Lichtmikroskop (PAS-Färbung). Rechts oben liegt ein normales Nierenkörperchen mit seinem Kapillarknäuel, rundherum die Kanälchen.",
+  "pdfbild": "012.jpg",
+  "liz": "3.0"
+ },
+ "laeppchen": {
+  "pmc": "PMC12387026",
+  "bild": "ijms-26-07729-g001",
+  "box": null,
+  "autor": "Choi et al. 2025",
+  "text": "Leber des Menschen im Lichtmikroskop (HE). Die blaue Linie umrandet ein Leberläppchen. Balken: 500 µm.",
+  "pdfbild": "000.jpg",
+  "kurz": {
+   "CV": "Zentralvene",
+   "PT": "Portalfeld",
+   "1–3": "Zonen von außen nach innen"
+  }
+ },
+ "arterie": {
+  "pmc": "PMC10340427",
+  "bild": "diagnostics-13-02166-g001",
+  "box": [
+   1
+  ],
+  "autor": "di Gioia et al. 2023",
+  "text": "Wand der Aorta eines Menschen im Lichtmikroskop (HE), innen ist oben. Die leicht verdickte Innenschicht ist eine übliche Altersveränderung. Im Kasten: elastische Lamellen (Dreiecke) und glatte Muskelzellen (Pfeil).",
+  "pdfbild": "005.jpg",
+  "pdfbox": [
+   785,
+   20,
+   1341,
+   1280
+  ],
+  "kurz": {
+   "I": "Intima",
+   "M": "Media",
+   "A": "Adventitia"
+  }
+ },
+ "kardiomyozyt": {
+  "pmc": "PMC12388055",
+  "bild": "mps-08-00087-g001",
+  "box": [
+   1
+  ],
+  "autor": "Schönmehl et al. 2025",
+  "text": "Ausschnitt aus einer Herzmuskelzelle der linken Kammer des Menschen im Elektronenmikroskop. Die feinen Streifen sind Myofibrillen, grün umrandet ist ein normales Mitochondrium. Balken: 200 nm.",
+  "pdfbild": [
+   "000.png",
+   "001.png"
+  ]
+ },
+ "faszikel": {
+  "pmc": "PMC13858994",
+  "bild": "ijms-27-10861-g007",
+  "box": [
+   1
+  ],
+  "autor": "Noori et al. 2026",
+  "text": "Muskelfasern des Menschen, längs geschnitten, im Elektronenmikroskop. Die Klammer zeigt das Bündel, der Stern eine einzelne Faser. Balken: 400 µm.",
+  "pdfbild": "008.jpg",
+  "pdfbox": [
+   24,
+   20,
+   1820,
+   784
+  ]
+ },
+ "faser": {
+  "pmc": "PMC13858994",
+  "bild": "ijms-27-10861-g009",
+  "box": [
+   1
+  ],
+  "autor": "Noori et al. 2026",
+  "text": "Rand einer Muskelfaser des Menschen im Elektronenmikroskop. Die Querstreifen sind Sarkomere, oben liegt die Zellhülle. Weiße Pfeile: Mitochondrien, kleine blaue Pfeile: Fetttröpfchen. Balken: 5 µm.",
+  "pdfbild": "010.jpg",
+  "pdfbox": [
+   70,
+   70,
+   784,
+   544
+  ]
+ },
+ "myofibrille": {
+  "pmc": "PMC13858994",
+  "bild": "ijms-27-10861-g009",
+  "box": [
+   1
+  ],
+  "autor": "Noori et al. 2026",
+  "text": "Myofibrillen aus dem Muskel eines Menschen im Elektronenmikroskop. Zwischen den quergestreiften Myofibrillen liegen Mitochondrien (Pfeil). Balken: 2 µm.",
+  "pdfbild": "010.jpg",
+  "pdfbox": [
+   70,
+   590,
+   784,
+   1044
+  ]
+ },
+ "keratinozyt": {
+  "pmc": "PMC8618819",
+  "bild": "cells-10-03096-g001",
+  "box": [
+   1
+  ],
+  "autor": "Evrard et al. 2021",
+  "text": "Keratinozyten einer im Labor aus menschlichen Zellen gezüchteten Oberhaut im Elektronenmikroskop. Die Zellen hängen an Desmosomen zusammen (Pfeilspitzen), dazwischen liegt Zwischenzellraum (Sterne). Balken: 10 µm.",
+  "pdfbild": "005.jpg",
+  "pdfbox": [
+   128,
+   118,
+   2640,
+   1772
+  ]
+ },
+ "enterozyt": {
+  "pmc": "PMC13657221",
+  "bild": "gr2",
+  "box": [
+   1
+  ],
+  "autor": "Tzioufa et al. 2026",
+  "text": "Darmzellen im Elektronenmikroskop, oben der Bürstensaum, in der Mitte ein Zellkern. Die Zellen stammen aus dem Dünndarm eines Menschen und wurden im Labor als Mini-Darm gezüchtet. Balken: 5 µm.",
+  "pdfbild": "004.png",
+  "pdfbox": [
+   822,
+   42,
+   1194,
+   414
+  ]
+ },
+ "photorez": {
+  "pmc": "PMC8786850",
+  "bild": "42003_2021_2998_Fig2_HTML",
+  "box": [
+   1
+  ],
+  "autor": "Verschueren et al. 2022",
+  "text": "Ein Zapfen aus der Netzhaut eines Primaten im Rasterelektronenmikroskop. Oben das Außenglied, unten das Innenglied, dazwischen ein Kranz feiner Fortsätze.",
+  "pdfbild": "001.jpg",
+  "pdfbox": [
+   0,
+   0,
+   592,
+   915
+  ]
+ },
+ "knochenschnitt": {
+  "pmc": "PMC10020918",
+  "bild": "JBM4-7-e10715-g001",
+  "box": [
+   1
+  ],
+  "autor": "Jepsen et al. 2023",
+  "text": "Oberes Ende eines menschlichen Oberschenkelknochens, aufgenommen mit Nano-CT. Außen die dichte Kompakta, innen die Bälkchen der Spongiosa. Die gelben Linien zeigen, wie die Bälkchen verlaufen.",
+  "pdfbild": "001.png",
+  "pdfbox": [
+   948,
+   34,
+   1828,
+   828
+  ],
+  "kurz": {
+   "tensile arcade": "Zugbälkchen",
+   "compressive arcade": "Druckbälkchen"
+  }
+ },
+ "herzgewebe": {
+  "pmc": "PMC9309717",
+  "bild": "fcvm-09-931070-g0001",
+  "box": [
+   1
+  ],
+  "autor": "Gudenkauf et al. 2022",
+  "text": "Herzmuskel eines Menschen im Lichtmikroskop, quer geschnitten (HE). Rosa die Muskelzellen, dunkelblau die Zellkerne. Die Probe stammt von einem behandelten Herzpatienten. Balken: 200 µm.",
+  "pdfbild": "001.jpg",
+  "pdfbox": [
+   0,
+   0,
+   1348,
+   785
+  ]
+ },
+ "chromatin": {
+  "pmc": "PMC8406421",
+  "bild": "gr3",
+  "box": null,
+  "autor": "Paulson et al. 2021",
+  "text": "Ein auseinandergezogenes Chromosom des Menschen im Elektronenmikroskop. In der Vergrößerung (B) sieht man Chromatinfäden mit Nukleosomen wie Perlen auf einer Schnur. Balken: 1 µm."
+ }
+}
