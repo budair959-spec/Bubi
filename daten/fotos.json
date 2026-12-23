@@ -70,8 +70,8 @@
   "page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8755686/",
   "quelle": "PubMed Central",
   "art": "",
-  "w": 644,
-  "h": 645
+  "w": 969,
+  "h": 969
  },
  "cortex": {
   "text": "Hirnrinde des Menschen. Mit der Golgi-Färbung werden nur einzelne Nervenzellen schwarz, so sieht man ihre Fortsätze.",
@@ -81,8 +81,8 @@
   "page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6426783/",
   "quelle": "PubMed Central",
   "art": "Ausschnitt",
-  "w": 284,
-  "h": 270
+  "w": 806,
+  "h": 766
  },
  "neuron": {
   "text": "Pyramidenzelle aus der Hirnrinde eines Kindes (7 Monate), mit Golgi-Färbung geschwärzt. In der Mitte liegt der Zellkörper, rundherum die Dendriten.",
@@ -92,8 +92,8 @@
   "page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6426783/",
   "quelle": "PubMed Central",
   "art": "Ausschnitt",
-  "w": 305,
-  "h": 305
+  "w": 458,
+  "h": 457
  },
  "synapse": {
   "text": "Synapsen in der Hirnrinde des Menschen im Elektronenmikroskop. Die vielen kleinen Kreise sind Bläschen mit Botenstoff.",
@@ -103,8 +103,8 @@
   "page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6194692/",
   "quelle": "PubMed Central",
   "art": "Ausschnitt",
-  "w": 399,
-  "h": 341
+  "w": 600,
+  "h": 512
  },
  "kern": {
   "text": "Zellkern einer Gefäßzelle aus der Leber des Menschen im Elektronenmikroskop. Dunkle Stellen sind dicht gepacktes Chromatin. Balken: 2 µm.",
@@ -114,8 +114,8 @@
   "page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8755686/",
   "quelle": "PubMed Central",
   "art": "Ausschnitt",
-  "w": 591,
-  "h": 590
+  "w": 889,
+  "h": 886
  },
  "sarkomer": {
   "text": "Ein einzelnes Sarkomer aus einem Wirbeltier-Muskel im Elektronenmikroskop. Es reicht von Z-Linie zu Z-Linie, hier etwa 2,3 µm. Die farbigen Linien wurden dazugezeichnet.",
@@ -125,8 +125,8 @@
   "page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6887992/",
   "quelle": "PubMed Central",
   "art": "Ausschnitt",
-  "w": 699,
-  "h": 366
+  "w": 1536,
+  "h": 804
  },
  "bronchiole": {
   "text": "Lunge des Menschen im Lichtmikroskop, blau gefärbt. Die hellen Räume sind Lungenbläschen, die blauen Linien ihre dünnen Wände.",
@@ -136,8 +136,8 @@
   "page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8397636/",
   "quelle": "PubMed Central",
   "art": "Ausschnitt",
-  "w": 334,
-  "h": 274
+  "w": 1004,
+  "h": 823
  },
  "schranke": {
   "text": "Wand zwischen zwei Lungenbläschen des Menschen im Elektronenmikroskop. Links eine Kapillare voller roter Blutkörperchen, rechts vergrößert die dünne Schranke zwischen Luft und Blut.",
@@ -147,8 +147,8 @@
   "page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8397636/",
   "quelle": "PubMed Central",
   "art": "Ausschnitt",
-  "w": 450,
-  "h": 218
+  "w": 1353,
+  "h": 655
  },
  "osteon": {
   "text": "Osteon aus dem Oberschenkelknochen eines Menschen aus dem Mittelalter, in polarisiertem Licht. Die dunklen Punkte sind die Hohlräume der Knochenzellen.",
@@ -158,8 +158,8 @@
   "page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12754215/",
   "quelle": "PubMed Central",
   "art": "Ausschnitt",
-  "w": 333,
-  "h": 268
+  "w": 797,
+  "h": 642
  },
  "osteozyt": {
   "text": "Knochenzelle (Osteozyt) des Menschen aus einer Zellkultur im Rasterelektronenmikroskop, nachträglich orange gefärbt.",
@@ -170,18 +170,34 @@
   "quelle": "PubMed Central",
   "art": "Ausschnitt",
   "w": 750,
-  "h": 508
+  "h": 508,
+  "kurz": {
+   "Cell body": "Zellkörper",
+   "Cell processes": "Zellfortsätze"
+  }
  },
  "retina": {
-  "text": "Netzhaut eines Menschen im Lichtmikroskop, blau gefärbt. ONL ist die Schicht mit den Kernen der Sehzellen, OS sind ihre Außensegmente. Balken: 5 µm.",
+  "text": "Netzhaut eines Menschen im Lichtmikroskop, blau gefärbt. Oben liegt der Glaskörper, unten die Außensegmente der Sehzellen. Das Pigmentepithel ist auf diesem Schnitt nicht dabei. Balken: 5 µm.",
   "autor": "Köller et al. 2025",
   "liz": "CC BY 4.0",
   "lurl": "https://creativecommons.org/licenses/by/4.0/",
   "page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12517378/",
   "quelle": "PubMed Central",
   "art": "Ausschnitt",
-  "w": 262,
-  "h": 768
+  "w": 524,
+  "h": 1536,
+  "kurz": {
+   "ILM": "Innere Grenzmembran",
+   "NFL": "Nervenfaserschicht",
+   "GCL": "Ganglienzellschicht",
+   "IPL": "Innere plexiforme Schicht",
+   "INL": "Innere Körnerschicht",
+   "OPL": "Äußere plexiforme Schicht",
+   "ONL": "Äußere Körnerschicht",
+   "ELM": "Äußere Grenzmembran",
+   "IS": "Innensegmente",
+   "OS": "Außensegmente"
+  }
  },
  "aussensegment": {
   "text": "Stäbchen aus der Netzhaut eines Menschen im Elektronenmikroskop. Im Außensegment (ROS) liegen die Membranscheiben dicht gestapelt.",
@@ -191,30 +207,50 @@
   "page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12517378/",
   "quelle": "PubMed Central",
   "art": "Ausschnitt",
-  "w": 224,
-  "h": 298
+  "w": 896,
+  "h": 1193,
+  "kurz": {
+   "ROS": "Außensegment eines Stäbchens",
+   "RIS": "Innensegment eines Stäbchens",
+   "m": "Mitochondrium"
+  }
  },
  "podozyt": {
-  "text": "Nierenkörperchen einer Maus im Rasterelektronenmikroskop. Rechts vergrößert ein Podozyt (cb) mit seinen Fortsätzen (mp, fp).",
+  "text": "Nierenkörperchen einer Maus im Rasterelektronenmikroskop. Rechts vergrößert ein Podozyt mit seinen Fortsätzen.",
   "autor": "Loreth et al. 2025",
   "liz": "CC BY 4.0",
   "lurl": "https://creativecommons.org/licenses/by/4.0/",
   "page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12284917/",
   "quelle": "PubMed Central",
   "art": "Ausschnitt",
-  "w": 417,
-  "h": 170
+  "w": 1216,
+  "h": 496,
+  "kurz": {
+   "cb": "Zellkörper des Podozyten",
+   "mp": "Hauptfortsatz",
+   "fp": "Füßchen",
+   "bs": "Bowman-Raum",
+   "ptc": "Zelle des proximalen Tubulus"
+  }
  },
  "filter": {
-  "text": "Filterschranke der Niere im Elektronenmikroskop. Rechts von oben nach unten: Füßchen der Podozyten (fp), Basalmembran (gbm) und das gefensterte Endothel (ecf).",
+  "text": "Filterschranke der Niere im Elektronenmikroskop. Links eine Kapillarschlinge, rechts die Schranke stark vergrößert.",
   "autor": "Loreth et al. 2025",
   "liz": "CC BY 4.0",
   "lurl": "https://creativecommons.org/licenses/by/4.0/",
   "page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12284917/",
   "quelle": "PubMed Central",
   "art": "Ausschnitt",
-  "w": 417,
-  "h": 164
+  "w": 1216,
+  "h": 478,
+  "kurz": {
+   "fp": "Füßchen der Podozyten",
+   "sd": "Schlitzmembran",
+   "gbm": "Basalmembran",
+   "ecf": "Pore im Endothel",
+   "urine": "Harnraum",
+   "blood": "Blut"
+  }
  },
  "haut": {
   "text": "Gesunde Haut des Menschen im Lichtmikroskop (HE). Oben die dünne Oberhaut, darunter die Lederhaut mit ihren Kollagenfasern.",
@@ -224,8 +260,8 @@
   "page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11492288/",
   "quelle": "PubMed Central",
   "art": "Ausschnitt",
-  "w": 171,
-  "h": 170
+  "w": 428,
+  "h": 425
  },
  "epidermis": {
   "text": "Oberhaut eines gesunden Menschen im Lichtmikroskop. Blau gefärbt ist Keratin 14, das vor allem in den unteren Zellschichten vorkommt.",
@@ -235,7 +271,11 @@
   "page": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11492288/",
   "quelle": "PubMed Central",
   "art": "Ausschnitt",
-  "w": 171,
-  "h": 170
+  "w": 427,
+  "h": 425,
+  "kurz": {
+   "KRT14": "Keratin 14, blau",
+   "NLRP10": "ein Abwehrprotein, violett"
+  }
  }
 }

@@ -179,7 +179,7 @@ retina:{um:340,ziel:[500,760],draw(){bg('#fdf3f0');const r=rnd(14);const B=(a,b,
   B(896,906,'#e8c8a0');B(906,3000,'#c4485a');for(let i=0;i<150;i++){const x=-700+r()*2400,y=930+r()*800;oval(x,y,40+r()*50,18,r()*.5,'#f0b0a8','#8c1f38',4);ery(x,y,11,0,.7)}
   for(const x of[140,870])schlauch([[x,100],[x+16,220],[x+4,330]],20,BLUT);
   poly([[-20,-90],[20,-90],[0,-40]].map(q=>[q[0]+500,q[1]+40]),'#e5a13a');linie([[500,-260],[500,-50]],'#e5a13a',14);
- },L:[['Innere Grenzmembran',860,64],['Nervenfaserschicht',110,100],['Ganglienzellschicht',700,165],['Innere plexiforme Schicht',90,260],['Innere Körnerschicht',820,365],['Äußere plexiforme Schicht',120,441],['Äußere Körnerschicht',800,540],['Äußere Grenzmembran',130,615],['Photorezeptorschicht',820,730],['Retinales Pigmentepithel',140,865]]},
+ },L:[['Einfallendes Licht',575,-20],['Innere Grenzmembran',860,64],['Nervenfaserschicht',110,100],['Ganglienzellschicht',700,165],['Innere plexiforme Schicht',90,260],['Innere Körnerschicht',820,365],['Äußere plexiforme Schicht',120,441],['Äußere Körnerschicht',800,540],['Äußere Grenzmembran',130,615],['Photorezeptorschicht',820,730],['Retinales Pigmentepithel',140,865]]},
 
 photorez:{um:75,ziel:[270,170],draw(){bg('#fdf4f1');const r=rnd(5);rect(-3000,-3000,7000,2960,'#a8683c');for(let i=0;i<260;i++)oval(-700+r()*2400,-660+r()*600,13,7,r()*3,'#2f1a12');for(let x=-700;x<1700;x+=90)kurve([[x,-60],[x+22,30],[x+30,70],[x+44,24],[x+66,-60]],'#a8683c');
   const Z=(x,z)=>{const col=z?'#4f9e78':'#d2687e',w=z?74:44;

@@ -22,9 +22,11 @@ function adresse(h){const z=h?'#'+h:' ';try{history.replaceState(null,'',h?z:loc
 /* ---------- Tafel ---------- */
 // Echtes Mikroskop-Foto zur Stufe, mit Urheber und Lizenz
 const nachweis=f=>`Foto: ${esc(f.autor)}, ${f.lurl?`<a href="${esc(f.lurl)}">${esc(f.liz)}</a>`:esc(f.liz)}, <a href="${esc(f.page)}">${f.quelle||'Wikimedia Commons'}</a>${f.quelle?(f.art?', '+f.art:''):', verkleinert'}`;
-const foto=n=>{const f=FOTO[n];return f?`<figure class="foto"><button data-tun="foto" aria-label="Foto vergrößern"><img src="daten/fotos/${n}.jpg" alt="${esc(f.text)}" width="${f.w}" height="${f.h}"></button><figcaption><b>So sieht es in echt aus.</b> ${esc(f.text)}<small>${nachweis(f)}</small></figcaption></figure>`:''};
-function fotoGross(){const n=REISEN[M.r][M.i],f=FOTO[n];if(!f)return;$('grossbild').innerHTML=`<img src="daten/fotos/${n}.jpg" alt="${esc(f.text)}"><p>${esc(f.text)}<small>${nachweis(f)}</small></p><button class="taste haupt" autofocus>Schließen</button>`;$('grossbild').showModal()}
-$('grossbild').onclick=e=>{if(!e.target.closest('a'))$('grossbild').close()};
+const kurz=f=>f.kurz?`<dl class="kurz">${Object.entries(f.kurz).map(([k,v])=>`<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>`:'';
+const foto=n=>{const f=FOTO[n];return f?`<figure class="foto${f.h>f.w*1.4?' hoch':''}"><button data-tun="foto" aria-label="Foto vergrößern"><img src="daten/fotos/${n}.jpg" alt="${esc(f.text)}" width="${f.w}" height="${f.h}"></button>${kurz(f)}<figcaption><b>So sieht es in echt aus.</b> ${esc(f.text)}<small>${nachweis(f)}</small></figcaption></figure>`:''};
+function fotoGross(){const n=REISEN[M.r][M.i],f=FOTO[n];if(!f)return;$('grossbild').innerHTML=`<img src="daten/fotos/${n}.jpg" alt="${esc(f.text)}">${kurz(f)}<p>${esc(f.text)}<small>${nachweis(f)}</small></p><button class="taste haupt" autofocus>Schließen</button>`;$('grossbild').showModal()}
+// Tippen auf das Foto vergrößert es auf volle Breite, Tippen daneben schließt
+$('grossbild').onclick=e=>{if(e.target.tagName==='IMG')e.target.classList.toggle('voll');else if(e.target===$('grossbild')||e.target.closest('button'))$('grossbild').close()};
 function leiter(){const r=reiseVon(),L=[];if(!gruppe&&modus!=='mikro')return[];L.push(['k','Körper','1,7 m',false]);if(gruppe)L.push(['o',info(gruppe).name,'mit bloßem Auge',modus==='organ']);REISEN[r].forEach((n,i)=>L.push([i,T[n].t,T[n].g,modus==='mikro'&&M.i===i]));return L}
 function tafel(){document.body.dataset.modus=modus;const L=leiter();$('leiter').innerHTML=L.map(([k,n,g,a])=>`<button data-stufe="${k}" ${a?'aria-current="true"':''}><span>${esc(n)}</span><small>${esc(g)}</small></button>`).join('');
   const ak=$('leiter').querySelector('[aria-current]');if(ak&&innerWidth<=820)$('leiter').scrollTo({left:ak.offsetLeft-innerWidth/2+ak.offsetWidth/2,behavior:'smooth'});
@@ -34,30 +36,44 @@ function tafel(){document.body.dataset.modus=modus;const L=leiter();$('leiter').
   else if(modus==='organ'){const d=info(gruppe),n=K.teile(gruppe).length;h=`<h2>${esc(d.name)}</h2><p class="la">${esc(d.la)}</p>`;
     if(quiz)h+=quizText();else{if(teil){const q=stand(teil);h+=`<p class="detail"><b>${esc(teil.d)}</b>${teil.l?`<em>${esc(teil.l)}</em>`:''}${q?`<small><span class="stand s${q.k}">${q.name}</span> ${esc(q.text)}</small>`:''}</p>`};h+=`<p>${esc(d.text)}</p><div class="reihe"><button class="taste haupt" data-tun="rein">Unters Mikroskop</button>${K.hatAnsatz(gruppe)?`<button class="taste" data-tun="ansatz" aria-pressed="${K.ansatz}">Ursprung und Ansatz</button>`:''}${K.atlas?.kontext[gruppe]&&!K.ansatz?`<button class="taste" data-tun="dazu" aria-pressed="${K.dazu}">Nachbarn zeigen</button>`:''}${gruppe==='liver'?'<button class="taste" data-gruppe="liver_segments">Lebersegmente</button>':''}${teil&&n>1&&gruppe!=='skin'?'<button class="taste" data-tun="weg">Teil ausblenden</button>':''}${K.teile(gruppe).length>=5&&gruppe!=='skin'?'<button class="taste" data-tun="quiz">Quiz</button>':''}${K.teile(gruppe,1).some(p=>p.weg)?'<button class="taste" data-tun="alle">Alles einblenden</button>':''}<button class="taste" data-tun="zurueck">Ganzer Körper</button></div>${K.ansatz?'<p class="hinweis"><i class="punkt u"></i>Ursprung <i class="punkt a"></i>Ansatz. Tippe einen Muskel an, um nur seine Flächen zu sehen. Nicht für jeden Muskel enthält das Modell beide Flächen.</p>':''}${d.hinweis?`<p class="hinweis">Mikroskop-Ansicht: ${esc(d.hinweis)}.</p>`:''}${n>1&&!teil&&gruppe!=='skin'?`<p class="hinweis">${n} Einzelteile. Tippe eines an, um seinen Namen zu sehen. Blende äußere Teile aus, um tiefer hineinzuschauen.</p>`:''}`}}
   else{const n=REISEN[M.r][M.i],d=T[n];adresse(M.r+'-'+n);h=`<h2>${esc(d.t)}</h2><p class="la">${esc(d.la)}</p>`;
-    if(quiz)h+=quizText();else{if(wort)h+=`<p class="detail"><b>${esc(wort)}</b>${esc(d.i[wort])}</p>`;h+=`<p>${esc(d.x)}</p><p class="fakt">${esc(d.f)}</p>${foto(n)}<div class="reihe">${M.i<REISEN[M.r].length-1?`<button class="taste haupt" data-tun="tiefer">Tiefer: ${esc(T[REISEN[M.r][M.i+1]].t)}</button>`:''}<button class="taste" data-tun="quiz">Quiz</button><button class="taste" data-tun="raus">${M.i?'Eine Stufe zurück':'Zurück zum Organ'}</button></div><p class="hinweis">Gezeichnetes Schema. Größe: ${esc(d.g)}.</p><details><summary>Quellen</summary>${d.q.map(u=>`<a href="${esc(u)}">${esc(u.replace(/^https:\/\/(www\.)?/,''))}</a>`).join('')}</details>`}}
+    if(quiz)h+=quizText();else{if(wort&&d.i[wort])h+=`<p class="detail"><b>${esc(wort)}</b>${esc(d.i[wort])}</p>`;h+=legende(n)+`<p>${esc(d.x)}</p><p class="fakt">${esc(d.f)}</p>${foto(n)}<div class="reihe">${M.i<REISEN[M.r].length-1?`<button class="taste haupt" data-tun="tiefer">Tiefer: ${esc(T[REISEN[M.r][M.i+1]].t)}</button>`:''}<button class="taste" data-tun="quiz">Quiz</button><button class="taste" data-tun="raus">${M.i?'Eine Stufe zurück':'Zurück zum Organ'}</button></div><p class="hinweis">Gezeichnetes Schema. Größe: ${esc(d.g)}.</p><details><summary>Quellen</summary>${d.q.map(u=>`<a href="${esc(u)}">${esc(u.replace(/^https:\/\/(www\.)?/,''))}</a>`).join('')}</details>`}}
   $('inhalt').innerHTML=h}
-$('tafel').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const{stufe,gruppe:g,tun}=b.dataset;
+$('tafel').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const{stufe,gruppe:g,tun,wort:w}=b.dataset;
+  if(w){wort=wort===w?null:w;const y=$('tafel').scrollTop;tafel();$('tafel').scrollTop=wort?0:y;namen();return}
   if(g)return waehle2(g);
   if(stufe==='k')zurueck();else if(stufe==='o'){if(modus==='mikro')raus()}else if(stufe!==undefined){if(modus==='mikro'){quiz=null;M.geh(+stufe);tafel()}else rein(+stufe)}
   ({foto:fotoGross,rein:()=>rein(),tiefer:()=>M.geh(M.i+1),raus:()=>M.i?M.geh(M.i-1):raus(),zurueck,quiz:quizStart,quizende(){quiz=null;marken3();tafel()},async alle(){await K.alle();marken3();tafel()},ansatz(){K.ansatz=!K.ansatz;K.zeigen();marken3();tafel()},dazu(){K.dazu=!K.dazu;K.zeigen();marken3();tafel()},weg(){K.versteckt(teil);teil=null;K.t=null;marken3();tafel()}})[tun]?.()});
 function waehle2(g){if(K.gr[g])waehle(g,g==='skin'?K.sc.position.clone().set(-.04,1.32,.13):undefined);else haengt=g}
 
 /* ---------- Beschriftung ---------- */
-function marken3(){const o=$('namen');marken=[];
-  if(modus==='mikro'){const s=SZENEN[REISEN[M.r][M.i]];marken=s.L.map(l=>({n:l[0],u:[l[1],l[2]]}))}
+// Auf dem Handy stehen im Mikroskop-Bild nur Nummern, die Namen dazu als Liste darunter: so bleibt das Bild frei.
+const nummern=()=>modus==='mikro'&&innerWidth<=820&&buehne.clientWidth<=600;
+const punkte=n=>SZENEN[n].L.map(l=>({n:l[0],u:[l[1],l[2]]})).sort((a,b)=>a.u[1]-b.u[1]||a.u[0]-b.u[0]);
+const legende=n=>nummern()?`<ol class="legende" aria-label="Beschriftung">${punkte(n).map((m,i)=>`<li><button data-wort="${esc(m.n)}" aria-pressed="${wort===m.n}"><i>${i+1}</i><span lang="de">${esc(m.n)}</span></button></li>`).join('')}</ol>`:'';
+function marken3(){const o=$('namen');marken=[];const num=nummern()&&!quiz;
+  if(modus==='mikro')marken=punkte(REISEN[M.r][M.i])
   else if(modus==='organ'&&gruppe!=='skin'){const S=K.sichtbar(innerWidth<=820?8:14);if(teil&&!S.some(q=>q.p===teil)&&!teil.weg)S.push({p:teil,v:teil.anker});if(S.length>1)marken=S.map(q=>({n:q.p.d,v:q.v,p:q.p}))}
   else if(modus==='koerper'){marken=HAUPT.filter(g=>K.gr[g]?.some(m=>m.visible)).map(g=>({n:info(g).name,v:K.kugel(g).center,g}));if(K.an.skin||K.an.muscles)marken=[]}
   o.innerHTML=marken.map((m,i)=>`<button data-i="${i}" lang="de"></button>`).join('')+(modus==='mikro'&&M.breite(M.i)?'<button class="tor" aria-label="Tiefer hineinzoomen"></button>':'');
-  marken.forEach((m,i)=>{m.el=o.children[i];m.el.textContent=quiz?'?':m.n;m.el.className=quiz?'frage':'';m.w=m.el.offsetWidth;m.h=m.el.offsetHeight});namen()}
+  marken.forEach((m,i)=>{m.el=o.children[i];m.el.textContent=quiz?'?':num?i+1:m.n;m.el.className=quiz?'frage':num?'nr':'';if(num){m.el.setAttribute('aria-label',m.n);m.el.dataset.n=m.n}m.w=m.el.offsetWidth;m.h=m.el.offsetHeight});namen()}
+// Nummern direkt auf die Stelle setzen; liegt dort schon etwas (Nummer, Lupe, Knopf), daneben mit Linie
+function nadeln(W,H){let sv='';const z=SZENEN[REISEN[M.r][M.i]].ziel,t=z&&M.breite(M.i)&&M.k<=3?M.punkt(z):null,S=[];
+  for(const m of marken){[m.x,m.y]=M.punkt(m.u);const da=m.x>-50&&m.x<W+50&&m.y>-30&&m.y<H+30;m.el.style.visibility=da?'':'hidden';m.el.classList.toggle('an',m.n===wort);if(da)S.push(Object.assign(m,{px:m.x,py:m.y}))}
+  for(let r=0;r<12;r++){for(const a of S)for(const b of S)if(a!==b){const dx=b.px-a.px,dy=b.py-a.py,d=Math.hypot(dx,dy)||.1;if(d<27){const q=(27-d)/2/d;a.px-=dx*q;a.py-=dy*q;b.px+=dx*q;b.py+=dy*q}}
+    for(const m of S){if(t){const dx=m.px-t[0],dy=m.py-t[1],d=Math.hypot(dx,dy)||.1;if(d<47){m.px+=dx/d*(47-d);m.py+=dy/d*(47-d)}}
+      if(m.px>W-74&&m.py>H-130)m.px=W-74;if(m.px<128&&m.py>H-74)m.py=H-74;if(m.px<72&&m.py<70)m.px=72;m.px=Math.max(15,Math.min(W-15,m.px));m.py=Math.max(15,Math.min(H-15,m.py))}}
+  for(const m of S){m.el.style.transform=`translate(${(m.px-12).toFixed(1)}px,${(m.py-12).toFixed(1)}px)`;m.el.classList.toggle('rechts',m.px>W/2);if(Math.hypot(m.px-m.x,m.py-m.y)>9)sv+=`<line x1="${m.px.toFixed(1)}" y1="${m.py.toFixed(1)}" x2="${m.x.toFixed(1)}" y2="${m.y.toFixed(1)}"/><circle cx="${m.x.toFixed(1)}" cy="${m.y.toFixed(1)}" r="4"/>`}
+  return sv}
 function namen(){const W=buehne.clientWidth,H=buehne.clientHeight,mik=modus==='mikro',rand=mik?8:W<560?6:16,oben=mik&&W<560?62:mik?70:66;let sv='';const seiten={l:[],r:[]};
   const aus=mik?Math.max(0,1-Math.max(0,(M.naechste-.24)/.12)):1;$('namen').style.opacity=aus;$('linien').style.opacity=aus;$('namen').style.visibility=aus<.05?'hidden':'';
+  if(mik&&!quiz&&nummern())sv=nadeln(W,H);else{
   for(const m of marken){const p=m.u?M.punkt(m.u):K.projiziere(m.v);m.x=p[0];m.y=p[1];const da=p[0]>4&&p[0]<W-4&&p[1]>oben-30&&p[1]<H-10&&!(p[2]>1);m.el.style.visibility=da?'':'hidden';if(!da)continue;m.el.classList.toggle('an',!quiz&&(m.p?m.p===teil:m.n===wort));
     if(quiz){m.el.style.transform=`translate(${m.x-17}px,${m.y-17}px)`;continue}seiten[p[0]<W/2&&!(modus==='koerper'&&W>820&&p[1]<460)?'l':'r'].push(m)}
   if(!quiz)for(const s in seiten){const L=seiten[s].sort((a,b)=>a.y-b.y),unten=H-(s==='r'?(W<=820?120:130):mik?62:14),start=!mik&&s==='l'&&modus==='koerper'&&W>820?500:!mik&&modus==='koerper'&&W<=820?112:oben;let y=start;const zu=L.reduce((a,m)=>a+m.h+5,0);
     for(const m of L){m.ty=Math.max(y,m.y-m.h/2);y=m.ty+m.h+5}let u=unten;for(let i=L.length-1;i>=0;i--){const m=L[i];if(m.ty+m.h>u)m.ty=u-m.h;u=m.ty-5}
     for(const m of L){const weg=m.ty<start-6&&zu>unten-start;m.el.style.visibility=weg?'hidden':'';if(weg)continue;
       let tx;if(mik||W<560)tx=s==='l'?rand:W-rand-m.w;else{const ab=Math.min(W*.3,330);tx=s==='l'?Math.max(rand,W/2-ab-m.w):Math.min(W-rand-m.w,W/2+ab)}
-      m.el.style.transform=`translate(${tx.toFixed(1)}px,${m.ty.toFixed(1)}px)`;const lx=s==='l'?tx+m.w:tx,ly=m.ty+m.h/2;const innen=m.x>tx-3&&m.x<tx+m.w+3;if(!innen||Math.abs(ly-m.y)>m.h)sv+=`<line x1="${lx.toFixed(1)}" y1="${ly.toFixed(1)}" x2="${m.x.toFixed(1)}" y2="${m.y.toFixed(1)}"/>`;sv+=`<circle cx="${m.x.toFixed(1)}" cy="${m.y.toFixed(1)}" r="4"/>`}}
+      m.el.style.transform=`translate(${tx.toFixed(1)}px,${m.ty.toFixed(1)}px)`;const lx=s==='l'?tx+m.w:tx,ly=m.ty+m.h/2;const innen=m.x>tx-3&&m.x<tx+m.w+3;if(!innen||Math.abs(ly-m.y)>m.h)sv+=`<line x1="${lx.toFixed(1)}" y1="${ly.toFixed(1)}" x2="${m.x.toFixed(1)}" y2="${m.y.toFixed(1)}"/>`;sv+=`<circle cx="${m.x.toFixed(1)}" cy="${m.y.toFixed(1)}" r="4"/>`}}}
   $('linien').innerHTML=sv;const t=$('namen').querySelector('.tor');if(t&&mik){const z=SZENEN[REISEN[M.r][M.i]].ziel,p=M.punkt(z);t.style.transform=`translate(${p[0]-29}px,${p[1]-29}px)`;t.style.visibility=M.k>3||quiz?'hidden':''}}
 $('namen').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.classList.contains('tor'))return M.geh(M.i+1);const m=marken[b.dataset.i];if(quiz)return antwort(m);
   if(m.g)waehle(m.g);else if(m.p){teil=m.p;K.teil(m.p);tafel();namen()}else{wort=wort===m.n?null:m.n;tafel();namen()}});
