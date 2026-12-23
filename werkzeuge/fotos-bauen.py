@@ -35,10 +35,14 @@ for k,v in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)
         if not os.path.exists(p):open(p,'wb').write(urllib.request.urlopen(url,timeout=90).read())
         return p
     if 'pdfbild' in v: # im PDF steckt dasselbe Bild in höherer Auflösung (Programm pdfimages)
-        pdf=holen(B+v['pmc']+'.1.pdf',f"{Q}/{v['pmc']}.pdf");p=f"{Q}/{v['pmc']}-{v['pdfbild']}";box=v.get('pdfbox')
+        pdf=holen(B+v['pmc']+'.1.pdf',f"{Q}/{v['pmc']}.pdf");T=v['pdfbild'];T=[f"{Q}/{v['pmc']}-{t}" for t in ([T] if isinstance(T,str) else T)];p=T[0];box=v.get('pdfbox')
         if not os.path.exists(p):subprocess.run(['pdfimages','-all',pdf,f"{Q}/{v['pmc']}"],check=True)
     else:p=holen(B+v['bild']+'.jpg',f"{Q}/{v['bild']}.jpg")
-    b=Image.open(p).convert('RGB');b=b.crop(box) if box else b;b.thumbnail((1536,1536));b.save(f'{Z}/fotos/{k}.jpg',quality=85)
-    D[k]=dict(text=v['text'],autor=v['autor'],liz='CC BY 4.0',lurl='https://creativecommons.org/licenses/by/4.0/',page=f"https://pmc.ncbi.nlm.nih.gov/articles/{v['pmc']}/",quelle='PubMed Central',art='Ausschnitt' if v['box'] else '',w=b.width,h=b.height)
+    b=Image.open(p).convert('RGB')
+    if 'pdfbild' in v and len(T)>1: # im PDF in Streifen zerlegt
+        S=[Image.open(t).convert('RGB') for t in T];b=Image.new('RGB',(b.width,sum(s.height for s in S)));y=0
+        for s in S:b.paste(s,(0,y));y+=s.height
+    b=b.crop(box) if box else b;b.thumbnail((1536,1536));b.save(f'{Z}/fotos/{k}.jpg',quality=85)
+    D[k]=dict(text=v['text'],autor=v['autor'],liz='CC BY '+v.get('liz','4.0'),lurl=f"https://creativecommons.org/licenses/by/{v.get('liz','4.0')}/",page=f"https://pmc.ncbi.nlm.nih.gov/articles/{v['pmc']}/",quelle='PubMed Central',art='Ausschnitt' if v['box'] else '',w=b.width,h=b.height)
     if 'kurz' in v:D[k]['kurz']=v['kurz']
 json.dump(D,open(Z+'/fotos.json','w'),ensure_ascii=False,indent=1);print(len(D),'Fotos')

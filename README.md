@@ -41,6 +41,7 @@ Dann `http://localhost:8000` öffnen.
 
 - 3D-Modell und Teilenamen in `daten/atlas.json`, `daten/grund/`, `daten/fein/`: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Grundlage ist [Z-Anatomy](https://www.z-anatomy.com/) (CC BY-SA 4.0) auf Basis von BodyParts3D, © The Database Center for Life Science (CC BY 4.0), in der Zusammenstellung von [Svitylo](https://github.com/authorOd/3d-anatomy-atlas) (npm `@authorod/svitylo-3d-anatomy-data` 1.2.0). Nieren und Harnleiter: Human Reference Atlas (CC BY 4.0). Ohr: OpenEar (CC BY 4.0). Hirnrinde: Brain for Blender (CC BY-SA). Vollständige Nachweise: `daten/HERKUNFT-3D.md`. Der Lizenz-Audit der Quelle ist laut Quelle noch offen.
 - Eigene Änderungen am Modell: Seitenfehler berichtigt, deutsche Namen ergänzt, vertauschte Ursprungs- und Ansatzflächen nach Gray's Anatomy (1918) getauscht, zehn Nervenpaare auf veröffentlichte Querschnitte verdickt, Muskelfaserverlauf und Verdeckung berechnet, Farben angepasst.
+- Oberfläche am Körper (`js/stoffe.js`): Fett am Herzen, feine Äderchen und Maserung sind berechnet und keine benannten Strukturen. Umschaltbar auf Lehrfarben.
 - Mikroskop-Fotos: Wikimedia Commons und CC-BY-Artikel aus PubMed Central. Urheber, Lizenz und Link je Foto stehen in `daten/fotos.json` und in der App.
 - three.js: MIT, siehe `lib/three-LICENSE`.
 
